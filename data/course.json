@@ -1,0 +1,3780 @@
+{
+ "id": "physics-1",
+ "title": "AP Physics 1",
+ "source": {
+  "repo": "https://github.com/levihgibbons/aceAP",
+  "commit": "6447ddc",
+  "path": "content/courses/physics-1"
+ },
+ "units": [
+  {
+   "n": 1,
+   "id": "physics-1.u1",
+   "title": "Kinematics",
+   "description": "Describing motion with position, velocity and acceleration: motion along a line and its graphs, constant acceleration and free fall, vectors, reference frames and relative motion, and projectile motion in two dimensions.",
+   "topics": [
+    {
+     "id": "physics-1.u1.position-velocity",
+     "title": "Position, displacement and velocity",
+     "description": "Say where an object is, how its position changes, and how fast and in which direction it moves.",
+     "lessons": [
+      {
+       "id": "physics-1.l.position-displacement",
+       "title": "Position, displacement and distance",
+       "summary": "Set up a coordinate system, then separate two ideas that everyday language blurs together: how far you travelled and how much your position changed.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.position-displacement",
+        "physics-1.distance-vs-displacement"
+       ]
+      },
+      {
+       "id": "physics-1.l.velocity",
+       "title": "Velocity: how fast and which way",
+       "summary": "Average velocity versus average speed, what velocity at an instant means, and how to see velocity as the slope of a position–time graph.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.average-velocity-speed",
+        "physics-1.velocity-sign-direction"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.displacement-distance",
+       "kind": "exercise",
+       "title": "Find displacement and distance",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.average-velocity",
+       "kind": "exercise",
+       "title": "Calculate average velocity and speed",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.motion-basics",
+       "kind": "skill_quiz",
+       "title": "Topic quiz: position, displacement and velocity",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.acceleration-graphs",
+     "title": "Acceleration and motion graphs",
+     "description": "Describe how velocity changes, and read whole motions from position–time and velocity–time graphs.",
+     "lessons": [
+      {
+       "id": "physics-1.l.acceleration",
+       "title": "Acceleration: how velocity changes",
+       "summary": "What acceleration measures, what its sign does and does not mean, and why an object can have zero velocity without having zero acceleration.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.acceleration-concept",
+        "physics-1.speeding-slowing"
+       ]
+      },
+      {
+       "id": "physics-1.l.motion-graphs",
+       "title": "Reading motion graphs",
+       "summary": "Height, slope and area: what each one means on a position–time graph and on a velocity–time graph.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.xt-graphs",
+        "physics-1.vt-graphs"
+       ]
+      },
+      {
+       "id": "physics-1.l.u1.motion-diagrams",
+       "title": "Motion diagrams and linked graphs",
+       "summary": "Show a motion as dots and arrows, then move between position–time, velocity–time and acceleration–time graphs of the same motion using slopes and areas.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u1.motion-diagrams",
+        "physics-1.u1.graph-connections"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.acceleration-signs",
+       "kind": "exercise",
+       "title": "Calculate acceleration and read its sign",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.motion-diagrams",
+       "kind": "exercise",
+       "title": "Draw and read motion diagrams",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.velocity-graph-displacement",
+       "kind": "exercise",
+       "title": "Find displacement from velocity graphs",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.connect-graphs",
+       "kind": "exercise",
+       "title": "Connect position, velocity and acceleration graphs",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.acceleration-graphs",
+       "kind": "lesson_quiz",
+       "title": "Topic quiz: acceleration and motion graphs",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.constant-acceleration",
+     "title": "Constant-acceleration motion",
+     "description": "Three equations that predict position and velocity whenever the acceleration is constant, including free fall.",
+     "lessons": [
+      {
+       "id": "physics-1.l.kinematic-equations",
+       "title": "The constant-acceleration equations",
+       "summary": "Where the three kinematic equations come from, how to choose between them, and how to handle turnarounds and free fall with signs.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.kinematic-equations"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.choose-equation",
+       "kind": "exercise",
+       "title": "Choose the right constant-acceleration equation",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.constant-acceleration-calc",
+       "kind": "exercise",
+       "title": "Solve constant-acceleration problems",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.multi-stage",
+       "kind": "exercise",
+       "title": "Solve multi-stage and turnaround problems",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.t.free-fall",
+     "title": "Free fall",
+     "description": "Objects moving under gravity alone: the same downward acceleration for every object, at every point of a vertical flight, and the calculations that follow from it.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u1.free-fall",
+       "title": "Free fall",
+       "summary": "What free fall means, why every object falls with the same acceleration, and how to handle drops, upward throws and launches from a height with one sign convention.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u1.free-fall-concepts",
+        "physics-1.u1.free-fall-calculations"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.free-fall-reasoning",
+       "kind": "exercise",
+       "title": "Reason about free fall",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.free-fall-calc",
+       "kind": "exercise",
+       "title": "Calculate free-fall motion",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.t.motion-data",
+     "title": "Analyzing motion data",
+     "description": "Turning measurements into physics: velocities and accelerations from data tables, testing for constant acceleration, and straightening curved data to read off an acceleration.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u1.motion-data",
+       "title": "Analyzing motion data",
+       "summary": "Read velocities and accelerations from tables of measurements, test whether the acceleration is constant, and plot data so it falls on a straight line whose slope tells you the acceleration.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u1.motion-data",
+        "physics-1.u1.linearization"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.data-tables",
+       "kind": "exercise",
+       "title": "Read motion data tables",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.linearize",
+       "kind": "exercise",
+       "title": "Linearize data to find acceleration",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u1.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: motion along a line",
+       "count": 8
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.vectors",
+     "title": "Scalars, vectors and components",
+     "description": "The language of direction: which quantities are vectors, how to add them by drawing, and how to break them into components for calculation.",
+     "lessons": [
+      {
+       "id": "physics-1.l.vectors",
+       "title": "Scalars and vectors",
+       "summary": "Why some quantities need a direction and others do not, and how to add quantities that have a direction by drawing arrows head to tail.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.scalars-vectors"
+       ]
+      },
+      {
+       "id": "physics-1.l.vector-components",
+       "title": "Vector components",
+       "summary": "Replace any vector by two perpendicular pieces, use them to add vectors with simple arithmetic, and turn components back into a magnitude and a direction.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.vector-components"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.vector-addition",
+       "kind": "exercise",
+       "title": "Classify and add vectors",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.resolve-components",
+       "kind": "exercise",
+       "title": "Resolve vectors into components",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.add-components",
+       "kind": "exercise",
+       "title": "Add vectors by components",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.vectors",
+       "kind": "skill_quiz",
+       "title": "Topic quiz: scalars, vectors and components",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.relative-motion",
+     "title": "Reference frames and relative motion",
+     "description": "Every velocity is measured relative to something. Combine velocities measured in different frames, along a line and in two dimensions.",
+     "lessons": [
+      {
+       "id": "physics-1.l.relative-motion",
+       "title": "Reference frames and relative velocity",
+       "summary": "Why the same object has different velocities for different observers, how to chain velocities with subscripts, and how to handle boats in currents and planes in wind.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.relative-velocity-1d",
+        "physics-1.relative-velocity-2d"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.relative-1d",
+       "kind": "exercise",
+       "title": "Find relative velocity along a line",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.boats-planes",
+       "kind": "exercise",
+       "title": "Boats in currents and planes in wind",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.relative-motion",
+       "kind": "skill_quiz",
+       "title": "Topic quiz: reference frames and relative motion",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u1.projectile-motion",
+     "title": "Motion in two dimensions: projectiles",
+     "description": "Objects moving through the air under gravity alone. Split the motion into a constant-velocity horizontal part and a free-fall vertical part that share the same clock.",
+     "lessons": [
+      {
+       "id": "physics-1.l.projectiles-horizontal",
+       "title": "Projectiles: two motions at once",
+       "summary": "Why a projectile's horizontal and vertical motions are independent, and how to use that to analyse anything launched horizontally.",
+       "minutes": 17,
+       "skills": [
+        "physics-1.projectile-horizontal"
+       ]
+      },
+      {
+       "id": "physics-1.l.projectiles-angled",
+       "title": "Projectiles launched at an angle",
+       "summary": "Resolve the launch velocity, follow the vertical velocity up through zero and back down, and find the time to the top, maximum height, time of flight and range.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.projectile-angled"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u1.horizontal-launch",
+       "kind": "exercise",
+       "title": "Solve horizontal-launch problems",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.angled-launch",
+       "kind": "exercise",
+       "title": "Find angled-launch quantities",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u1.projectile-graphs",
+       "kind": "exercise",
+       "title": "Read projectile components and graphs",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.projectiles",
+       "kind": "lesson_quiz",
+       "title": "Topic quiz: projectile motion",
+       "count": 6
+      },
+      {
+       "id": "physics-1.quiz.u1.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: vectors, relative motion and projectiles",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u1-kinematics",
+     "kind": "unit_test",
+     "title": "Unit 1 test: kinematics",
+     "count": 19
+    },
+    {
+     "id": "physics-1.exam.set-1",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: motion along a line",
+     "count": 8
+    },
+    {
+     "id": "physics-1.exam.set-2",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: vectors and motion in two dimensions",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "physics-1.u2",
+   "title": "Force and Translational Dynamics",
+   "description": "Why things move the way they do: systems and center of mass, forces and free-body diagrams, Newton's three laws, gravitation and weight, friction, springs, and the forces behind uniform circular motion.",
+   "topics": [
+    {
+     "id": "physics-1.u2.t.systems",
+     "title": "Systems and center of mass",
+     "description": "Decide what you are studying, sort the forces into internal and external, and find the one point whose motion summarises the whole system.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.systems",
+       "title": "Systems and the center of mass",
+       "summary": "Draw a boundary around the objects you care about, find their center of mass, and see why only forces from outside the boundary can change how that point moves.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u2.systems-com"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.locate-com",
+       "kind": "exercise",
+       "title": "Locate the center of mass",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.choose-system",
+       "kind": "exercise",
+       "title": "Choose a system: internal and external forces",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.forces",
+     "title": "Forces, free-body diagrams and interactions",
+     "description": "Name the forces acting on an object, draw them on a free-body diagram, and pair each one with its third-law partner.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.forces-fbd",
+       "title": "Forces and free-body diagrams",
+       "summary": "Every force is a push or pull by a specific agent. Draw only the forces on one object, and the diagram tells you the net force.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u2.free-body-diagrams"
+       ]
+      },
+      {
+       "id": "physics-1.l.u2.third-law",
+       "title": "Newton's third law: forces come in pairs",
+       "summary": "Every force is half of an interaction. The two halves are equal and opposite, act on different objects, and explain how anything gets moving.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u2.third-law"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.identify-forces",
+       "kind": "exercise",
+       "title": "Identify the forces on an object",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.read-fbd",
+       "kind": "exercise",
+       "title": "Draw and read free-body diagrams",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.interaction-pairs",
+       "kind": "exercise",
+       "title": "Find Newton's third-law pairs",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.first-law",
+     "title": "Newton's first law and equilibrium",
+     "description": "Zero net force means constant velocity. Use that to reason about motion and to solve for unknown forces in balanced situations.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.first-law",
+       "title": "Newton's first law and equilibrium",
+       "summary": "Objects keep doing what they are doing unless a net force acts. Balanced forces mean constant velocity, which is the key to solving for unknown forces.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u2.equilibrium"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.first-law-reasoning",
+       "kind": "exercise",
+       "title": "Reason with Newton's first law",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.solve-equilibrium",
+       "kind": "exercise",
+       "title": "Solve equilibrium problems",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.second-law",
+     "title": "Newton's second law",
+     "description": "Net force causes acceleration. Apply it to single objects, to objects joined together, and to objects on ramps.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.second-law",
+       "title": "Newton's second law",
+       "summary": "The acceleration of an object is the net force divided by its mass, in the direction of the net force. Draw the diagram, add the forces, divide.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u2.second-law"
+       ]
+      },
+      {
+       "id": "physics-1.l.u2.connected-inclines",
+       "title": "Connected objects and inclines",
+       "summary": "Treat objects that move together as one system to find their acceleration, then split them apart to find the forces between them. On ramps, tilt your axes.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.u2.connected-objects",
+        "physics-1.u2.inclines"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.net-force-acceleration",
+       "kind": "exercise",
+       "title": "Find net force and acceleration",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.connected-objects",
+       "kind": "exercise",
+       "title": "Connected objects and Atwood machines",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.inclines",
+       "kind": "exercise",
+       "title": "Objects on frictionless inclines",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u2.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1",
+       "count": 8
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.gravity",
+     "title": "Gravitational force and weight",
+     "description": "Newton's law of universal gravitation, the field strength g, and the difference between your weight and what a scale says.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.gravitation",
+       "title": "Universal gravitation",
+       "summary": "Every mass attracts every other mass with a force that falls off as the square of the distance. The same law gives g at Earth's surface and in orbit.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u2.gravitation"
+       ]
+      },
+      {
+       "id": "physics-1.l.u2.apparent-weight",
+       "title": "Weight and apparent weight",
+       "summary": "Your weight is the gravitational force on you. A scale measures something else: the normal force, which changes whenever you accelerate up or down.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u2.apparent-weight"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.universal-gravitation",
+       "kind": "exercise",
+       "title": "Use universal gravitation",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.elevators",
+       "kind": "exercise",
+       "title": "Weight and apparent weight in elevators",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.friction",
+     "title": "Friction",
+     "description": "Kinetic friction for sliding, static friction for gripping, and how to tell which one you have.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.friction",
+       "title": "Static and kinetic friction",
+       "summary": "Sliding surfaces feel a kinetic friction force of μ_k N. Surfaces that grip feel whatever static friction is needed, up to a limit of μ_s N.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.u2.friction"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.friction-level",
+       "kind": "exercise",
+       "title": "Friction on a level surface",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.static-or-kinetic",
+       "kind": "exercise",
+       "title": "Static or kinetic? Deciding whether things slide",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.springs",
+     "title": "Spring forces",
+     "description": "Hooke's law for ideal springs, and springs as one more force on a free-body diagram.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.springs",
+       "title": "Spring forces and Hooke's law",
+       "summary": "An ideal spring pulls or pushes back toward its natural length with a force proportional to how far it is stretched or compressed.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u2.springs"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.hookes-law",
+       "kind": "exercise",
+       "title": "Apply Hooke's law",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.springs-in-systems",
+       "kind": "exercise",
+       "title": "Springs in force problems",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u2.t.circular",
+     "title": "Uniform circular motion",
+     "description": "Moving in a circle at constant speed means accelerating toward the center. Find that acceleration and the real forces that produce it.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u2.centripetal",
+       "title": "Uniform circular motion",
+       "summary": "Constant speed around a circle still means a changing velocity, so the object accelerates toward the center with magnitude v²/r.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u2.circular-motion"
+       ]
+      },
+      {
+       "id": "physics-1.l.u2.circular-forces",
+       "title": "Forces in circular motion",
+       "summary": "Some real force (or combination) must pull toward the center with net size mv²/r: friction on a curve, tension in a string, gravity in an orbit, normal force in a loop.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.u2.circular-forces"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u2.centripetal-acceleration",
+       "kind": "exercise",
+       "title": "Centripetal acceleration",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u2.forces-in-circles",
+       "kind": "exercise",
+       "title": "Find the force that keeps it turning",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u2.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2",
+       "count": 8
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u2",
+     "kind": "unit_test",
+     "title": "Unit 2 test: force and translational dynamics",
+     "count": 16
+    },
+    {
+     "id": "physics-1.exam.u2",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: forces and Newton's laws",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "physics-1.u3",
+   "title": "Work, Energy, and Power",
+   "description": "Energy as a way to analyse motion: kinetic energy, work done by constant and changing forces, the work–energy theorem, gravitational and elastic potential energy, choosing systems and energy bar charts, conservation of mechanical energy, energy converted by friction, and power.",
+   "topics": [
+    {
+     "id": "physics-1.u3.t.kinetic-energy-work",
+     "title": "Kinetic energy and work",
+     "description": "The energy of motion, and how a force transfers energy to or from an object by doing work.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.kinetic-energy",
+       "title": "Kinetic energy",
+       "summary": "What energy is for, the formula for the energy of motion, and why speed matters so much more than mass.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u3.kinetic-energy"
+       ]
+      },
+      {
+       "id": "physics-1.l.u3.work",
+       "title": "Work done by a constant force",
+       "summary": "How a force transfers energy by acting along a displacement, why the angle matters, and when work is positive, negative or zero.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u3.work-constant-force"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.kinetic-energy",
+       "kind": "exercise",
+       "title": "Calculate kinetic energy",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.work-constant-force",
+       "kind": "exercise",
+       "title": "Find the work done by a constant force",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.sign-of-work",
+       "kind": "exercise",
+       "title": "Decide the sign of work",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.work-forces-graphs",
+     "title": "Work by gravity, friction and springs",
+     "description": "The work done by the forces you meet most often, and how to find the work done by a force that changes, including a spring's.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.work-common-forces",
+       "title": "Work done by gravity, friction and contact forces",
+       "summary": "Gravity cares only about height; kinetic friction takes energy away; normal forces usually do nothing; static friction can surprise you.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u3.work-by-forces"
+       ]
+      },
+      {
+       "id": "physics-1.l.u3.work-graphs",
+       "title": "Work from force–position graphs and springs",
+       "summary": "When a force changes as an object moves, the work is the area under the force–position graph. A spring's straight-line graph gives a triangle.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u3.work-graphs",
+        "physics-1.u3.spring-pe"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.work-common-forces",
+       "kind": "exercise",
+       "title": "Work done by gravity, friction and the normal force",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.work-graphs",
+       "kind": "exercise",
+       "title": "Find work from a force–position graph",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.work-energy-theorem",
+     "title": "The work–energy theorem",
+     "description": "Net work changes kinetic energy: a shortcut from forces and distances straight to speeds.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.work-energy-theorem",
+       "title": "Net work changes kinetic energy",
+       "summary": "The work–energy theorem, how to use it for speeds, forces and stopping distances, and two traps: using one force instead of the net work, and subtracting speeds.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u3.work-energy-theorem"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.net-work-speed",
+       "kind": "exercise",
+       "title": "Use net work to find a change in speed",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.stopping-distance",
+       "kind": "exercise",
+       "title": "Stopping distances and stopping forces",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u3.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: kinetic energy, work and the work–energy theorem",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.potential-energy",
+     "title": "Potential energy",
+     "description": "Energy stored in the arrangement of a system: an object's height above Earth, or a spring's stretch.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.gravitational-pe",
+       "title": "Gravitational potential energy",
+       "summary": "Energy stored in the separation of an object and Earth: mgΔy, the freedom to choose the zero, and the link to gravity's work.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u3.gravitational-pe"
+       ]
+      },
+      {
+       "id": "physics-1.l.u3.elastic-pe",
+       "title": "Elastic potential energy",
+       "summary": "A stretched or compressed spring stores energy ½kx²; how that energy scales and how to find changes between two stretches.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u3.spring-pe"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.gravitational-pe",
+       "kind": "exercise",
+       "title": "Calculate changes in gravitational potential energy",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.springs",
+       "kind": "exercise",
+       "title": "Spring forces and elastic potential energy",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.energy-conservation",
+     "title": "Systems and conservation of energy",
+     "description": "Choose a system, track its energy with bar charts, and use conservation of mechanical energy to predict speeds and heights.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.systems-bar-charts",
+       "title": "Systems and energy bar charts",
+       "summary": "Draw a boundary, decide what's inside, and keep an honest energy account with bar charts.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u3.energy-systems"
+       ]
+      },
+      {
+       "id": "physics-1.l.u3.mechanical-energy",
+       "title": "Conservation of mechanical energy",
+       "summary": "When only gravity and springs do work inside a system, K + U stays constant: a quick route to speeds and heights.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u3.energy-conservation"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.bar-charts",
+       "kind": "exercise",
+       "title": "Choose a system and use energy bar charts",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.energy-conservation",
+       "kind": "exercise",
+       "title": "Find speeds and heights with energy conservation",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.springs-ramps",
+       "kind": "exercise",
+       "title": "Energy conservation with springs, ramps and pendulums",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.nonconservative",
+     "title": "Friction and internal energy",
+     "description": "When friction acts or someone pushes from outside, mechanical energy changes, but total energy is still conserved.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.friction-internal-energy",
+       "title": "When mechanical energy is not conserved",
+       "summary": "Friction converts mechanical energy into internal energy; external forces add or remove energy. The full energy equation handles both.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u3.nonconservative-work"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.friction-energy",
+       "kind": "exercise",
+       "title": "Track energy converted by friction",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.energy-accounting",
+       "kind": "exercise",
+       "title": "Energy accounting with friction and external work",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u3.t.power",
+     "title": "Power",
+     "description": "How quickly energy is transferred: average power, and the power delivered by a force on a moving object.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u3.power",
+       "title": "Power: the rate of energy transfer",
+       "summary": "Average power is work per unit time; for a force on a moving object it is force times velocity, even at constant speed.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u3.average-power",
+        "physics-1.u3.power-force-velocity"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u3.average-power",
+       "kind": "exercise",
+       "title": "Calculate average power",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u3.power-force-speed",
+       "kind": "exercise",
+       "title": "Power, force and speed",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u3.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: potential energy, conservation and power",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u3",
+     "kind": "unit_test",
+     "title": "Unit 3 test: work, energy and power",
+     "count": 14
+    },
+    {
+     "id": "physics-1.exam.u3",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: work, energy and power",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "physics-1.u4",
+   "title": "Linear Momentum",
+   "description": "Momentum as a vector, impulse and force–time graphs, why longer stops mean smaller forces, conservation of momentum for a well-chosen system, elastic and inelastic collisions, explosions and recoil, perpendicular collisions in two dimensions, and the motion of a system's center of mass.",
+   "topics": [
+    {
+     "id": "physics-1.u4.t.momentum",
+     "title": "Momentum and its changes",
+     "description": "Define momentum as a vector, add the momenta of several objects, and find how an object's momentum changes when it speeds up, stops or bounces.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.momentum",
+       "title": "Momentum: mass in motion",
+       "summary": "What momentum is, why it is a vector, how to compare the momenta of very different objects, and how to add up the momentum of a whole system.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u4.momentum-definition"
+       ]
+      },
+      {
+       "id": "physics-1.l.u4.change-in-momentum",
+       "title": "Change in momentum: stops and bounces",
+       "summary": "Work out how much an object's momentum changes, and why bouncing back changes it more than stopping.",
+       "minutes": 11,
+       "skills": [
+        "physics-1.u4.change-in-momentum"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.calc-momentum",
+       "kind": "exercise",
+       "title": "Calculate and compare momentum",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u4.change-in-momentum",
+       "kind": "exercise",
+       "title": "Find the change in momentum: stops and bounces",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u4.t.impulse",
+     "title": "Impulse and force",
+     "description": "Connect the change in an object's momentum to the force on it and the time that force acts, read impulse from force–time graphs, and use the idea to explain why cushions and crumple zones save lives.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.impulse",
+       "title": "Impulse: force acting over time",
+       "summary": "Derive the impulse–momentum theorem from Newton's second law and use it to find average forces, contact times and final velocities.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u4.impulse-average-force"
+       ]
+      },
+      {
+       "id": "physics-1.l.u4.force-time-safety",
+       "title": "Force–time graphs and softer stops",
+       "summary": "Read impulse as the area under a force–time graph, and see why stretching out a collision reduces the force without changing the impulse.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u4.force-time-graphs",
+        "physics-1.u4.collision-time-safety"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.impulse-theorem",
+       "kind": "exercise",
+       "title": "Use impulse to find forces, times and velocities",
+       "count": 6
+      },
+      {
+       "id": "physics-1.ex.u4.force-time-graphs",
+       "kind": "exercise",
+       "title": "Read impulse from force–time graphs",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u4.stopping-safely",
+       "kind": "exercise",
+       "title": "Explain why longer stops mean smaller forces",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u4.t.conservation",
+     "title": "Systems and conservation of momentum",
+     "description": "Choose a system, sort forces into internal and external, and use conservation of momentum to predict the outcome of collisions along a line.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.systems",
+       "title": "Choosing a system: internal and external forces",
+       "summary": "Why forces between parts of a system cannot change its total momentum, and how to decide when momentum is conserved.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u4.systems-external-forces"
+       ]
+      },
+      {
+       "id": "physics-1.l.u4.conservation-1d",
+       "title": "Conservation of momentum in one dimension",
+       "summary": "Set up and solve 'momentum before = momentum after' for collisions along a line, with careful signs.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u4.conservation-1d"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.is-momentum-conserved",
+       "kind": "exercise",
+       "title": "Decide whether a system's momentum is conserved",
+       "count": 6
+      },
+      {
+       "id": "physics-1.ex.u4.collisions-1d",
+       "kind": "exercise",
+       "title": "Solve one-dimensional collisions",
+       "count": 6
+      },
+      {
+       "id": "physics-1.quiz.u4.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: momentum, impulse and conservation",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u4.t.collisions",
+     "title": "Collisions and explosions",
+     "description": "Objects that stick together, collisions classified by what happens to kinetic energy, and explosions and recoil where objects push apart.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.sticking",
+       "title": "Sticking together: perfectly inelastic collisions",
+       "summary": "When colliding objects lock together they share one velocity, which makes conservation of momentum especially simple.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u4.perfectly-inelastic"
+       ]
+      },
+      {
+       "id": "physics-1.l.u4.collision-energy",
+       "title": "Kinetic energy in collisions: elastic or inelastic?",
+       "summary": "Momentum is conserved in every isolated collision, but kinetic energy only sometimes. Use that to classify collisions and to spot impossible outcomes.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u4.collision-kinetic-energy"
+       ]
+      },
+      {
+       "id": "physics-1.l.u4.explosions",
+       "title": "Explosions and recoil",
+       "summary": "A collision run backward: objects that push apart share zero (or unchanged) total momentum, so lighter pieces fly off faster.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u4.explosions-recoil"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.sticking-collisions",
+       "kind": "exercise",
+       "title": "Find the velocity when objects stick together",
+       "count": 6
+      },
+      {
+       "id": "physics-1.ex.u4.collision-energy",
+       "kind": "exercise",
+       "title": "Check kinetic energy: elastic or inelastic?",
+       "count": 6
+      },
+      {
+       "id": "physics-1.ex.u4.explosions-recoil",
+       "kind": "exercise",
+       "title": "Work out recoil and explosions",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u4.t.two-dimensions",
+     "title": "Momentum in two dimensions",
+     "description": "Treat momentum as a vector in a plane and conserve each component separately in perpendicular collisions and explosions.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.two-dimensions",
+       "title": "Momentum vectors in two dimensions",
+       "summary": "Split momentum into components, conserve x and y separately, and recombine with the Pythagorean theorem.",
+       "minutes": 17,
+       "skills": [
+        "physics-1.u4.momentum-2d"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.momentum-vectors",
+       "kind": "exercise",
+       "title": "Add momentum vectors in two dimensions",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u4.perpendicular-collisions",
+       "kind": "exercise",
+       "title": "Solve perpendicular collisions and explosions",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u4.t.center-of-mass",
+     "title": "The center of mass of a system",
+     "description": "Find where a system's center of mass is and how fast it moves, and use the fact that only external forces can change that motion.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u4.center-of-mass",
+       "title": "The velocity of a system's center of mass",
+       "summary": "A system moves as if all its mass were at the center of mass, and internal forces cannot change that point's velocity.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u4.center-of-mass-velocity"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u4.cm-velocity",
+       "kind": "exercise",
+       "title": "Find the velocity of the center of mass",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u4.cm-interactions",
+       "kind": "exercise",
+       "title": "Track the center of mass through collisions and explosions",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u4.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: collisions, two dimensions and center of mass",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u4",
+     "kind": "unit_test",
+     "title": "Unit 4 test: linear momentum",
+     "count": 13
+    },
+    {
+     "id": "physics-1.exam.u4",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: linear momentum",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "physics-1.u5",
+   "title": "Torque and Rotational Dynamics",
+   "description": "Describing and explaining rotation: angular position, velocity and acceleration; linking rotation to the motion of points on an object; torque and rotational inertia; balanced objects in static equilibrium; and Newton's second law in rotational form, including pulleys with mass.",
+   "topics": [
+    {
+     "id": "physics-1.u5.t.rotational-kinematics",
+     "title": "Rotational kinematics",
+     "description": "Describe spinning objects with angles in radians, angular velocity and angular acceleration, and use the constant-angular-acceleration equations.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.describing-rotation",
+       "title": "Describing rotation",
+       "summary": "Radians, angular displacement, angular velocity and angular acceleration: the rotational versions of position, velocity and acceleration.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u5.angular-quantities"
+       ]
+      },
+      {
+       "id": "physics-1.l.u5.constant-angular-acceleration",
+       "title": "Constant angular acceleration",
+       "summary": "The rotational twins of the constant-acceleration equations, and how to pick the right one.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u5.rotational-kinematics"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.radians-angular-velocity",
+       "kind": "exercise",
+       "title": "Measure angles in radians and find angular velocity",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.angular-kinematics",
+       "kind": "exercise",
+       "title": "Use the constant-angular-acceleration equations",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.spin-up-spin-down",
+       "kind": "exercise",
+       "title": "Reason about spinning up and slowing down",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u5.t.linear-angular",
+     "title": "Connecting linear and rotational motion",
+     "description": "Relate the distance, speed and acceleration of a point on a rotating object to the object's angle, angular velocity and angular acceleration.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.linear-and-angular",
+       "title": "From spinning to moving",
+       "summary": "How far, how fast and with what acceleration a point on a rotating object moves: s = rθ, v = rω, a_t = rα and a_c = rω².",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u5.linear-angular",
+        "physics-1.u5.rotating-accelerations"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.arc-length-speed",
+       "kind": "exercise",
+       "title": "Find arc lengths and speeds of rotating points",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.rotating-accelerations",
+       "kind": "exercise",
+       "title": "Find tangential and centripetal accelerations",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u5.t.torque",
+     "title": "Torque",
+     "description": "Measure the turning effect of a force, and combine several turning effects into a net torque with a direction.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.torque",
+       "title": "Torque: the turning effect of a force",
+       "summary": "Why where and how you push matters as much as how hard: τ = rF sin θ and the lever arm.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u5.torque-magnitude"
+       ]
+      },
+      {
+       "id": "physics-1.l.u5.net-torque",
+       "title": "Net torque and the direction of rotation",
+       "summary": "Give torques signs, add them up, and predict which way an object will start to turn, including the torque from an object's own weight.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u5.net-torque"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.calculate-torque",
+       "kind": "exercise",
+       "title": "Calculate a torque",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.lever-arms",
+       "kind": "exercise",
+       "title": "Use lever arms and the angle of a force",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.net-torque",
+       "kind": "exercise",
+       "title": "Find the net torque and the direction of rotation",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u5.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: rotational motion and torque",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u5.t.rotational-inertia",
+     "title": "Rotational inertia",
+     "description": "Measure how hard an object is to spin up or slow down, and how that depends on where its mass is.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.inertia-point-masses",
+       "title": "Rotational inertia of point masses",
+       "summary": "The rotational version of mass: I = Σmr², and why distance from the axis counts twice.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u5.inertia-point-masses"
+       ]
+      },
+      {
+       "id": "physics-1.l.u5.inertia-shapes",
+       "title": "Shapes, axes and mass distribution",
+       "summary": "Rotational inertias of hoops, discs, spheres and rods; comparing shapes; and the parallel-axis theorem.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u5.inertia-distribution"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.point-mass-inertia",
+       "kind": "exercise",
+       "title": "Calculate the rotational inertia of point masses",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.mass-distribution",
+       "kind": "exercise",
+       "title": "Compare shapes, axes and mass distributions",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u5.t.rotational-equilibrium",
+     "title": "Rotational equilibrium",
+     "description": "Balance torques on seesaws and levers, and use both conditions for static equilibrium to find support, hinge and cable forces.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.balancing-torques",
+       "title": "Balancing torques",
+       "summary": "Newton's first law for rotation, and how to balance seesaws, levers and metre sticks.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u5.torque-balance"
+       ]
+      },
+      {
+       "id": "physics-1.l.u5.static-equilibrium",
+       "title": "Static equilibrium",
+       "summary": "Zero net force and zero net torque together: finding support forces, hinge forces and cable tensions.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u5.static-equilibrium"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.balance-seesaw",
+       "kind": "exercise",
+       "title": "Balance a seesaw or lever",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.support-forces",
+       "kind": "exercise",
+       "title": "Find the support forces on a beam",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.equilibrium-problems",
+       "kind": "exercise",
+       "title": "Choose a pivot and solve equilibrium problems",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u5.t.rotational-second-law",
+     "title": "Newton's second law for rotation",
+     "description": "Connect net torque, rotational inertia and angular acceleration, including a hanging mass on a pulley that has rotational inertia.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u5.newtons-second-law-rotation",
+       "title": "Net torque and angular acceleration",
+       "summary": "τ_net = Iα: the rotational version of F = ma, and what happens when the net torque is zero.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u5.rotational-second-law"
+       ]
+      },
+      {
+       "id": "physics-1.l.u5.pulleys",
+       "title": "Pulleys with rotational inertia",
+       "summary": "A hanging mass on a real pulley: two Newton's laws linked by a = Rα.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u5.pulley-systems"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u5.torque-angular-acceleration",
+       "kind": "exercise",
+       "title": "Relate net torque to angular acceleration",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u5.pulley-inertia",
+       "kind": "exercise",
+       "title": "Hanging mass on a pulley with rotational inertia",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u5.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: rotational inertia, equilibrium and dynamics",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u5",
+     "kind": "unit_test",
+     "title": "Unit 5 test: torque and rotational dynamics",
+     "count": 15
+    },
+    {
+     "id": "physics-1.exam.u5",
+     "kind": "exam_practice",
+     "title": "AP-style practice: torque and rotational dynamics",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "physics-1.u6",
+   "title": "Energy and Momentum of Rotating Systems",
+   "description": "Energy and momentum ideas for things that spin: rotational kinetic energy, work and power from torques, angular momentum and angular impulse, conservation of angular momentum in spins and collisions, rolling without slipping, and the motion of orbiting satellites.",
+   "topics": [
+    {
+     "id": "physics-1.u6.t.rotational-ke",
+     "title": "Rotational kinetic energy",
+     "description": "The kinetic energy stored in spinning objects, and how to account for it when objects move and spin at the same time.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.rotational-ke",
+       "title": "Kinetic energy of a spinning object",
+       "summary": "Why a wheel spinning in place has kinetic energy, where ½Iω² comes from, and why both the angular speed and the shape matter.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u6.rotational-ke"
+       ]
+      },
+      {
+       "id": "physics-1.l.u6.total-ke",
+       "title": "Spinning and moving: total kinetic energy",
+       "summary": "Objects that travel while they spin carry two kinds of kinetic energy, and energy conservation must count both, including the energy that goes into massive pulleys.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u6.total-ke"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.rotational-ke",
+       "kind": "exercise",
+       "title": "Calculate rotational kinetic energy",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.compare-ke",
+       "kind": "exercise",
+       "title": "Compare the kinetic energy of spinning and moving objects",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.pulley-energy",
+       "kind": "exercise",
+       "title": "Use energy conservation with massive pulleys",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u6.t.work-power",
+     "title": "Work and power in rotation",
+     "description": "How torques transfer energy to and from rotating objects, and how fast they do it.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.work-power",
+       "title": "Work and power from torques",
+       "summary": "A torque that turns an object through an angle does work, W = τΔθ, and delivers power P = τω. Both connect directly to rotational kinetic energy.",
+       "minutes": 18,
+       "skills": [
+        "physics-1.u6.torque-work",
+        "physics-1.u6.rotational-power"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.torque-work",
+       "kind": "exercise",
+       "title": "Find the work done by a torque",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.rotational-power",
+       "kind": "exercise",
+       "title": "Calculate rotational power",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u6.t.angular-momentum",
+     "title": "Angular momentum and angular impulse",
+     "description": "The rotational counterpart of momentum, for spinning objects and for point masses, and how torques acting over time change it.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.angular-momentum",
+       "title": "Angular momentum",
+       "summary": "Angular momentum for spinning objects (L = Iω) and for moving point masses (L = mvr⊥), and why a point mass moving in a straight line can have it.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u6.angular-momentum"
+       ]
+      },
+      {
+       "id": "physics-1.l.u6.angular-impulse",
+       "title": "Angular impulse: changing angular momentum",
+       "summary": "A net torque acting for a time changes angular momentum: τΔt = ΔL. Reading torque–time graphs, and why no torque is needed to keep something spinning.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u6.angular-impulse"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.angular-momentum",
+       "kind": "exercise",
+       "title": "Calculate angular momentum",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.angular-impulse",
+       "kind": "exercise",
+       "title": "Use angular impulse to change a spin",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u6.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: rotational energy, work, power and angular momentum",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u6.t.conservation",
+     "title": "Conservation of angular momentum",
+     "description": "When no external torque acts, angular momentum stays constant: spinning skaters, divers and stools, and collisions with rotating objects.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.conservation",
+       "title": "Conservation of angular momentum",
+       "summary": "With no external torque, Iω stays constant. Why a skater spins faster when she pulls in her arms, and where the extra kinetic energy comes from.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u6.angular-momentum-conservation"
+       ]
+      },
+      {
+       "id": "physics-1.l.u6.rotational-collisions",
+       "title": "Collisions with rotating objects",
+       "summary": "Objects that land on, hit or stick to a rotating object: conserve angular momentum about the axle or pivot, add the new rotational inertia, and expect kinetic energy to be lost.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u6.rotational-collisions"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.changing-shape",
+       "kind": "exercise",
+       "title": "Spinning objects that change shape",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.rotational-collisions",
+       "kind": "exercise",
+       "title": "Collisions with rotating objects",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u6.t.rolling",
+     "title": "Rolling without slipping",
+     "description": "Wheels and balls that roll: how speed and spin are linked, how fast different points move, and how rolling objects share their energy.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.rolling",
+       "title": "Rolling without slipping",
+       "summary": "The rolling condition v = ωR, why the contact point is momentarily at rest while the top moves at 2v, and how to tell rolling from skidding.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u6.rolling-motion"
+       ]
+      },
+      {
+       "id": "physics-1.l.u6.rolling-energy",
+       "title": "Energy of rolling objects and ramp races",
+       "summary": "How a rolling object splits its kinetic energy between moving and spinning, why shape (not mass) decides a race down a ramp, and how to find speeds and heights.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u6.rolling-energy"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.rolling-motion",
+       "kind": "exercise",
+       "title": "Link speed and spin for rolling objects",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.rolling-energy",
+       "kind": "exercise",
+       "title": "Energy of rolling objects",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.ramp-races",
+       "kind": "exercise",
+       "title": "Predict races down a ramp",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u6.t.orbits",
+     "title": "Motion of orbiting satellites",
+     "description": "Satellites and planets held in orbit by gravity: speeds and periods of circular orbits, and energy and angular momentum in circular and elliptical orbits.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u6.circular-orbits",
+       "title": "Satellites in circular orbits",
+       "summary": "Gravity as the centripetal force: orbital speed v = √(GM/r), period, why the satellite's mass doesn't matter, and why astronauts float.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u6.circular-orbits"
+       ]
+      },
+      {
+       "id": "physics-1.l.u6.orbit-energy",
+       "title": "Energy and angular momentum in orbits",
+       "summary": "Negative orbital energies, escape speed, and how conservation of energy and of angular momentum explain the changing speed of a satellite in an elliptical orbit.",
+       "minutes": 17,
+       "skills": [
+        "physics-1.u6.orbit-energy-momentum"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u6.orbital-speed-period",
+       "kind": "exercise",
+       "title": "Find orbital speeds and periods",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u6.orbit-energy-momentum",
+       "kind": "exercise",
+       "title": "Track energy and angular momentum in orbits",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u6.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: conservation, rolling and orbits",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u6",
+     "kind": "unit_test",
+     "title": "Unit 6 test: energy and momentum of rotating systems",
+     "count": 14
+    },
+    {
+     "id": "physics-1.exam.u6",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: energy and momentum of rotating systems",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "physics-1.u7",
+   "title": "Oscillations",
+   "description": "Simple harmonic motion: restoring forces and the condition for SHM, period and frequency, the mass–spring oscillator and the simple pendulum, graphs and the equation x = A cos(2πft), and the exchange of kinetic and potential energy in an oscillator.",
+   "topics": [
+    {
+     "id": "physics-1.u7.t.shm",
+     "title": "Simple harmonic motion",
+     "description": "What makes an oscillation simple harmonic, and how to describe one by its equilibrium position, amplitude and cycle.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u7.restoring-force",
+       "title": "Restoring forces and simple harmonic motion",
+       "summary": "Why some objects oscillate, and the one force law, F = −kx, that makes an oscillation simple harmonic.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u7.restoring-force"
+       ]
+      },
+      {
+       "id": "physics-1.l.u7.describing-oscillations",
+       "title": "Equilibrium, amplitude and cycles",
+       "summary": "The vocabulary for describing any oscillation, and the most common way to miscount a cycle.",
+       "minutes": 10,
+       "skills": [
+        "physics-1.u7.oscillation-description"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u7.spot-shm",
+       "kind": "exercise",
+       "title": "Recognise simple harmonic motion",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.amplitude-cycles",
+       "kind": "exercise",
+       "title": "Describe an oscillation: equilibrium, amplitude and cycles",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.hookes-law",
+       "kind": "exercise",
+       "title": "Calculate restoring forces and accelerations",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u7.t.period-frequency",
+     "title": "Period, frequency and the mass–spring oscillator",
+     "description": "Measure how often an oscillation repeats, and find what sets the period of a mass on a spring.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u7.period-frequency",
+       "title": "Period and frequency",
+       "summary": "Two ways of saying how often an oscillation repeats, and how to measure them accurately.",
+       "minutes": 10,
+       "skills": [
+        "physics-1.u7.period-frequency"
+       ]
+      },
+      {
+       "id": "physics-1.l.u7.mass-spring",
+       "title": "The mass–spring oscillator",
+       "summary": "What sets the period of a mass on a spring, how it scales, and the surprising things that do not affect it.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u7.spring-period"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u7.period-frequency",
+       "kind": "exercise",
+       "title": "Convert between period and frequency",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.spring-period",
+       "kind": "exercise",
+       "title": "Calculate the period of a mass on a spring",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.spring-scaling",
+       "kind": "exercise",
+       "title": "Predict how a spring oscillator's period changes",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u7.t.pendulum",
+     "title": "The simple pendulum",
+     "description": "Find what sets the period of a pendulum, and compare it with a mass on a spring.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u7.pendulum",
+       "title": "The simple pendulum",
+       "summary": "Why a small-angle pendulum is simple harmonic, what its period depends on, and how it differs from a spring.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u7.pendulum-period"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u7.pendulum-period",
+       "kind": "exercise",
+       "title": "Calculate a pendulum's period and length",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.what-changes-period",
+       "kind": "exercise",
+       "title": "Decide what changes a pendulum's period",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u7.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1: SHM, period and frequency",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u7.t.representing",
+     "title": "Representing and analysing SHM",
+     "description": "Follow the velocity and acceleration through a cycle, read the motion from graphs, and use the equation x = A cos(2πft).",
+     "lessons": [
+      {
+       "id": "physics-1.l.u7.through-a-cycle",
+       "title": "Velocity and acceleration through a cycle",
+       "summary": "Where the oscillator is fastest, where its acceleration is largest, and which way each points at any moment.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u7.motion-in-cycle"
+       ]
+      },
+      {
+       "id": "physics-1.l.u7.graphs-equation",
+       "title": "Graphs and the equation x = A cos(2πft)",
+       "summary": "The wave-shaped graphs of SHM, how position, velocity and acceleration line up, and how to read and use the cosine model.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u7.shm-graphs",
+        "physics-1.u7.shm-equation"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u7.key-points",
+       "kind": "exercise",
+       "title": "Find where speed, force and acceleration are greatest",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.shm-graphs",
+       "kind": "exercise",
+       "title": "Read position, velocity and acceleration graphs",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.cosine-model",
+       "kind": "exercise",
+       "title": "Use x = A cos(2πft)",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u7.t.energy",
+     "title": "Energy of simple harmonic oscillators",
+     "description": "Follow energy between kinetic and potential forms through a cycle, and use the total energy to find amplitudes and speeds.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u7.energy-exchange",
+       "title": "Energy sloshing between kinetic and potential",
+       "summary": "Where the energy of an oscillator is at each point of a cycle, and why the total stays the same.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u7.energy-exchange"
+       ]
+      },
+      {
+       "id": "physics-1.l.u7.energy-calculations",
+       "title": "Total energy and maximum speed",
+       "summary": "Use E = ½kA² to find energies, amplitudes and speeds, and predict how they scale.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u7.energy-calculations"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u7.energy-bars",
+       "kind": "exercise",
+       "title": "Track kinetic and potential energy through a cycle",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.total-energy",
+       "kind": "exercise",
+       "title": "Calculate total energy and maximum speed",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u7.amplitude-energy",
+       "kind": "exercise",
+       "title": "Reason about amplitude, energy and speed at any point",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u7.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2: representing SHM and energy",
+       "count": 7
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u7",
+     "kind": "unit_test",
+     "title": "Unit 7 test: oscillations",
+     "count": 15
+    },
+    {
+     "id": "physics-1.exam.u7",
+     "kind": "exam_practice",
+     "title": "AP-style practice set: oscillations",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "physics-1.u8",
+   "title": "Fluids",
+   "description": "How liquids and gases push and flow: density and floating, pressure and how it grows with depth, Pascal's principle and hydraulics, buoyant forces and Archimedes' principle, and moving fluids described by the continuity equation and Bernoulli's equation.",
+   "topics": [
+    {
+     "id": "physics-1.u8.t.density",
+     "title": "Internal structure and density",
+     "description": "How tightly matter is packed, and how comparing densities predicts what floats and what sinks.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u8.density",
+       "title": "Density: how tightly matter is packed",
+       "summary": "What density measures, how to calculate it, how to convert its units, and why cutting an object in half doesn't change it.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u8.density"
+       ]
+      },
+      {
+       "id": "physics-1.l.u8.float-sink",
+       "title": "Floating, sinking and comparing densities",
+       "summary": "Why the density comparison, not the weight, decides whether something floats, and how ships, submarines and fish use average density.",
+       "minutes": 11,
+       "skills": [
+        "physics-1.u8.float-sink"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u8.density-calc",
+       "kind": "exercise",
+       "title": "Calculate density, mass and volume",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.float-sink",
+       "kind": "exercise",
+       "title": "Predict floating and sinking",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u8.t.pressure",
+     "title": "Pressure and depth",
+     "description": "Pressure as force spread over an area, how it grows with depth in a liquid, and the difference between gauge and absolute pressure.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u8.pressure",
+       "title": "Pressure: force spread over an area",
+       "summary": "What pressure is, why it matters more than force for sinking, cutting and crushing, and how big atmospheric pressure really is.",
+       "minutes": 11,
+       "skills": [
+        "physics-1.u8.pressure-force-area"
+       ]
+      },
+      {
+       "id": "physics-1.l.u8.pressure-depth",
+       "title": "Pressure with depth: gauge and absolute",
+       "summary": "Why pressure grows by ρgh as you go down in a liquid, why the container's shape doesn't matter, and how gauge pressure differs from absolute pressure.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u8.pressure-depth",
+        "physics-1.u8.gauge-absolute"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u8.pressure-force-area",
+       "kind": "exercise",
+       "title": "Calculate pressure from force and area",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.pressure-depth",
+       "kind": "exercise",
+       "title": "Find the pressure at a depth",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.gauge-absolute",
+       "kind": "exercise",
+       "title": "Work with gauge and absolute pressure",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u8.t.pascal",
+     "title": "Pascal's principle and hydraulics",
+     "description": "How an enclosed fluid passes on a pressure change, and how hydraulic machines use that to multiply force.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u8.pascal",
+       "title": "Pascal's principle and hydraulic lifts",
+       "summary": "A pressure change in an enclosed fluid reaches every part of it, which lets a small force on a small piston hold up a car, at the cost of distance.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u8.pascal"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u8.hydraulic-forces",
+       "kind": "exercise",
+       "title": "Size the forces in a hydraulic lift",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.hydraulic-work",
+       "kind": "exercise",
+       "title": "Trade force for distance in hydraulics",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u8.1",
+       "kind": "skill_quiz",
+       "title": "Quiz 1",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u8.t.buoyancy",
+     "title": "Fluids and Newton's laws: buoyancy",
+     "description": "Where the buoyant force comes from, how big it is, and how it combines with weight and other forces for objects that sink, hang or float.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u8.buoyant-force",
+       "title": "Buoyant force and Archimedes' principle",
+       "summary": "Why pressure differences push up on anything in a fluid, and why that push equals the weight of the fluid pushed aside.",
+       "minutes": 14,
+       "skills": [
+        "physics-1.u8.buoyant-force"
+       ]
+      },
+      {
+       "id": "physics-1.l.u8.apparent-weight-floating",
+       "title": "Apparent weight and floating objects",
+       "summary": "Newton's laws with a buoyant force: why things feel lighter under water, how weighing in water reveals density, and how much of a floating object sits below the surface.",
+       "minutes": 16,
+       "skills": [
+        "physics-1.u8.apparent-weight",
+        "physics-1.u8.floating-fraction"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u8.buoyant-force",
+       "kind": "exercise",
+       "title": "Calculate buoyant forces",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.apparent-weight",
+       "kind": "exercise",
+       "title": "Weigh and lift objects under water",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.floating-fraction",
+       "kind": "exercise",
+       "title": "Find how much of a floating object is submerged",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "id": "physics-1.u8.t.flow",
+     "title": "Fluids and conservation laws: flow",
+     "description": "Moving fluids: conservation of mass gives the continuity equation, and conservation of energy gives Bernoulli's equation.",
+     "lessons": [
+      {
+       "id": "physics-1.l.u8.continuity",
+       "title": "Flow rate and the continuity equation",
+       "summary": "Why a fluid speeds up where a pipe narrows: the same volume has to pass every point each second.",
+       "minutes": 12,
+       "skills": [
+        "physics-1.u8.continuity"
+       ]
+      },
+      {
+       "id": "physics-1.l.u8.bernoulli",
+       "title": "Bernoulli's equation",
+       "summary": "Energy conservation for a flowing fluid, and the surprising consequence that faster-moving fluid is at lower pressure.",
+       "minutes": 15,
+       "skills": [
+        "physics-1.u8.bernoulli"
+       ]
+      },
+      {
+       "id": "physics-1.l.u8.bernoulli-applications",
+       "title": "Bernoulli at work: jets, roofs and draining tanks",
+       "summary": "Torricelli's result for the speed of liquid leaving a tank, and how the speed–pressure trade-off explains roofs, curtains and lift.",
+       "minutes": 13,
+       "skills": [
+        "physics-1.u8.bernoulli"
+       ]
+      }
+     ],
+     "sets": [
+      {
+       "id": "physics-1.ex.u8.continuity",
+       "kind": "exercise",
+       "title": "Use the continuity equation",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.bernoulli",
+       "kind": "exercise",
+       "title": "Apply Bernoulli's equation in pipes",
+       "count": 5
+      },
+      {
+       "id": "physics-1.ex.u8.torricelli",
+       "kind": "exercise",
+       "title": "Jets from tanks and speed–pressure effects",
+       "count": 5
+      },
+      {
+       "id": "physics-1.quiz.u8.2",
+       "kind": "skill_quiz",
+       "title": "Quiz 2",
+       "count": 6
+      }
+     ]
+    }
+   ],
+   "tests": [
+    {
+     "id": "physics-1.test.u8",
+     "kind": "unit_test",
+     "title": "Unit 8 test: fluids",
+     "count": 13
+    },
+    {
+     "id": "physics-1.exam.u8",
+     "kind": "exam_practice",
+     "title": "AP-style practice: fluids",
+     "count": 7
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "physics-1.position-displacement": {
+   "name": "Position and displacement",
+   "description": "Describe where an object is using an origin and a sign convention, and find its displacement as a signed change in position.",
+   "unit": 1,
+   "prerequisites": []
+  },
+  "physics-1.distance-vs-displacement": {
+   "name": "Distance vs displacement",
+   "description": "Tell the total distance travelled apart from the displacement, especially when an object reverses direction.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.position-displacement"
+   ]
+  },
+  "physics-1.average-velocity-speed": {
+   "name": "Average velocity and average speed",
+   "description": "Calculate average velocity from displacement and average speed from distance, and explain why they can differ.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.distance-vs-displacement"
+   ]
+  },
+  "physics-1.velocity-sign-direction": {
+   "name": "Velocity: sign and direction",
+   "description": "Interpret instantaneous velocity, using its sign for direction and its magnitude for speed.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.average-velocity-speed"
+   ]
+  },
+  "physics-1.acceleration-concept": {
+   "name": "Acceleration",
+   "description": "Define acceleration as the rate of change of velocity, calculate it with signs and units, and recognise that it can be non-zero when velocity is zero.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.velocity-sign-direction"
+   ]
+  },
+  "physics-1.speeding-slowing": {
+   "name": "Speeding up or slowing down",
+   "description": "Decide whether an object is speeding up or slowing down by comparing the signs of its velocity and acceleration.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.xt-graphs": {
+   "name": "Position–time graphs",
+   "description": "Read position from the height and velocity from the slope of a position–time graph, and match graph shapes to motions.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.velocity-sign-direction"
+   ]
+  },
+  "physics-1.vt-graphs": {
+   "name": "Velocity–time graphs",
+   "description": "Read velocity from the height, acceleration from the slope and displacement from the area of a velocity–time graph.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.acceleration-concept",
+    "physics-1.xt-graphs"
+   ]
+  },
+  "physics-1.kinematic-equations": {
+   "name": "Constant-acceleration equations",
+   "description": "Choose and apply the three constant-acceleration equations, including turnaround points and free fall.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.speeding-slowing",
+    "physics-1.vt-graphs"
+   ]
+  },
+  "physics-1.scalars-vectors": {
+   "name": "Scalars and vectors",
+   "description": "Tell scalar quantities (size only) from vector quantities (size and direction), and add vectors by drawing them head to tail, including the special cases of parallel and perpendicular vectors.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.distance-vs-displacement"
+   ]
+  },
+  "physics-1.vector-components": {
+   "name": "Vector components",
+   "description": "Resolve a vector into perpendicular components with sine and cosine, add vectors by components, and recover a magnitude and direction from components.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.scalars-vectors"
+   ]
+  },
+  "physics-1.relative-velocity-1d": {
+   "name": "Reference frames and relative velocity in one dimension",
+   "description": "Describe motion from different reference frames and combine velocities along a line, such as walking on a moving walkway or one car seen from another.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.velocity-sign-direction"
+   ]
+  },
+  "physics-1.relative-velocity-2d": {
+   "name": "Relative velocity in two dimensions",
+   "description": "Add perpendicular relative velocities as vectors for boats in a current and aircraft in a wind, including crossing times, downstream drift and aiming upstream.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.relative-velocity-1d",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.projectile-horizontal": {
+   "name": "Horizontally launched projectiles",
+   "description": "Treat a projectile's horizontal and vertical motions independently, linked only by time, to find the time of flight, horizontal distance and landing velocity of a horizontal launch.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.kinematic-equations",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.projectile-angled": {
+   "name": "Projectiles launched at an angle",
+   "description": "Resolve an angled launch velocity into components and find the time to the top, maximum height, time of flight and range, recognising what is and is not zero at the top of the path.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.projectile-horizontal"
+   ]
+  },
+  "physics-1.u1.motion-diagrams": {
+   "name": "Motion diagrams",
+   "description": "Read and build motion diagrams (dots at equal time intervals with velocity and acceleration arrows) and use them to tell constant velocity, speeding up, slowing down and turning around apart.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.u1.graph-connections": {
+   "name": "Connecting position, velocity and acceleration graphs",
+   "description": "Translate one motion between its position–time, velocity–time and acceleration–time graphs using slopes (going down the chain) and areas (going up it).",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.xt-graphs",
+    "physics-1.vt-graphs"
+   ]
+  },
+  "physics-1.u1.free-fall-concepts": {
+   "name": "Free fall: reasoning",
+   "description": "Explain free fall as motion with only gravity acting: the same downward acceleration for every object, at every point of the flight, whether it is rising, at the top or falling.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.u1.free-fall-calculations": {
+   "name": "Free fall: calculations",
+   "description": "Apply the constant-acceleration equations with a = −9.8 m/s² (up positive) to drops, upward throws and downward throws, including objects launched from a height.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.u1.free-fall-concepts",
+    "physics-1.kinematic-equations"
+   ]
+  },
+  "physics-1.u1.motion-data": {
+   "name": "Reading motion data tables",
+   "description": "Extract velocities and accelerations from tables of position or velocity against time, decide whether the velocity or acceleration is constant, and spot the pattern of position changes in equal time intervals.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.average-velocity-speed",
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.u1.linearization": {
+   "name": "Linearizing data and proportional reasoning",
+   "description": "Choose what to plot so that motion data fall on a straight line (for example position against time squared), interpret the slope and intercept physically, and predict how one quantity scales when another changes.",
+   "unit": 1,
+   "prerequisites": [
+    "physics-1.u1.motion-data",
+    "physics-1.kinematic-equations"
+   ]
+  },
+  "physics-1.u2.systems-com": {
+   "name": "Systems and center of mass",
+   "description": "Choose a system, sort the forces on it into internal and external, locate its center of mass, and recognise that only external forces change the motion of the center of mass.",
+   "unit": 2,
+   "prerequisites": []
+  },
+  "physics-1.u2.free-body-diagrams": {
+   "name": "Forces and free-body diagrams",
+   "description": "Identify every force acting on an object (each with an agent), draw a free-body diagram, and use it to find normal forces and the net force.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.systems-com",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u2.third-law": {
+   "name": "Newton's third law",
+   "description": "Identify interaction (third-law) force pairs, recognise that they are equal in size, opposite in direction and act on different objects, and use them to explain propulsion and collisions.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.free-body-diagrams"
+   ]
+  },
+  "physics-1.u2.equilibrium": {
+   "name": "Newton's first law and equilibrium",
+   "description": "Use Newton's first law to link zero net force with constant velocity, and solve translational equilibrium problems by making the force components in each direction sum to zero.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.free-body-diagrams",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u2.second-law": {
+   "name": "Newton's second law",
+   "description": "Apply a = F_net / m to a single object: find the net force from a free-body diagram, then the acceleration (or a required force), and link it to kinematics.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.equilibrium",
+    "physics-1.acceleration-concept",
+    "physics-1.kinematic-equations"
+   ]
+  },
+  "physics-1.u2.connected-objects": {
+   "name": "Connected objects",
+   "description": "Analyse blocks in contact and objects joined by strings over pulleys (including Atwood machines), using the whole system for the acceleration and a single object for an internal force.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.second-law",
+    "physics-1.u2.third-law"
+   ]
+  },
+  "physics-1.u2.inclines": {
+   "name": "Objects on inclines",
+   "description": "Resolve gravity into components parallel and perpendicular to a ramp and find normal forces, accelerations and holding forces on inclines.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.second-law",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u2.gravitation": {
+   "name": "Universal gravitation",
+   "description": "Use Newton's law of universal gravitation, including inverse-square scaling, to find gravitational forces and the gravitational field strength g on or above a planet.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.free-body-diagrams"
+   ]
+  },
+  "physics-1.u2.apparent-weight": {
+   "name": "Weight and apparent weight",
+   "description": "Distinguish mass from weight, compute weight as mg, and find the reading of a scale (the normal force) in an accelerating elevator or in free fall.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.second-law",
+    "physics-1.u2.gravitation"
+   ]
+  },
+  "physics-1.u2.friction": {
+   "name": "Static and kinetic friction",
+   "description": "Use f_k = μ_k N for sliding, treat static friction as whatever is needed up to μ_s N, and solve level-surface, angled-pull and incline problems with friction.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.second-law",
+    "physics-1.u2.free-body-diagrams"
+   ]
+  },
+  "physics-1.u2.springs": {
+   "name": "Spring forces",
+   "description": "Apply Hooke's law, F = kx with x the stretch or compression from natural length, and use spring forces in equilibrium and second-law problems.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.equilibrium"
+   ]
+  },
+  "physics-1.u2.circular-motion": {
+   "name": "Centripetal acceleration",
+   "description": "Describe uniform circular motion: velocity tangent to the circle, acceleration v²/r toward the center, and speed from the period, v = 2πr/T.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.acceleration-concept",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u2.circular-forces": {
+   "name": "Forces in circular motion",
+   "description": "Identify which real forces supply the centripetal net force and apply F_net = mv²/r to flat curves, strings, vertical circles (top and bottom) and circular orbits.",
+   "unit": 2,
+   "prerequisites": [
+    "physics-1.u2.circular-motion",
+    "physics-1.u2.second-law"
+   ]
+  },
+  "physics-1.u3.kinetic-energy": {
+   "name": "Translational kinetic energy",
+   "description": "Calculate kinetic energy from mass and speed, reason about how it scales with speed and mass, and recognise it as a scalar that is never negative.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.kinematic-equations"
+   ]
+  },
+  "physics-1.u3.work-constant-force": {
+   "name": "Work done by a constant force",
+   "description": "Calculate the work done by a constant force with W = Fd cos θ, decide whether it is positive, negative or zero, and add the work of several forces.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u3.work-by-forces": {
+   "name": "Work done by gravity, friction and contact forces",
+   "description": "Find the work done by gravity (which depends only on the change in height), by kinetic and static friction, and by normal and tension forces, and total the work on an object.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.work-constant-force"
+   ]
+  },
+  "physics-1.u3.work-graphs": {
+   "name": "Work from force–position graphs",
+   "description": "Find the work done by a changing force as the signed area under a force–position graph, including the triangle under a spring's force line.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.work-constant-force"
+   ]
+  },
+  "physics-1.u3.work-energy-theorem": {
+   "name": "The work–energy theorem",
+   "description": "Use net work = change in kinetic energy to find speeds, forces and stopping distances, and explain why equal changes in speed need unequal amounts of work.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.kinetic-energy",
+    "physics-1.u3.work-constant-force"
+   ]
+  },
+  "physics-1.u3.gravitational-pe": {
+   "name": "Gravitational potential energy",
+   "description": "Calculate changes in the gravitational potential energy of an object–Earth system near Earth's surface, relate them to the work done by gravity, and recognise that the zero level is a free choice.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.work-by-forces"
+   ]
+  },
+  "physics-1.u3.spring-pe": {
+   "name": "Spring forces and elastic potential energy",
+   "description": "Use Hooke's law to relate a spring's force and stretch, and calculate the elastic potential energy ½kx², including how it scales with stretch and how it changes between two stretches.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.work-graphs"
+   ]
+  },
+  "physics-1.u3.energy-systems": {
+   "name": "Systems and energy bar charts",
+   "description": "Choose a system, decide which interactions are internal (potential energy) and which are external (work), and use energy bar charts to track energy stores and transfers.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.gravitational-pe",
+    "physics-1.u3.spring-pe"
+   ]
+  },
+  "physics-1.u3.energy-conservation": {
+   "name": "Conservation of mechanical energy",
+   "description": "Apply conservation of mechanical energy to falls, ramps, pendulums, roller coasters and spring launches, and recognise when mass and path shape do and do not matter.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.energy-systems",
+    "physics-1.u3.work-energy-theorem"
+   ]
+  },
+  "physics-1.u3.nonconservative-work": {
+   "name": "Friction, internal energy and external work",
+   "description": "Account for energy converted into internal energy by friction and air resistance, and for work done by external forces, when mechanical energy is not conserved.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.energy-conservation",
+    "physics-1.u3.work-by-forces"
+   ]
+  },
+  "physics-1.u3.average-power": {
+   "name": "Average power",
+   "description": "Calculate average power as the rate at which work is done or energy is transferred, and use it to find energies and times.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.work-constant-force"
+   ]
+  },
+  "physics-1.u3.power-force-velocity": {
+   "name": "Power, force and velocity",
+   "description": "Use P = Fv (and P = Fv cos θ) for a force acting on a moving object, including the power needed to keep a vehicle moving at constant speed.",
+   "unit": 3,
+   "prerequisites": [
+    "physics-1.u3.average-power"
+   ]
+  },
+  "physics-1.u4.momentum-definition": {
+   "name": "Momentum of an object",
+   "description": "Calculate momentum as mass times velocity, treat it as a vector with a sign along a line, compare momenta, and add the momenta of several objects in a system.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.velocity-sign-direction"
+   ]
+  },
+  "physics-1.u4.change-in-momentum": {
+   "name": "Change in momentum",
+   "description": "Find the change in an object's momentum as final minus initial momentum with signs, including stops, speed changes and bounces where the direction reverses.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.momentum-definition"
+   ]
+  },
+  "physics-1.u4.impulse-average-force": {
+   "name": "Impulse and average force",
+   "description": "Use the impulse–momentum theorem, J = F_avg Δt = Δp, to find impulses, average forces, contact times and velocities after a push.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.change-in-momentum"
+   ]
+  },
+  "physics-1.u4.force-time-graphs": {
+   "name": "Impulse from force–time graphs",
+   "description": "Find impulse as the signed area under a force–time graph, including triangles and combined shapes, and use it to find velocities and average forces.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.impulse-average-force"
+   ]
+  },
+  "physics-1.u4.collision-time-safety": {
+   "name": "Stopping time and safety",
+   "description": "Explain and calculate how lengthening the time of a collision with the same change in momentum reduces the average force, as in airbags, crumple zones, mats and bending your knees.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.impulse-average-force"
+   ]
+  },
+  "physics-1.u4.systems-external-forces": {
+   "name": "Systems, internal and external forces",
+   "description": "Choose a system, classify forces as internal or external, and decide when the system's total momentum is conserved, using Newton's third law to show that internal forces give equal and opposite impulses.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.impulse-average-force"
+   ]
+  },
+  "physics-1.u4.conservation-1d": {
+   "name": "Conservation of momentum in one dimension",
+   "description": "Apply conservation of momentum to collisions along a line to find an unknown velocity or mass, keeping track of signs.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.systems-external-forces",
+    "physics-1.u4.momentum-definition"
+   ]
+  },
+  "physics-1.u4.perfectly-inelastic": {
+   "name": "Perfectly inelastic collisions",
+   "description": "Find the common velocity of objects that stick together, including objects moving toward each other, and work backward to an initial speed or mass.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.conservation-1d"
+   ]
+  },
+  "physics-1.u4.collision-kinetic-energy": {
+   "name": "Kinetic energy in collisions",
+   "description": "Compare total kinetic energy before and after a collision to classify it as elastic, inelastic or perfectly inelastic, and recognise that momentum is conserved in all of them while kinetic energy may not be.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.conservation-1d"
+   ]
+  },
+  "physics-1.u4.explosions-recoil": {
+   "name": "Explosions and recoil",
+   "description": "Use conservation of momentum for objects that push apart, explode or recoil, including systems already moving, and relate the pieces' speeds and kinetic energies to their masses.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.conservation-1d"
+   ]
+  },
+  "physics-1.u4.momentum-2d": {
+   "name": "Momentum in two dimensions",
+   "description": "Treat momentum as a vector in a plane: resolve it into components, add perpendicular momenta, and conserve the x- and y-components separately in perpendicular collisions and explosions.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.conservation-1d",
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u4.center-of-mass-velocity": {
+   "name": "Velocity of the center of mass",
+   "description": "Find the velocity of a system's center of mass as total momentum divided by total mass, and use the fact that it changes only when a net external force acts, through collisions and explosions alike.",
+   "unit": 4,
+   "prerequisites": [
+    "physics-1.u4.conservation-1d"
+   ]
+  },
+  "physics-1.u5.angular-quantities": {
+   "name": "Angular position, velocity and acceleration",
+   "description": "Measure angles in radians, convert from degrees, revolutions and rpm, and find angular displacement, angular velocity and angular acceleration with their signs.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.position-displacement",
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.u5.rotational-kinematics": {
+   "name": "Constant angular acceleration",
+   "description": "Choose and apply the constant-angular-acceleration equations, including stopping problems, revolution counts and proportional reasoning.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.angular-quantities",
+    "physics-1.kinematic-equations"
+   ]
+  },
+  "physics-1.u5.linear-angular": {
+   "name": "Linking linear and angular motion",
+   "description": "Use s = rθ, v = rω and a_t = rα for points on rotating objects, rolling wheels and belt-linked pulleys, recognising that a rigid object shares one angular velocity.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.angular-quantities"
+   ]
+  },
+  "physics-1.u5.rotating-accelerations": {
+   "name": "Centripetal and tangential acceleration",
+   "description": "Find the centripetal acceleration rω² and the tangential acceleration rα of a point on a rotating object, and combine them.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.linear-angular"
+   ]
+  },
+  "physics-1.u5.torque-magnitude": {
+   "name": "Calculating torque",
+   "description": "Calculate torque with τ = rF sin θ or force times lever arm, and explain how the size, position and direction of a force change its turning effect.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.vector-components"
+   ]
+  },
+  "physics-1.u5.net-torque": {
+   "name": "Direction of rotation and net torque",
+   "description": "Assign a sign to each torque from the direction it tends to turn an object, add torques to find the net torque, and predict which way an object will start to rotate.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.torque-magnitude"
+   ]
+  },
+  "physics-1.u5.inertia-point-masses": {
+   "name": "Rotational inertia of point masses",
+   "description": "Calculate rotational inertia as I = Σmr² for point masses, and reason about how it changes with mass, distance and choice of axis.",
+   "unit": 5,
+   "prerequisites": []
+  },
+  "physics-1.u5.inertia-distribution": {
+   "name": "Mass distribution and extended objects",
+   "description": "Use given formulas for hoops, discs, spheres and rods, compare objects by how their mass is distributed, and apply the parallel-axis theorem.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.inertia-point-masses"
+   ]
+  },
+  "physics-1.u5.torque-balance": {
+   "name": "Balancing torques",
+   "description": "Apply zero net torque to seesaws, levers and metre sticks to find an unknown force, mass or position, including the weight of the beam itself.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.net-torque"
+   ]
+  },
+  "physics-1.u5.static-equilibrium": {
+   "name": "Static equilibrium",
+   "description": "Use both conditions for static equilibrium (zero net force and zero net torque) to find support, hinge and cable forces, choosing a convenient pivot.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.torque-balance"
+   ]
+  },
+  "physics-1.u5.rotational-second-law": {
+   "name": "Newton's second law for rotation",
+   "description": "Apply τ_net = Iα to find angular acceleration, torque or rotational inertia, combine it with rotational kinematics, and recognise that zero net torque means constant angular velocity.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.net-torque",
+    "physics-1.u5.inertia-point-masses",
+    "physics-1.u5.rotational-kinematics"
+   ]
+  },
+  "physics-1.u5.pulley-systems": {
+   "name": "Pulleys with rotational inertia",
+   "description": "Analyse a hanging mass on a pulley that has rotational inertia, linking the block's acceleration to the pulley's angular acceleration and finding the acceleration and tension.",
+   "unit": 5,
+   "prerequisites": [
+    "physics-1.u5.rotational-second-law",
+    "physics-1.u5.linear-angular"
+   ]
+  },
+  "physics-1.u6.rotational-ke": {
+   "name": "Rotational kinetic energy",
+   "description": "Calculate and compare the kinetic energy of a spinning object with K = ½Iω², using angular speed in rad/s and accounting for how the mass is distributed.",
+   "unit": 6,
+   "prerequisites": []
+  },
+  "physics-1.u6.total-ke": {
+   "name": "Kinetic energy of systems that move and spin",
+   "description": "Add translational and rotational kinetic energy for objects that move while spinning, and apply energy conservation to systems with spinning parts such as massive pulleys.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.rotational-ke"
+   ]
+  },
+  "physics-1.u6.torque-work": {
+   "name": "Work done by a torque",
+   "description": "Calculate the work done by a constant torque as W = τΔθ (angle in radians), decide its sign, and use the rotational work–energy theorem to find speeds and angles.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.rotational-ke"
+   ]
+  },
+  "physics-1.u6.rotational-power": {
+   "name": "Rotational power",
+   "description": "Calculate power delivered by a torque as P = τω or as energy per unit time, convert rev/min to rad/s, and reason about the torque–speed trade-off at fixed power.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.torque-work"
+   ]
+  },
+  "physics-1.u6.angular-momentum": {
+   "name": "Angular momentum",
+   "description": "Calculate angular momentum as L = Iω for a rigid object and L = mvr⊥ for a point mass (including one moving in a straight line), with signs for the sense of rotation.",
+   "unit": 6,
+   "prerequisites": []
+  },
+  "physics-1.u6.angular-impulse": {
+   "name": "Angular impulse",
+   "description": "Relate net torque, time and change in angular momentum (τΔt = ΔL), including areas under torque–time graphs, opposing torques and stopping times.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.angular-momentum"
+   ]
+  },
+  "physics-1.u6.angular-momentum-conservation": {
+   "name": "Conservation of angular momentum",
+   "description": "Apply I₁ω₁ = I₂ω₂ when no external torque acts and a system changes shape, and explain why rotational kinetic energy changes even though angular momentum does not.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.angular-momentum"
+   ]
+  },
+  "physics-1.u6.rotational-collisions": {
+   "name": "Collisions with rotating objects",
+   "description": "Use conservation of angular momentum about a pivot or axle for objects that hit, land on or stick to rotating objects, and decide which quantities are and are not conserved.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.angular-momentum-conservation"
+   ]
+  },
+  "physics-1.u6.rolling-motion": {
+   "name": "Rolling without slipping",
+   "description": "Link a rolling object's speed and spin with v = ωR, find the speeds of points on a rolling wheel, convert between distance and revolutions, and tell rolling from skidding.",
+   "unit": 6,
+   "prerequisites": []
+  },
+  "physics-1.u6.rolling-energy": {
+   "name": "Energy of rolling objects",
+   "description": "Split a rolling object's kinetic energy between translation and rotation, find speeds and heights with energy conservation, and predict which shape wins a race down a ramp.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.rolling-motion",
+    "physics-1.u6.total-ke"
+   ]
+  },
+  "physics-1.u6.circular-orbits": {
+   "name": "Satellites in circular orbits",
+   "description": "Use gravity as the centripetal force to find orbital speed, period, orbit radius or central mass, and explain weightlessness and why orbital speed does not depend on the satellite's mass.",
+   "unit": 6,
+   "prerequisites": []
+  },
+  "physics-1.u6.orbit-energy-momentum": {
+   "name": "Energy and angular momentum in orbits",
+   "description": "Apply conservation of angular momentum and of energy to orbits: speeds at the near and far points of an ellipse, the signs of orbital energies, energy to change orbit and escape speed.",
+   "unit": 6,
+   "prerequisites": [
+    "physics-1.u6.circular-orbits",
+    "physics-1.u6.angular-momentum"
+   ]
+  },
+  "physics-1.u7.restoring-force": {
+   "name": "Restoring forces and the condition for SHM",
+   "description": "Identify a restoring force that points toward equilibrium and is proportional to displacement (F = −kx), use Hooke's law, and decide whether a motion is simple harmonic.",
+   "unit": 7,
+   "prerequisites": []
+  },
+  "physics-1.u7.oscillation-description": {
+   "name": "Equilibrium, amplitude and cycles",
+   "description": "Describe an oscillation by its equilibrium position, amplitude and cycle, including the distance covered in a cycle and where the object is after a fraction of a cycle.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.restoring-force",
+    "physics-1.position-displacement"
+   ]
+  },
+  "physics-1.u7.period-frequency": {
+   "name": "Period and frequency",
+   "description": "Relate period and frequency (T = 1/f), find them from timing data, and use them to count cycles or find elapsed times.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.oscillation-description"
+   ]
+  },
+  "physics-1.u7.spring-period": {
+   "name": "Period of a mass–spring oscillator",
+   "description": "Calculate and reason with T = 2π√(m/k): solve for mass or spring constant, predict how the period scales, and recognise that amplitude and gravity do not affect it.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.restoring-force",
+    "physics-1.u7.period-frequency"
+   ]
+  },
+  "physics-1.u7.pendulum-period": {
+   "name": "Period of a simple pendulum",
+   "description": "Calculate and reason with T = 2π√(L/g) for small angles: solve for length or g, predict scaling, and recognise that mass and small amplitudes do not affect the period.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.period-frequency"
+   ]
+  },
+  "physics-1.u7.motion-in-cycle": {
+   "name": "Velocity and acceleration through a cycle",
+   "description": "Identify where in a cycle the speed, restoring force and acceleration are zero or greatest, give their directions at any point, and decide whether the object is speeding up or slowing down.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.restoring-force",
+    "physics-1.u7.oscillation-description",
+    "physics-1.acceleration-concept"
+   ]
+  },
+  "physics-1.u7.shm-graphs": {
+   "name": "Graphs of simple harmonic motion",
+   "description": "Read amplitude and period from position–time graphs, connect position, velocity and acceleration graphs, and describe phase differences qualitatively.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.motion-in-cycle",
+    "physics-1.xt-graphs",
+    "physics-1.vt-graphs"
+   ]
+  },
+  "physics-1.u7.shm-equation": {
+   "name": "Using x = A cos(2πft)",
+   "description": "Read amplitude, frequency and period from x = A cos(2πft), evaluate position at a given time in radians, write the equation from a description, and relate sine and cosine starts to phase.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.shm-graphs",
+    "physics-1.u7.period-frequency"
+   ]
+  },
+  "physics-1.u7.energy-exchange": {
+   "name": "Energy exchange in an oscillator",
+   "description": "Track how energy moves between kinetic energy and elastic or gravitational potential energy through a cycle, with the total constant for an ideal oscillator, and explain damping.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.motion-in-cycle"
+   ]
+  },
+  "physics-1.u7.energy-calculations": {
+   "name": "Total energy, maximum speed and speed at any point",
+   "description": "Use E = ½kA² and energy conservation to find total energy, amplitude, maximum speed and the speed at any displacement, and predict how they scale with amplitude, mass and stiffness.",
+   "unit": 7,
+   "prerequisites": [
+    "physics-1.u7.energy-exchange",
+    "physics-1.u7.spring-period"
+   ]
+  },
+  "physics-1.u8.density": {
+   "name": "Density",
+   "description": "Calculate density, mass and volume with ρ = m/V, convert between g/cm³ and kg/m³, and recognise density as a property of a material that does not depend on the size of the sample.",
+   "unit": 8,
+   "prerequisites": []
+  },
+  "physics-1.u8.float-sink": {
+   "name": "Floating and sinking",
+   "description": "Predict whether an object floats, sinks or stays suspended by comparing its (average) density with the fluid's, and explain why mass or size alone does not decide.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.density"
+   ]
+  },
+  "physics-1.u8.pressure-force-area": {
+   "name": "Pressure as force per area",
+   "description": "Use P = F/A to find pressure, force or area, convert areas to square metres, and explain everyday effects of spreading a force over a larger or smaller area.",
+   "unit": 8,
+   "prerequisites": []
+  },
+  "physics-1.u8.pressure-depth": {
+   "name": "Pressure with depth",
+   "description": "Apply P = P₀ + ρgh in a still liquid, including pressure differences between depths and layered liquids, and explain why pressure depends on depth but not on the shape or volume of the container.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.pressure-force-area",
+    "physics-1.u8.density"
+   ]
+  },
+  "physics-1.u8.gauge-absolute": {
+   "name": "Atmospheric, gauge and absolute pressure",
+   "description": "Distinguish absolute pressure (measured from vacuum) from gauge pressure (measured relative to the atmosphere), convert between them, and explain effects of atmospheric pressure such as drinking straws and barometers.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.pressure-force-area"
+   ]
+  },
+  "physics-1.u8.pascal": {
+   "name": "Pascal's principle and hydraulics",
+   "description": "Use Pascal's principle to relate forces, areas and piston distances in hydraulic systems, and explain why a hydraulic lift multiplies force but not energy.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.pressure-force-area"
+   ]
+  },
+  "physics-1.u8.buoyant-force": {
+   "name": "Buoyant force and Archimedes' principle",
+   "description": "Explain the buoyant force as the result of pressure increasing with depth, and calculate it with Archimedes' principle, F_B = ρ_fluid V_displaced g, for submerged and partly submerged objects.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.pressure-depth",
+    "physics-1.u8.float-sink"
+   ]
+  },
+  "physics-1.u8.apparent-weight": {
+   "name": "Apparent weight in a fluid",
+   "description": "Apply Newton's laws to objects in fluids: find apparent weight, the force needed to lift or hold a submerged object, normal forces and accelerations, and use weight readings in air and fluid to find densities.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.buoyant-force"
+   ]
+  },
+  "physics-1.u8.floating-fraction": {
+   "name": "Floating objects and fraction submerged",
+   "description": "Use the floating condition (buoyant force equals weight) to find the fraction of an object submerged, the density of a floating object, and how much load a floating object can carry.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.buoyant-force"
+   ]
+  },
+  "physics-1.u8.continuity": {
+   "name": "The continuity equation",
+   "description": "Use volume flow rate and the continuity equation A₁v₁ = A₂v₂ for incompressible flow, including pipes given by diameter and branching flows.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.density"
+   ]
+  },
+  "physics-1.u8.bernoulli": {
+   "name": "Bernoulli's equation",
+   "description": "Apply Bernoulli's equation as energy conservation for a flowing fluid: the speed–pressure trade-off in horizontal pipes, flow with height changes, Torricelli's result for flow from a tank, and everyday Bernoulli effects.",
+   "unit": 8,
+   "prerequisites": [
+    "physics-1.u8.continuity",
+    "physics-1.u8.pressure-depth"
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.position-displacement",
+   "lessonTitle": "Position, displacement and distance",
+   "html": "Δ<i>x</i> = <i>x</i><sub>f</sub> − <i>x</i><sub>i</sub>",
+   "caption": "Displacement: final position minus initial position. Positive means a net move in the positive direction."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.velocity",
+   "lessonTitle": "Velocity: how fast and which way",
+   "html": "<i>v</i><sub>avg</sub> = <sup>Δ<i>x</i></sup>⁄<sub>Δ<i>t</i></sub> = (<i>x</i><sub>f</sub> − <i>x</i><sub>i</sub>)/(<i>t</i><sub>f</sub> − <i>t</i><sub>i</sub>)",
+   "caption": "Average velocity, in metres per second (m/s)."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.acceleration",
+   "lessonTitle": "Acceleration: how velocity changes",
+   "html": "<i>a</i><sub>avg</sub> = <sup>Δ<i>v</i></sup>⁄<sub>Δ<i>t</i></sub> = (<i>v</i><sub>f</sub> − <i>v</i><sub>i</sub>)/(<i>t</i><sub>f</sub> − <i>t</i><sub>i</sub>)",
+   "caption": "Average acceleration. When the acceleration is constant, this is the acceleration at every instant."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.u1.motion-diagrams",
+   "lessonTitle": "Motion diagrams and linked graphs",
+   "html": "Δ<i>v</i> = area under the <i>a</i>–<i>t</i> graph <br>Δ<i>x</i> = area under the <i>v</i>–<i>t</i> graph",
+   "caption": "Areas below the time axis count as negative."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.kinematic-equations",
+   "lessonTitle": "The constant-acceleration equations",
+   "html": "<i>v</i> = <i>v</i>₀ + <i>a</i><i>t</i>",
+   "caption": "From the slope: the velocity starts at v₀ and changes by a every second."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.kinematic-equations",
+   "lessonTitle": "The constant-acceleration equations",
+   "html": "<i>x</i> = <i>x</i>₀ + <i>v</i>₀<i>t</i> + <sup>1</sup>⁄<sub>2</sub><i>a</i><i>t</i>²",
+   "caption": "From the area: starting position, plus the displacement at the initial velocity, plus the extra from accelerating."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.kinematic-equations",
+   "lessonTitle": "The constant-acceleration equations",
+   "html": "<i>v</i>² = <i>v</i>₀² + 2<i>a</i> Δ<i>x</i>",
+   "caption": "Combining the first two to remove the time: useful when t is neither known nor wanted."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.u1.free-fall",
+   "lessonTitle": "Free fall",
+   "html": "<i>v</i> = <i>v</i>₀ − <i>g</i><i>t</i> <br><i>y</i> = <i>y</i>₀ + <i>v</i>₀<i>t</i> − <sup>1</sup>⁄<sub>2</sub><i>g</i><i>t</i>² <br><i>v</i>² = <i>v</i>₀² − 2<i>g</i> Δ<i>y</i>",
+   "caption": "Up positive, g = 9.8 m/s² (a positive number). An upward v₀ is positive, a downward one negative; a drop below the start gives a negative Δy."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.u1.motion-data",
+   "lessonTitle": "Analyzing motion data",
+   "html": "<i>x</i> (<i>y</i>) = (<sup>1</sup>⁄<sub>2</sub><i>a</i>) (slope <i>m</i>) <i>t</i>² (<i>X</i>)",
+   "caption": "Plot x on the vertical axis against t² on the horizontal axis: a straight line through the origin with slope ½a."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.vectors",
+   "lessonTitle": "Scalars and vectors",
+   "html": "<i>R</i> = √(<i>A</i>² + <i>B</i>²) <br>(only when <b><i>A</i></b> ⊥<b><i>B</i></b>)",
+   "caption": "Magnitude of the resultant of two perpendicular vectors."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.vector-components",
+   "lessonTitle": "Vector components",
+   "html": "<i>A</i><sub>x</sub> = <i>A</i>cos θ<br><i>A</i><sub>y</sub> = <i>A</i>sin θ",
+   "caption": "θ measured from the horizontal (x) axis. Give each component the sign of the direction it points."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.vector-components",
+   "lessonTitle": "Vector components",
+   "html": "<i>R</i> = √(<i>R</i><sub>x</sub>² + <i>R</i><sub>y</sub>²) <br>θ = tan ⁻¹(|<i>R</i><sub>y</sub>|/|<i>R</i><sub>x</sub>|)",
+   "caption": "Magnitude, and angle measured from the x-axis toward the y-axis. The signs of the components say which quadrant."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.relative-motion",
+   "lessonTitle": "Reference frames and relative velocity",
+   "html": "<i>v</i><sub>AC</sub> = <i>v</i><sub>AB</sub> + <i>v</i><sub>BC</sub>",
+   "caption": "Velocity of A relative to C equals velocity of A relative to B plus velocity of B relative to C. The inner subscripts match."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.projectiles-horizontal",
+   "lessonTitle": "Projectiles: two motions at once",
+   "html": "<i>x</i> = <i>x</i>₀ + <i>v</i><sub>0x</sub><i>t</i> <br><i>v</i><sub>x</sub> = <i>v</i><sub>0x</sub>",
+   "caption": "Horizontal: constant velocity, because there is no horizontal acceleration."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.projectiles-horizontal",
+   "lessonTitle": "Projectiles: two motions at once",
+   "html": "<i>y</i> = <i>y</i>₀ + <i>v</i><sub>0y</sub><i>t</i> − <sup>1</sup>⁄<sub>2</sub> <i>g</i> <i>t</i>² <br><i>v</i><sub>y</sub> = <i>v</i><sub>0y</sub> − <i>g</i> <i>t</i>",
+   "caption": "Vertical: free fall with up as positive (a_y = −g, where g = 9.8 m/s²)."
+  },
+  {
+   "unit": 1,
+   "lesson": "physics-1.l.projectiles-angled",
+   "lessonTitle": "Projectiles launched at an angle",
+   "html": "<i>v</i><sub>0x</sub> = <i>v</i>₀cos θ<br><i>v</i><sub>0y</sub> = <i>v</i>₀sin θ",
+   "caption": "Launch speed v₀ at angle θ above the horizontal."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.systems",
+   "lessonTitle": "Systems and the center of mass",
+   "html": "<i>x</i><sub>cm</sub> = (<i>m</i>₁<i>x</i>₁ + <i>m</i>₂<i>x</i>₂ + <i>m</i>₃<i>x</i>₃ + ⋯)/(<i>m</i>₁ + <i>m</i>₂ + <i>m</i>₃ + ⋯)",
+   "caption": "Center of mass along a line. Use the same formula with y-coordinates for the vertical position."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.forces-fbd",
+   "lessonTitle": "Forces and free-body diagrams",
+   "html": "<i>F</i><sub>net,x</sub> = Σ<i>F</i><sub>x</sub> <br><i>F</i><sub>net,y</sub> = Σ<i>F</i><sub>y</sub>",
+   "caption": "Add components direction by direction."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.second-law",
+   "lessonTitle": "Newton's second law",
+   "html": "<b><i>a</i></b> = <b><i>F</i></b><sub>net</sub>/<i>m</i> <br> ⟺ <br><b><i>F</i></b><sub>net</sub> = <i>m</i><b><i>a</i></b>",
+   "caption": "Newton's second law. The acceleration points the same way as the net force."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.connected-inclines",
+   "lessonTitle": "Connected objects and inclines",
+   "html": "<i>F</i><sub>g∥</sub> = <i>m</i><i>g</i>sin θ<br><i>F</i><sub>g⊥</sub> = <i>m</i><i>g</i>cos θ",
+   "caption": "Components of gravity on a ramp of angle θ: along the slope (down it) and into the surface."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.gravitation",
+   "lessonTitle": "Universal gravitation",
+   "html": "<i>F</i><sub>g</sub> = (<i>G</i> <i>m</i>₁ <i>m</i>₂)/<i>r</i>² <br><i>G</i> = 6.67 × 10⁻¹¹ N·m²/kg²",
+   "caption": "Newton's law of universal gravitation. r is the distance between the centers of the two objects."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.apparent-weight",
+   "lessonTitle": "Weight and apparent weight",
+   "html": "<i>F</i><sub>N</sub> − <i>m</i><i>g</i> = <i>m</i><i>a</i>   ⟹  <i>F</i><sub>N</sub> = <i>m</i>(<i>g</i> + <i>a</i>)",
+   "caption": "Up positive. a &gt; 0 (upward acceleration): reading above mg. a &lt; 0: below mg."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.friction",
+   "lessonTitle": "Static and kinetic friction",
+   "html": "<i>f</i><sub>k</sub> = μ<sub>k</sub> <i>F</i><sub>N</sub>",
+   "caption": "μ_k (mu-k) is the coefficient of kinetic friction: a number with no units, typically 0.05–1."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.friction",
+   "lessonTitle": "Static and kinetic friction",
+   "html": "<i>f</i><sub>s</sub> ≤ μ<sub>s</sub> <i>F</i><sub>N</sub>",
+   "caption": "Static friction can be anything from zero up to μ_s N. Usually μ_s &gt; μ_k: it is harder to start something sliding than to keep it sliding."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.springs",
+   "lessonTitle": "Spring forces and Hooke's law",
+   "html": "<i>F</i><sub>s</sub> = <i>k</i><i>x</i>",
+   "caption": "Hooke's law (magnitude). x is the stretch or compression from natural length, in metres; k is the spring constant, in N/m."
+  },
+  {
+   "unit": 2,
+   "lesson": "physics-1.l.u2.circular-forces",
+   "lessonTitle": "Forces in circular motion",
+   "html": "<i>F</i><sub>net, toward center</sub> = <sup><i>m</i><i>v</i>²</sup>⁄<sub><i>r</i></sub>",
+   "caption": "Add the components of the real forces that point toward the center (positive) and away from it (negative)."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.kinetic-energy",
+   "lessonTitle": "Kinetic energy",
+   "html": "<i>K</i> = <sup>1</sup>⁄<sub>2</sub> <i>m</i><i>v</i>²",
+   "caption": "Translational kinetic energy. m in kg, v in m/s, K in joules."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.work",
+   "lessonTitle": "Work done by a constant force",
+   "html": "<i>W</i> = <i>F</i><i>d</i>cos θ",
+   "caption": "θ is the angle between the force and the displacement, not necessarily the angle to the horizontal."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.work-common-forces",
+   "lessonTitle": "Work done by gravity, friction and contact forces",
+   "html": "<i>W</i><sub>g</sub> = −<i>m</i><i>g</i> Δ<i>y</i>",
+   "caption": "Work done by gravity, with Δy the change in height (up positive). Negative when the object rises."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.work-graphs",
+   "lessonTitle": "Work from force–position graphs and springs",
+   "html": "<i>F</i><sub>s</sub> = <i>k</i><i>x</i>",
+   "caption": "Hooke's law (magnitude). x is the stretch or compression from the natural length; k is the spring constant in N/m. The force points back toward the natural length."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.work-energy-theorem",
+   "lessonTitle": "Net work changes kinetic energy",
+   "html": "<i>W</i><sub>net</sub> = Δ<i>K</i> = <sup>1</sup>⁄<sub>2</sub> <i>m</i><i>v</i><sub>f</sub>² − <sup>1</sup>⁄<sub>2</sub> <i>m</i><i>v</i><sub>i</sub>²",
+   "caption": "The work–energy theorem: the net work done on an object equals its change in kinetic energy."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.gravitational-pe",
+   "lessonTitle": "Gravitational potential energy",
+   "html": "Δ<i>U</i><sub>g</sub> = <i>m</i><i>g</i> Δ<i>y</i>",
+   "caption": "Change in gravitational potential energy near Earth's surface (up positive)."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.elastic-pe",
+   "lessonTitle": "Elastic potential energy",
+   "html": "<i>U</i><sub>s</sub> = <sup>1</sup>⁄<sub>2</sub> <i>k</i><i>x</i>²",
+   "caption": "Elastic potential energy. x is measured from the spring's natural (relaxed) length."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.power",
+   "lessonTitle": "Power: the rate of energy transfer",
+   "html": "<i>P</i><sub>avg</sub> = <sup><i>W</i></sup>⁄<sub>Δ<i>t</i></sub> = <sup>Δ<i>E</i></sup>⁄<sub>Δ<i>t</i></sub>",
+   "caption": "Average power, in watts (joules per second)."
+  },
+  {
+   "unit": 3,
+   "lesson": "physics-1.l.u3.power",
+   "lessonTitle": "Power: the rate of energy transfer",
+   "html": "<i>P</i> = <i>F</i><i>v</i>cos θ",
+   "caption": "Power delivered by a force F on an object moving at speed v; θ is the angle between them (θ = 0 when the force is along the motion)."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.momentum",
+   "lessonTitle": "Momentum: mass in motion",
+   "html": "<b><i>p</i></b> = <i>m</i><b><i>v</i></b>",
+   "caption": "Momentum: mass (kg) times velocity (m/s). Along a line, p = mv with v carrying its sign."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.change-in-momentum",
+   "lessonTitle": "Change in momentum: stops and bounces",
+   "html": "Δ<i>p</i> = <i>p</i><sub>f</sub> − <i>p</i><sub>i</sub> = <i>m</i> (<i>v</i><sub>f</sub> − <i>v</i><sub>i</sub>)",
+   "caption": "Change in momentum, with every velocity written with its sign."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.impulse",
+   "lessonTitle": "Impulse: force acting over time",
+   "html": "<b><i>J</i></b> = <b><i>F</i></b><sub>avg</sub> Δ<i>t</i> = Δ<b><i>p</i></b>",
+   "caption": "The impulse–momentum theorem: the net impulse on an object equals its change in momentum."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.conservation-1d",
+   "lessonTitle": "Conservation of momentum in one dimension",
+   "html": "<i>m</i>₁<i>v</i><sub>1i</sub> + <i>m</i>₂<i>v</i><sub>2i</sub> = <i>m</i>₁<i>v</i><sub>1f</sub> + <i>m</i>₂<i>v</i><sub>2f</sub>",
+   "caption": "Total momentum before equals total momentum after (no net external force). Every velocity carries its sign."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.sticking",
+   "lessonTitle": "Sticking together: perfectly inelastic collisions",
+   "html": "<i>m</i>₁<i>v</i><sub>1i</sub> + <i>m</i>₂<i>v</i><sub>2i</sub> = (<i>m</i>₁ + <i>m</i>₂) <i>v</i><sub>f</sub>",
+   "caption": "Perfectly inelastic: one shared final velocity."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.explosions",
+   "lessonTitle": "Explosions and recoil",
+   "html": "0 = <i>m</i>₁<i>v</i>₁ + <i>m</i>₂<i>v</i>₂   ⟹  <i>m</i>₁<i>v</i>₁ = −<i>m</i>₂<i>v</i>₂",
+   "caption": "Two objects pushing apart from rest: equal and opposite momenta."
+  },
+  {
+   "unit": 4,
+   "lesson": "physics-1.l.u4.center-of-mass",
+   "lessonTitle": "The velocity of a system's center of mass",
+   "html": "<i>v</i><sub>cm</sub> = (<i>m</i>₁<i>v</i>₁ + <i>m</i>₂<i>v</i>₂ + …)/(<i>m</i>₁ + <i>m</i>₂ + …) = <i>p</i><sub>total</sub>/<i>M</i><sub>total</sub>",
+   "caption": "Velocity of the center of mass: total momentum divided by total mass."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.describing-rotation",
+   "lessonTitle": "Describing rotation",
+   "html": "θ (in radians) = <sup><i>s</i></sup>⁄<sub><i>r</i></sub> <br>1 rev = 2π rad = 360°",
+   "caption": "An angle in radians is arc length divided by radius, so it is a pure ratio. One radian is about 57.3°."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.describing-rotation",
+   "lessonTitle": "Describing rotation",
+   "html": "ω<sub>avg</sub> = <sup>Δθ</sup>⁄<sub>Δ<i>t</i></sub> <br>ω = <sup>2π</sup>⁄<sub><i>T</i></sub>",
+   "caption": "Angular velocity in rad/s. The second form is for steady rotation with period T."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.constant-angular-acceleration",
+   "lessonTitle": "Constant angular acceleration",
+   "html": "ω = ω₀ + α<i>t</i>",
+   "caption": "Angular velocity after a time t."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.constant-angular-acceleration",
+   "lessonTitle": "Constant angular acceleration",
+   "html": "Δθ = ω₀ <i>t</i> + <sup>1</sup>⁄<sub>2</sub>α<i>t</i>²",
+   "caption": "Angle turned in a time t."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.constant-angular-acceleration",
+   "lessonTitle": "Constant angular acceleration",
+   "html": "ω² = ω₀² + 2α Δθ",
+   "caption": "The equation with no time in it."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.linear-and-angular",
+   "lessonTitle": "From spinning to moving",
+   "html": "<i>s</i> = <i>r</i>θ<br><i>v</i> = <i>r</i>ω<br><i>a</i><sub>t</sub> = <i>r</i>α",
+   "caption": "Arc length, speed and tangential acceleration of a point at distance r from the axis. Angles must be in radians."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.linear-and-angular",
+   "lessonTitle": "From spinning to moving",
+   "html": "<i>a</i><sub>c</sub> = <sup><i>v</i>²</sup>⁄<sub><i>r</i></sub> = <i>r</i>ω²",
+   "caption": "Centripetal acceleration of a point at distance r from the axis, directed toward the axis."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.torque",
+   "lessonTitle": "Torque: the turning effect of a force",
+   "html": "τ = <i>r</i><i>F</i>sin θ",
+   "caption": "r is the distance from the axis to where the force acts; θ is the angle between that line (the position vector) and the force."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.net-torque",
+   "lessonTitle": "Net torque and the direction of rotation",
+   "html": "τ<sub>net</sub> = Στ = τ₁ + τ₂ + τ₃ + ⋯",
+   "caption": "Add the torques with their signs. The sign of the net torque is the direction the object tends to start rotating."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.inertia-point-masses",
+   "lessonTitle": "Rotational inertia of point masses",
+   "html": "<i>I</i> = Σ<i>m</i> <i>r</i>² = <i>m</i>₁<i>r</i>₁² + <i>m</i>₂<i>r</i>₂² + ⋯",
+   "caption": "For small (point) masses, each at distance r from the axis. A mass on the axis contributes nothing."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.inertia-shapes",
+   "lessonTitle": "Shapes, axes and mass distribution",
+   "html": "<i>I</i> = <i>I</i><sub>cm</sub> + <i>M</i><i>d</i>²",
+   "caption": "Parallel-axis theorem. The rotational inertia is always smallest about an axis through the centre of mass."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.balancing-torques",
+   "lessonTitle": "Balancing torques",
+   "html": "Στ = 0   ⟺  Στ<sub>counterclockwise</sub> = Στ<sub>clockwise</sub>",
+   "caption": "Condition for rotational equilibrium about any axis."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.static-equilibrium",
+   "lessonTitle": "Static equilibrium",
+   "html": "Σ<i>F</i><sub>x</sub> = 0 <br>Σ<i>F</i><sub>y</sub> = 0 <br>Στ = 0",
+   "caption": "Static equilibrium: no linear acceleration and no angular acceleration. The torque condition holds about every point."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.newtons-second-law-rotation",
+   "lessonTitle": "Net torque and angular acceleration",
+   "html": "τ<sub>net</sub> = <i>I</i>α",
+   "caption": "Newton's second law for rotation about a fixed axis. Use the net torque, with signs, and the rotational inertia about the same axis."
+  },
+  {
+   "unit": 5,
+   "lesson": "physics-1.l.u5.pulleys",
+   "lessonTitle": "Pulleys with rotational inertia",
+   "html": "<i>a</i> = <i>m</i><i>g</i>/(<i>m</i> + <i>I</i>/<i>R</i>²)",
+   "caption": "Acceleration of a block hanging from a string wound on a pulley with rotational inertia I and radius R. For a solid-disc pulley, I/R² = M/2."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.rotational-ke",
+   "lessonTitle": "Kinetic energy of a spinning object",
+   "html": "<i>K</i><sub>rot</sub> = <sup>1</sup>⁄<sub>2</sub> <i>I</i>ω²",
+   "caption": "Compare with ½mv²: I plays the role of mass and ω the role of speed."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.total-ke",
+   "lessonTitle": "Spinning and moving: total kinetic energy",
+   "html": "<i>K</i><sub>total</sub> = <sup>1</sup>⁄<sub>2</sub> <i>M</i><i>v</i><sub>cm</sub>² + <sup>1</sup>⁄<sub>2</sub> <i>I</i><sub>cm</sub>ω²",
+   "caption": "v_cm is the speed of the centre of mass; I_cm is the rotational inertia about an axis through the centre of mass."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.work-power",
+   "lessonTitle": "Work and power from torques",
+   "html": "<i>W</i> = τ Δθ",
+   "caption": "Work done by a constant torque, with Δθ in radians. Units: N·m × rad = J."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.work-power",
+   "lessonTitle": "Work and power from torques",
+   "html": "<i>P</i> = τω",
+   "caption": "Power delivered by a torque, with ω in rad/s. Units: N·m × rad/s = W."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.angular-momentum",
+   "lessonTitle": "Angular momentum",
+   "html": "<i>L</i> = <i>I</i>ω",
+   "caption": "The rotational partner of p = mv."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.angular-momentum",
+   "lessonTitle": "Angular momentum",
+   "html": "<i>L</i> = <i>m</i><i>v</i><i>r</i><sub>⊥</sub>",
+   "caption": "Angular momentum of a point mass about a point P. r⊥ is the perpendicular distance from P to the line of motion."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.angular-impulse",
+   "lessonTitle": "Angular impulse: changing angular momentum",
+   "html": "τ<sub>net</sub> Δ<i>t</i> = Δ<i>L</i>",
+   "caption": "Angular impulse–momentum theorem. Equivalently, τ_net = ΔL/Δt: net torque is the rate of change of angular momentum."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.rolling",
+   "lessonTitle": "Rolling without slipping",
+   "html": "<i>v</i><sub>cm</sub> = ω<i>R</i>",
+   "caption": "The rolling condition: the centre's speed equals the angular speed times the radius (ω in rad/s). Also: distance rolled = R × angle turned."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.rolling-energy",
+   "lessonTitle": "Energy of rolling objects and ramp races",
+   "html": "<i>K</i><sub>rolling</sub> = <sup>1</sup>⁄<sub>2</sub> <i>M</i><i>v</i>² (1 + β)<br>(<i>I</i> = β<i>M</i><i>R</i>²)",
+   "caption": "The fraction of the kinetic energy that is rotational is β/(1 + β)."
+  },
+  {
+   "unit": 6,
+   "lesson": "physics-1.l.u6.circular-orbits",
+   "lessonTitle": "Satellites in circular orbits",
+   "html": "<i>v</i> = √<sup><i>G</i><i>M</i></sup>⁄<sub><i>r</i></sub>,<br><i>T</i> = <sup>2π<i>r</i></sup>⁄<sub><i>v</i></sub> = 2π√<sup><i>r</i>³</sup>⁄<sub><i>G</i><i>M</i></sub>",
+   "caption": "Circular orbits. G = 6.67 × 10⁻¹¹ N·m²/kg²; M is the mass of the central body; r is measured from its centre."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.restoring-force",
+   "lessonTitle": "Restoring forces and simple harmonic motion",
+   "html": "<i>F</i><sub>s</sub> = −<i>k</i><i>x</i>",
+   "caption": "Hooke's law. x is the displacement from equilibrium; the minus sign means the force points opposite to x, back toward equilibrium. The size of the force is k|x|."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.period-frequency",
+   "lessonTitle": "Period and frequency",
+   "html": "<i>f</i> = <sup>1</sup>⁄<sub><i>T</i></sub> <br><i>T</i> = <sup>1</sup>⁄<sub><i>f</i></sub>",
+   "caption": "Period and frequency are reciprocals: a short period means a high frequency."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.mass-spring",
+   "lessonTitle": "The mass–spring oscillator",
+   "html": "<i>T</i><sub>s</sub> = 2π√<sup><i>m</i></sup>⁄<sub><i>k</i></sub>",
+   "caption": "Period of a mass m on a spring of constant k. Mass in kg, k in N/m, T in s."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.pendulum",
+   "lessonTitle": "The simple pendulum",
+   "html": "<i>T</i><sub>p</sub> = 2π√<sup><i>L</i></sup>⁄<sub><i>g</i></sub>",
+   "caption": "Period of a simple pendulum of length L at small angles. On Earth g = 9.8 m/s²."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.graphs-equation",
+   "lessonTitle": "Graphs and the equation x = A cos(2πft)",
+   "html": "<i>x</i> = <i>A</i>cos (2π<i>f</i> <i>t</i>)",
+   "caption": "Position of a simple harmonic oscillator that starts at x = +A. A is the amplitude, f the frequency; the angle 2πft is in radians."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.energy-calculations",
+   "lessonTitle": "Total energy and maximum speed",
+   "html": "<i>E</i> = <sup>1</sup>⁄<sub>2</sub> <i>k</i><i>A</i>² = <sup>1</sup>⁄<sub>2</sub> <i>m</i> <i>v</i><sub>max </sub>²",
+   "caption": "Total energy of a mass–spring oscillator: all spring energy at x = ±A, all kinetic at x = 0."
+  },
+  {
+   "unit": 7,
+   "lesson": "physics-1.l.u7.energy-calculations",
+   "lessonTitle": "Total energy and maximum speed",
+   "html": "<i>v</i><sub>max </sub> = <i>A</i>√<sup><i>k</i></sup>⁄<sub><i>m</i></sub>",
+   "caption": "Maximum speed, from setting ½kA² equal to ½mv²max."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.density",
+   "lessonTitle": "Density: how tightly matter is packed",
+   "html": "ρ = <sup><i>m</i></sup>⁄<sub><i>V</i></sub>",
+   "caption": "Density equals mass divided by volume. Rearranged: m = ρV and V = m/ρ."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.pressure",
+   "lessonTitle": "Pressure: force spread over an area",
+   "html": "<i>P</i> = <i>F</i><sub>⊥</sub>/<i>A</i>",
+   "caption": "Pressure equals perpendicular force divided by area. Rearranged: F = PA."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.pressure-depth",
+   "lessonTitle": "Pressure with depth: gauge and absolute",
+   "html": "<i>P</i> = <i>P</i>₀ + ρ<i>g</i> <i>h</i>",
+   "caption": "Absolute pressure at depth h below the surface of a still liquid of density ρ, with pressure P₀ at the surface."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.pressure-depth",
+   "lessonTitle": "Pressure with depth: gauge and absolute",
+   "html": "<i>P</i><sub>abs</sub> = <i>P</i><sub>gauge</sub> + <i>P</i>₀",
+   "caption": "In an open liquid, the gauge pressure at depth h is just ρgh."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.pascal",
+   "lessonTitle": "Pascal's principle and hydraulic lifts",
+   "html": "<sup><i>F</i>₁</sup>⁄<sub><i>A</i>₁</sub> = <sup><i>F</i>₂</sup>⁄<sub><i>A</i>₂</sub>   ⟹  <i>F</i>₂ = <i>F</i>₁ <sup><i>A</i>₂</sup>⁄<sub><i>A</i>₁</sub>",
+   "caption": "Equal pressures at equal heights: the output force is the input force times the area ratio."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.pascal",
+   "lessonTitle": "Pascal's principle and hydraulic lifts",
+   "html": "<i>A</i>₁ <i>d</i>₁ = <i>A</i>₂ <i>d</i>₂   ⟹  <i>F</i>₁ <i>d</i>₁ = <i>F</i>₂ <i>d</i>₂",
+   "caption": "The large piston moves a shorter distance by the same ratio that its force is larger, so work in equals work out."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.buoyant-force",
+   "lessonTitle": "Buoyant force and Archimedes' principle",
+   "html": "<i>F</i><sub>B</sub> = ρ<sub>fluid</sub> <i>V</i><sub>displaced</sub> <i>g</i>",
+   "caption": "ρ_fluid is the fluid's density (not the object's). V_displaced is the volume of the object below the surface."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.apparent-weight-floating",
+   "lessonTitle": "Apparent weight and floating objects",
+   "html": "<i>V</i><sub>sub</sub>/<i>V</i> = ρ<sub>object</sub>/ρ<sub>fluid</sub>",
+   "caption": "The fraction of a floating object's volume that is submerged equals the ratio of its average density to the fluid's density."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.bernoulli",
+   "lessonTitle": "Bernoulli's equation",
+   "html": "<i>P</i>₁ + <sup>1</sup>⁄<sub>2</sub>ρ<i>v</i>₁² + ρ<i>g</i> <i>y</i>₁ = <i>P</i>₂ + <sup>1</sup>⁄<sub>2</sub>ρ<i>v</i>₂² + ρ<i>g</i> <i>y</i>₂",
+   "caption": "Bernoulli's equation for steady, incompressible, non-viscous flow, comparing two points along the flow; y is the height of each point."
+  },
+  {
+   "unit": 8,
+   "lesson": "physics-1.l.u8.bernoulli-applications",
+   "lessonTitle": "Bernoulli at work: jets, roofs and draining tanks",
+   "html": "<i>v</i> = √2<i>g</i><i>h</i>",
+   "caption": "Torricelli's result: h is the depth of the hole below the liquid's surface."
+  }
+ ],
+ "counts": {
+  "lessons": 88,
+  "questions": 1573,
+  "practiceSets": 163
+ }
+}

@@ -1,0 +1,99 @@
+import QtQuick
+import Quickshell
+import qs.Commons
+import qs.Commons as Commons
+
+// Driven by preview/look.sh: builds the real Panel.qml, draws its content in
+// a plain window, walks through the views and saves a picture of each.
+// Fictional progress only.
+ShellRoot {
+  id: shell
+  property var panel: null
+  property var body: null
+  property int step: 0
+  property var scenes: [
+    { name: "01-home", run: function(p) {} },
+    { name: "02-unit", run: function(p) { p.openUnit(1) } },
+    { name: "03-lesson", run: function(p) { p.openLesson(1, p.course.units[0].topics[2].lessons[0].id) } },
+    { name: "04-lesson-later", run: function(p) { p.setScroll(1400) } },
+    { name: "05-practice", run: function(p) { p.home(); p.openSet(1, p.course.units[0].topics[0].sets[0].id) } },
+    { name: "06-practice-wrong", run: function(p) {
+      var v = p.ui.practiceLoader.item
+      var q = v.current
+      if (q.type === "numeric") v.fill(String(q.commonErrors.length ? q.commonErrors[0].value : q.answer + 7))
+      else v.key("1")
+      v.activate()
+    } },
+    { name: "06b-practice-second-try", run: function(p) { var v = p.ui.practiceLoader.item; v.activate(); v.fill("12"); v.activate() } },
+    { name: "06c-results", run: function(p) {
+      var v = p.ui.practiceLoader.item
+      for (var k = 0; k < 12 && !v.showingResults; k++) { v.key("2"); v.fill("1"); v.activate(); v.activate(); v.activate() }
+    } },
+    { name: "07-practice-hint", run: function(p) { p.home(); p.openSet(2, p.course.units[1].topics[1].sets[0].id) } },
+    { name: "08-practice-hint-shown", run: function(p) { var v = p.ui.practiceLoader.item; v.key("?"); v.key("?") } },
+    { name: "08b-formulas-over-practice", run: function(p) { p.go({ view: "formulas" }) } },
+    { name: "08c-back-to-practice", run: function(p) { p.back() } },
+    { name: "09-formulas", run: function(p) { p.home(); p.go({ view: "formulas" }) } },
+    { name: "10-progress", run: function(p) { p.home(); p.go({ view: "progress" }) } },
+    { name: "11-motion-lab", run: function(p) { p.home(); p.openLesson(1, "physics-1.l.acceleration") } },
+    { name: "12-motion-lab-scrolled", run: function(p) { p.setScroll(2600) } }
+  ]
+
+  FloatingWindow {
+    id: win
+    implicitWidth: 820
+    implicitHeight: 760
+    color: Commons.Color.popups.background
+    Rectangle {
+      id: frame
+      anchors.fill: parent
+      color: Commons.Color.popups.background
+      Item { id: host; anchors.fill: parent; anchors.margins: 18 }
+    }
+  }
+
+  // Fictional evidence for the first unit, so home and the map show levels.
+  function sampleProgress(p) {
+    var ev = []
+    var day = 24 * 3600 * 1000
+    var t0 = Date.now() - 6 * day
+    var unit = p.unitCache[1]
+    var ids = Object.keys(unit.questions).slice(0, 60)
+    ids.forEach(function(id, i) {
+      var q = unit.questions[id]
+      ev.push({ q: id, skills: q.skills, score: i % 5 === 3 ? 0 : 1, difficulty: q.difficulty, pattern: q.pattern,
+        mode: i % 7 === 0 ? "skill_quiz" : "guided_practice", try: 1, hints: 0, solution: false, at: t0 + i * 3600 * 1000, sitting: 1 + Math.floor(i / 20) })
+    })
+    var lessons = {}
+    p.course.units[0].topics.slice(0, 3).forEach(function(t) { t.lessons.forEach(function(l) { lessons[l.id] = t0 }) })
+    p.progress = { version: 1, evidence: ev, lessons: lessons, sittings: 3 }
+  }
+
+  Timer {
+    interval: 900
+    repeat: true
+    running: true
+    onTriggered: {
+      if (shell.step === 0) {
+        var c = Qt.createComponent("@PANEL@")
+        if (c.status !== Component.Ready) { console.log("PREVIEW_ERROR " + c.errorString()); Qt.quit(); return }
+        shell.panel = c.createObject(shell, { anchorItem: host })
+        shell.body = shell.panel.body.createObject(host)
+        shell.panel.ui = shell.body
+      } else if (shell.step === 1) {
+        if (!shell.panel.course) { console.log("waiting for course"); return }
+        shell.panel.withUnit(1, function() { shell.sampleProgress(shell.panel) })
+      } else {
+        var i = Math.floor((shell.step - 2) / 2)
+        if (i >= shell.scenes.length) { console.log("PREVIEW_DONE"); Qt.quit(); return }
+        if ((shell.step - 2) % 2 === 0) {
+          try { shell.scenes[i].run(shell.panel) } catch (e) { console.log("PREVIEW_ERROR scene " + shell.scenes[i].name + ": " + e) }
+        } else {
+          var name = shell.scenes[i].name
+          frame.grabToImage(function(r) { r.saveToFile("@OUT@/" + name + ".png") })
+        }
+      }
+      shell.step++
+    }
+  }
+}

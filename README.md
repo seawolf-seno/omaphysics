@@ -1,0 +1,74 @@
+# Omaphysics
+
+An AP Physics 1 tutor that lives in the Omarchy bar. Click the atom and you get one
+next step (a review that is due, the next lesson, or practice for a topic you have
+read), the eight units, a formula sheet and a mastery map. Everything runs offline
+inside the Omarchy shell; nothing is sent anywhere.
+
+Built on **[AceAP](https://github.com/levihgibbons/aceAP)** by levihgibbons: all 88
+lessons, 1,573 questions and 163 practice sets are AceAP's AP Physics 1 course, and the
+grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
+
+## What a student gets
+
+- **Lessons** block by block: explanations, formulas, worked examples that open one
+  step at a time, live "check yourself" questions, summaries, and the Motion Lab
+  (a cart, an x–t graph and a v–t graph you can run and scrub).
+- **Practice that tutors.** Topic exercises draw five questions from a pool of nine
+  (questions you haven't seen first, then ones you missed, spread across problem
+  types). Hints come one at a time. A wrong first answer gets the reason it is wrong
+  (the distractor's rationale or the misconception it points to) and a second try;
+  then the answer and the worked solution. Number answers accept `25/2`, `2*sqrt(3)`,
+  `3.0e8`; expression answers are checked for equivalence, so `v^2/(2g)` and
+  `0.5*v*v/g` both count.
+- **Quizzes and unit tests** with no help and results at the end, listing what was
+  missed with each worked solution.
+- **A mastery map** with AceAP's levels (Developing, Approaching, Proficient,
+  Mastered). Levels come only from answers: varied, independent, correct answers raise
+  them; hints and solutions count for much less; repeating one question can't fake it.
+  Skills that were Proficient come back for review after 3, 7, 16, 35 and 75 days, and
+  the bar shows how many are due.
+
+No AI. AceAP's "ask the tutor" prompts appear as questions to talk over with a
+classmate or teacher.
+
+## Keys
+
+| Where | Keys |
+|---|---|
+| Lists | `↑` `↓` (or `j` `k`) move · `Enter` or `→` open · `Esc` or `←` back · `N` next step · `F` formula sheet · `M` mastery map · `G` home |
+| Practice | `A`–`F` or `1`–`9` choose · `Enter` check / next · `?` hint · `S` solution · `Esc` leaves the answer box |
+
+`omarchy-shell seawolf.omaphysics toggle` opens or closes it (bind it to a key in Hyprland).
+
+## Install
+
+```bash
+./install.sh            # copies the runtime files to ~/.config/omarchy/plugins/seawolf.omaphysics and puts it on the bar
+```
+
+Progress is saved to `~/.local/state/omaphysics/progress.json` (only the answers and
+which lessons were read; levels are recomputed from them).
+
+## Develop
+
+```bash
+node --test test/                       # grader, expression reader, mastery engine, renderer (every answer key in the course is checked)
+preview/look.sh /tmp/shots              # screenshots of every view in the current theme (fictional progress, scratch state folder)
+node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild data/ from an AceAP checkout
+```
+
+| File | What it is |
+|---|---|
+| `BarWidget.qml` | the atom in the bar, with the review count |
+| `Panel.qml` | navigation, the course and progress files, home/unit/formula/map views |
+| `LessonView.qml`, `PracticeView.qml`, `QuestionCard.qml`, `MotionLab.qml` | the lesson reader, a practice set, one tutored question, the simulation |
+| `Tutor.js` | grading, the safe expression reader, the mastery engine, practice draws, next step |
+| `tools/render.mjs` | AceAP Markdown and LaTeX → the small HTML subset Qt draws, escaped first |
+| `data/` | the generated course (do not edit by hand; rebuild it) |
+
+The course content is rendered to RichText at build time from escaped source with a
+fixed tag list (`p h3 ul ol li table tr td th b i sub sup code br`, no images or
+links), and `test/render.test.mjs` checks every string. Saved progress is read back
+defensively. The expression reader is a whitelist parser: nothing typed is ever run
+as code.
