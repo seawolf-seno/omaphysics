@@ -5,8 +5,8 @@
 `content/courses/physics-1`): lessons, questions, hints, worked solutions, misconception
 notes and practice sets. AceAP describes this content as original, AI-assisted and
 machine-validated, with human subject-matter review still pending. The AceAP repository
-does not carry a licence (as of that commit), so the terms for this content are its
-author's to set; this repository should not be published until they are.
+does not carry a licence (as of that commit). Its author approved building this Omarchy
+plugin on AceAP (December 2026); the terms for the content itself remain the author's to set.
 
 **Code.** `Tutor.js` ports AceAP's grader (`src/modules/assessments/grading.ts`,
 `math.ts`) and mastery engine (`src/modules/mastery/`, specified in

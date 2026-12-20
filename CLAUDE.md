@@ -22,5 +22,6 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   1,573 questions, 163 practice sets and 84 formulas from AceAP @6447ddc; every answer key
   and every authored common error grades correctly through the ported grader (20 tests
   pass). Previewed only with fictional progress; no student has used it yet.
-- Not yet: on GitHub (waiting on a decision about AceAP's licence), in pacos (see
-  `docs/pacos.md`), translations beyond English.
+- 2026-12-20: AceAP's author approved building this plugin on AceAP. Public on GitHub:
+  https://github.com/seawolf-seno/omaphysics.
+- Not yet: in pacos (see `docs/pacos.md`), translations beyond English.
