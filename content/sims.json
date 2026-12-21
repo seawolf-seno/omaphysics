@@ -1,0 +1,163 @@
+{
+  "_about": "Omaphysics' own simulations, placed into AceAP lessons at build time by tools/build-content.mjs. Each entry goes after the one block of its lesson whose text contains `after`; the build fails if that text matches no block or more than one. Text uses the same Markdown and $LaTeX$ as the lessons. `answer` is the index of the correct choice. Shapes: see Plot.js SHAPES.",
+  "placements": [
+    {
+      "lesson": "physics-1.l.projectiles-horizontal",
+      "after": "Picture two identical balls at the edge of a table",
+      "sim": "projectile",
+      "params": { "v0": 8, "angle": 0, "h0": 10 },
+      "title": "Projectile lab: off the edge",
+      "lead": "A ball leaves a 10 m ledge moving sideways. The coloured dots are its shadows: one slides along the ground, one drops down the side.",
+      "predict": {
+        "question": "Once the ball leaves the ledge, what does its horizontal velocity $v_x$ do?",
+        "choices": [
+          { "label": "Stays the same", "shape": "flat-pos" },
+          { "label": "Slowly decreases", "shape": "line-down-pos" },
+          { "label": "Grows as it falls", "shape": "line-up" }
+        ],
+        "answer": 0,
+        "reveal": "$v_x$ stays the same for the whole flight: nothing pushes the ball sideways, so its horizontal motion is constant velocity, and the ground shadow keeps pace. Only $v_y$ changes, by 9.8 m/s every second, and the side shadow falls exactly like a dropped ball."
+      },
+      "explore": [
+        "Set the launch speed to 0: the ball drops straight down. Then speed it up and watch the time in the air: it does not change.",
+        "Double the launch speed: the ball lands twice as far away, in the same time.",
+        "Raise the ledge: more time in the air, so more distance at the same speed."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.projectiles-angled",
+      "after": "At the highest point",
+      "sim": "projectile",
+      "params": { "v0": 20, "angle": 50, "h0": 0 },
+      "title": "Projectile lab: launched at an angle",
+      "lead": "A ball launched at 20 m/s and 50° over level ground. The arrows split its velocity into $v_x$ and $v_y$.",
+      "predict": {
+        "question": "Which graph shows the vertical velocity $v_y$ during the flight?",
+        "choices": [
+          { "label": "A straight line down, through zero", "shape": "line-down" },
+          { "label": "Up to a peak, then back down", "shape": "hump" },
+          { "label": "Stays the same", "shape": "flat-pos" }
+        ],
+        "answer": 0,
+        "reveal": "$v_y$ drops by 9.8 m/s every second, a straight line with slope $-g$. It passes through zero at the top and keeps going negative on the way down. At the top the ball is still moving: $v_x$ never changed, so the velocity there is purely horizontal."
+      },
+      "explore": [
+        "Try 30° and then 60° at the same speed: over level ground they land in the same place.",
+        "Find the angle that sends the ball farthest over level ground.",
+        "Raise the launch height: the path is no longer symmetric, and the trip down takes longer than the trip up."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u3.mechanical-energy",
+      "after": "Notice that m cancelled",
+      "sim": "energy-bars",
+      "params": { "h": 4, "m": 2, "mu": 0 },
+      "title": "Energy lab: a cart in a frictionless bowl",
+      "lead": "A 2 kg cart is let go from rest 4 m up a frictionless track. The bars show where its energy is at every moment.",
+      "predict": {
+        "question": "Which graph shows the cart's kinetic energy $K$ as it rolls down, across the bottom and up the other side?",
+        "choices": [
+          { "label": "Rises, peaks at the bottom, falls", "shape": "hump" },
+          { "label": "Keeps rising", "shape": "line-up" },
+          { "label": "Stays the same", "shape": "flat-pos" }
+        ],
+        "answer": 0,
+        "reveal": "$K$ grows exactly as fast as $U_g$ shrinks, peaks at the bottom where $U_g = 0$, then turns back into potential energy on the far side. The total bar never changes, so the cart climbs back to the same 4 m it started from."
+      },
+      "explore": [
+        "Change the mass: every bar grows or shrinks, but the cart moves exactly the same way. That is the $m$ that cancelled.",
+        "Release it from 1 m and then from 4 m, and compare the speed at the bottom: four times the height gives twice the speed, because $v = \\sqrt{2gh}$.",
+        "Add a little friction and watch where the missing mechanical energy goes."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u3.friction-internal-energy",
+      "after": "Friction does not destroy energy",
+      "sim": "energy-bars",
+      "params": { "h": 4, "m": 2, "mu": 0.1 },
+      "title": "Energy lab: the same bowl, with friction",
+      "lead": "The same cart and track, now with friction. Watch the thermal bar.",
+      "predict": {
+        "question": "As the cart rocks back and forth, what happens to its mechanical energy $K + U_g$ (the dashed line)?",
+        "choices": [
+          { "label": "Stays the same", "shape": "flat-pos" },
+          { "label": "Shrinks, a little each trip", "shape": "decay" },
+          { "label": "Rises and falls with the swing", "shape": "hump" }
+        ],
+        "answer": 1,
+        "reveal": "$K + U_g$ shrinks on every trip, so the cart never gets back to 4 m. The thermal bar grows by exactly what is missing: the total, counting thermal energy, never changes. Friction converts energy; it does not destroy it."
+      },
+      "explore": [
+        "Raise the friction: the cart settles at the bottom sooner, and all the energy ends up thermal.",
+        "Set friction to 0 and compare the dashed line with the solid total line."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u7.describing-oscillations",
+      "after": "Splitting a cycle into quarters",
+      "sim": "mass-spring",
+      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "title": "Spring lab: one cycle at a time",
+      "lead": "A 1 kg block on a spring is pulled to $x = +A$ and let go. The three graphs share one time axis.",
+      "predict": {
+        "question": "Which graph shows the block's velocity $v$ after it is let go?",
+        "choices": [
+          { "label": "Starts at its largest value", "shape": "cos" },
+          { "label": "Starts at zero, goes negative first", "shape": "neg-sin" },
+          { "label": "Starts at zero, goes positive first", "shape": "sin" }
+        ],
+        "answer": 1,
+        "reveal": "The block starts at rest, so $v = 0$. The spring pulls it back toward $x = 0$, the negative direction, so $v$ goes negative and is largest as the block passes equilibrium. Line the graphs up: at the turning points $v$ is zero and $a$ is largest, always pointing back toward the middle."
+      },
+      "explore": [
+        "Pause at each quarter-cycle and read $x$, $v$ and $a$ off the graphs.",
+        "Compare the $x$ and $a$ graphs: one is always the upside-down copy of the other, because $a = -(k/m)x$.",
+        "Change the amplitude: the period $T$ in the readout does not change."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u7.mass-spring",
+      "after": "Scaling: the square root matters",
+      "sim": "mass-spring",
+      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "title": "Spring lab: what sets the period?",
+      "lead": "The readout shows the period $T$. Change the mass and the spring constant and watch it.",
+      "predict": {
+        "question": "If the mass is made four times larger, the period becomes…",
+        "choices": [
+          { "label": "4 times longer" },
+          { "label": "2 times longer" },
+          { "label": "The same" }
+        ],
+        "answer": 1,
+        "reveal": "Twice as long. $T = 2\\pi\\sqrt{m/k}$, so four times the mass multiplies the period by $\\sqrt{4} = 2$. Check it: note $T$ at 1 kg, then set the mass to 4 kg."
+      },
+      "explore": [
+        "Make the spring four times stiffer: the period halves.",
+        "Change the amplitude: the period stays the same."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u7.energy-exchange",
+      "after": "Energy bars through a half-cycle",
+      "sim": "mass-spring",
+      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "title": "Spring lab: energy sloshing back and forth",
+      "lead": "Watch the bars as the block moves: kinetic energy and spring energy trade places.",
+      "predict": {
+        "question": "Where is the block's kinetic energy largest?",
+        "choices": [
+          { "label": "At the turning points, $x = \\pm A$" },
+          { "label": "At equilibrium, $x = 0$" },
+          { "label": "The same everywhere" }
+        ],
+        "answer": 1,
+        "reveal": "At equilibrium. The spring's energy $\\tfrac{1}{2}kx^2$ is zero there, so all the energy is kinetic. At the turning points the block stops and all of it is stored in the spring. The total bar never moves."
+      },
+      "explore": [
+        "Double the amplitude: the total energy becomes four times larger, because $U_s = \\tfrac{1}{2}kx^2$.",
+        "Change the mass: the total energy stays the same, but the block moves more slowly."
+      ]
+    }
+  ]
+}

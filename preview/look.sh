@@ -16,9 +16,9 @@ for item in "$OMARCHY_PATH"/shell/*; do
   [[ $(basename "$item") == "shell.qml" ]] || ln -s "$item" "$work/config/$(basename "$item")"
 done
 sed -e "s|@PANEL@|file://$plugin/Panel.qml|" -e "s|@OUT@|$out|" "$plugin/preview/Preview.qml" > "$work/config/shell.qml"
-command="export HOME=${HOME@Q} XDG_STATE_HOME=${work@Q}/state OMARCHY_PATH=${OMARCHY_PATH@Q} QT_QPA_PLATFORMTHEME= QT_STYLE_OVERRIDE=; exec timeout 60 quickshell -p ${work@Q}/config --no-color >${work@Q}/log 2>&1"
+command="export HOME=${HOME@Q} XDG_STATE_HOME=${work@Q}/state OMARCHY_PATH=${OMARCHY_PATH@Q} QT_QPA_PLATFORMTHEME= QT_STYLE_OVERRIDE=; exec timeout 150 quickshell -p ${work@Q}/config --no-color >${work@Q}/log 2>&1"
 hyprctl dispatch "hl.dsp.exec_cmd($(jq -Rn --arg c "bash -c ${command@Q}" '$c'), { float = true, no_initial_focus = true })" >/dev/null
-for _ in {1..120}; do
+for _ in {1..300}; do
   grep -qE "PREVIEW_DONE|PREVIEW_ERROR" "$work/log" 2>/dev/null && break
   sleep 0.5
 done

@@ -8,7 +8,7 @@
 // shell never parses Markdown or LaTeX. The build fails on a broken reference
 // or on any tag outside render.mjs's list.
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ALLOWED_TAGS, inline, latexToHtml, markdownToHtml, tagsIn } from "./render.mjs";
@@ -27,6 +27,41 @@ for (let n = 1; n <= 8; n++) parts.push((await import(join(courseDir, `unit-${n}
 const problems = [];
 const md = (s) => (s ? markdownToHtml(s) : "");
 const il = (s) => (s ? inline(s) : "");
+
+// Omaphysics' own simulations (content/sims.json), placed after a block of
+// an AceAP lesson. Each placement must find exactly one block.
+const here = dirname(fileURLToPath(import.meta.url));
+const simSpec = JSON.parse(readFileSync(join(here, "..", "content", "sims.json"), "utf8"));
+const SIMS = new Set(["motion-lab", "projectile", "energy-bars", "mass-spring"]);
+const SHAPES = new Set(JSON.parse(readFileSync(join(here, "..", "Plot.js"), "utf8").match(/var SHAPES = (\[[^\]]*\])/)[1]));
+const placed = new Set();
+const plainText = (b) => JSON.stringify(b).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+
+function simBlock(spec, where) {
+  if (!SIMS.has(spec.sim)) problems.push(`${where}: unknown sim ${spec.sim}`);
+  const out = { t: "sim", sim: spec.sim, params: spec.params || {}, title: spec.title || "", lead: il(spec.lead), explore: (spec.explore || []).map(il) };
+  if (/[<>]/.test(out.title)) problems.push(`${where}: the title is shown as plain text; no markup`);
+  const p = spec.predict;
+  if (p) {
+    if (!Array.isArray(p.choices) || p.choices.length < 2 || p.choices.length > 4) problems.push(`${where}: a prediction needs 2 to 4 choices`);
+    if (!Number.isInteger(p.answer) || p.answer < 0 || p.answer >= (p.choices || []).length) problems.push(`${where}: answer ${p.answer} is not a choice`);
+    for (const c of p.choices || []) if (c.shape && !SHAPES.has(c.shape)) problems.push(`${where}: unknown shape ${c.shape}`);
+    if (!p.question || !p.reveal) problems.push(`${where}: a prediction needs a question and a reveal`);
+    out.predict = { question: il(p.question), choices: (p.choices || []).map((c) => ({ label: il(c.label), shape: c.shape || "" })), answer: p.answer, reveal: il(p.reveal) };
+  }
+  return out;
+}
+
+function placeSims(lessonId, blocks) {
+  simSpec.placements.forEach((spec, i) => {
+    if (spec.lesson !== lessonId) return;
+    const where = `content/sims.json placement ${i} (${lessonId})`;
+    const hits = blocks.map((b, j) => (plainText(b).includes(spec.after) ? j : -1)).filter((j) => j >= 0);
+    if (hits.length !== 1) { problems.push(`${where}: "${spec.after}" matches ${hits.length} blocks, not 1`); return; }
+    blocks.splice(hits[0] + 1, 0, simBlock(spec, where));
+    placed.add(i);
+  });
+}
 
 function checkHtml(where, html) {
   for (const t of tagsIn(html)) {
@@ -141,6 +176,7 @@ parts.forEach((part, idx) => {
     });
     for (const l of t.lessons) {
       const blocks = l.blocks.map((b, i) => block(b, `${l.id}#${i}`)).filter(Boolean);
+      placeSims(l.id, blocks);
       for (const b of blocks) {
         if (b.t === "check" && !allQuestionIds.has(b.q)) problems.push(`${l.id}: check ${b.q} does not exist`);
         if (b.t === "check" && !file.questions[b.q]) problems.push(`${l.id}: check ${b.q} lives in another unit`);
@@ -165,6 +201,7 @@ parts.forEach((part, idx) => {
 });
 
 course.formulas.forEach((f, i) => checkHtml(`formula ${i}`, f.html));
+simSpec.placements.forEach((spec, i) => { if (!placed.has(i)) problems.push(`content/sims.json placement ${i}: lesson ${spec.lesson} not found`); });
 writeFileSync(join(outDir, "course.json"), JSON.stringify(course, null, 1) + "\n");
 
 if (problems.length) {
@@ -172,4 +209,4 @@ if (problems.length) {
   console.error(`${problems.length} problem(s); fix them before committing data/.`);
   process.exit(1);
 }
-console.log(`physics-1 @ ${commit}: ${course.units.length} units, ${course.counts.lessons} lessons, ${course.counts.questions} questions, ${course.counts.practiceSets} practice sets, ${course.formulas.length} formulas`);
+console.log(`physics-1 @ ${commit}: ${course.units.length} units, ${course.counts.lessons} lessons, ${course.counts.questions} questions, ${course.counts.practiceSets} practice sets, ${course.formulas.length} formulas, ${placed.size} simulations placed`);

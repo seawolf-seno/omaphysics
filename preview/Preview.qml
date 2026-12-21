@@ -36,8 +36,32 @@ ShellRoot {
     { name: "09-formulas", run: function(p) { p.home(); p.go({ view: "formulas" }) } },
     { name: "10-progress", run: function(p) { p.home(); p.go({ view: "progress" }) } },
     { name: "11-motion-lab", run: function(p) { p.home(); p.openLesson(1, "physics-1.l.acceleration") } },
-    { name: "12-motion-lab-scrolled", run: function(p) { p.setScroll(2600) } }
+    { name: "12-motion-lab-scrolled", run: function(p) { p.setScroll(2600) } },
+    { name: "13-projectile", run: function(p) { p.home(); p.openLesson(1, "physics-1.l.projectiles-angled") } },
+    { name: "13b-projectile-predicted", run: function(p) { var s = shell.showSim(p, 0); s.choice = 1; s.t = s.duration * 0.45 } },
+    { name: "13c-projectile-revealed", run: function(p) { var s = shell.showSim(p, 0); s.t = s.duration } },
+    { name: "13d-projectile-ledge", run: function(p) { var s = shell.showSim(p, 0); s.ledge = 15; s.angle = 20; s.t = s.duration * 0.6 } },
+    { name: "14-energy", run: function(p) { p.home(); p.openLesson(3, "physics-1.l.u3.friction-internal-energy") } },
+    { name: "14b-energy-revealed", run: function(p) { var s = shell.showSim(p, 0); s.choice = 1; s.t = s.duration } },
+    { name: "14c-energy-midway", run: function(p) { var s = shell.showSim(p, 260); s.mu = 0; s.t = 0.7 } },
+    { name: "15-spring", run: function(p) { p.home(); p.openLesson(7, "physics-1.l.u7.describing-oscillations") } },
+    { name: "15b-spring-quarter", run: function(p) { var s = shell.showSim(p, 0); s.choice = 2; s.t = s.s.period * 0.32 } },
+    { name: "15c-spring-revealed", run: function(p) { var s = shell.showSim(p, 300); s.t = s.duration } }
   ]
+
+  // The first simulation in the open lesson, scrolled to the top of the view.
+  function findSim(item) {
+    if (!item) return null
+    if (item.sliders !== undefined && item.predict !== undefined) return item
+    for (var i = 0; i < item.children.length; i++) { var f = findSim(item.children[i]); if (f) return f }
+    return null
+  }
+  function showSim(p, extra) {
+    var s = findSim(p.ui.scroller.contentItem)
+    if (!s) throw "no simulation in this lesson"
+    p.setScroll(s.mapToItem(p.ui.scroller.contentItem, 0, 0).y - 10 + extra)
+    return s
+  }
 
   FloatingWindow {
     id: win
@@ -90,7 +114,8 @@ ShellRoot {
           try { shell.scenes[i].run(shell.panel) } catch (e) { console.log("PREVIEW_ERROR scene " + shell.scenes[i].name + ": " + e) }
         } else {
           var name = shell.scenes[i].name
-          frame.grabToImage(function(r) { r.saveToFile("@OUT@/" + name + ".png") })
+          var ok = frame.grabToImage(function(r) { r.saveToFile("@OUT@/" + name + ".png"); console.log("saved " + name) })
+          if (!ok) console.log("PREVIEW_GRAB_FAILED " + name)
         }
       }
       shell.step++

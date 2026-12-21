@@ -16,6 +16,11 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
 - Choices keep AceAP's authored order and letters: its solutions say "(b)".
 - Look at changes with `preview/look.sh` (every view) and `omarchy agent look plugin` (bar).
 - Credit AceAP by its GitHub handle only; don't describe its author further in public files.
+- Simulations are ours: physics in `Sims.js` (each model's simplifications written beside
+  it, tested in `test/sims.test.mjs`), placement and prediction text in `content/sims.json`,
+  inserted by the build after the one block whose text matches `after`. Colors for
+  quantities come from `SimFrame` (blue, amber, red), never the theme accent, which can
+  equal the text color.
 
 ## Status
 - 0.1.0 (2026-12-20): runs in the live Omarchy shell on seno's machine. All 88 lessons,
@@ -24,4 +29,8 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   pass). Previewed only with fictional progress; no student has used it yet.
 - 2026-12-20: AceAP's author approved building this plugin on AceAP. Public on GitHub:
   https://github.com/seawolf-seno/omaphysics.
+- 2026-12-21: three simulations of our own, each with "predict first": projectile (2
+  lessons), energy bars with friction (2), mass on a spring with stacked x/v/a graphs (3).
+  Physics tested in Node (27 tests pass); every view checked in `preview/look.sh`; installed
+  in the live shell. Not yet reviewed by a teacher or used by a student.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.

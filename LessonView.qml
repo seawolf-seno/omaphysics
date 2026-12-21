@@ -240,15 +240,22 @@ Column {
     }
   }
 
+  // AceAP's own Motion Lab, or one of Omaphysics' simulations placed from
+  // content/sims.json. Each gets its settings before it first draws.
   Component {
     id: simBlock
-    MotionLab {
+    Loader {
+      readonly property var b: parent.block
+      readonly property var files: ({ "motion-lab": "MotionLab.qml", "projectile": "ProjectileLab.qml", "energy-bars": "EnergyLab.qml", "mass-spring": "SpringLab.qml" })
       width: view.width
-      strings: view.strings
-      params: parent.block.params
-      title: parent.block.title
-      explore: parent.block.explore
-      adjustable: true
+      Component.onCompleted: {
+        var file = files[b.sim]
+        if (!file) return
+        var props = { strings: view.strings, params: b.params || {}, title: b.title || "", explore: b.explore || [] }
+        if (b.sim === "motion-lab") props.adjustable = true
+        else { props.lead = b.lead || ""; props.predict = b.predict || null }
+        setSource(Qt.resolvedUrl(file), props)
+      }
     }
   }
 

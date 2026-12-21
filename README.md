@@ -14,6 +14,12 @@ grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
 - **Lessons** block by block: explanations, formulas, worked examples that open one
   step at a time, live "check yourself" questions, summaries, and the Motion Lab
   (a cart, an x–t graph and a v–t graph you can run and scrub).
+- **Simulations with live graphs**, in seven lessons, each starting with *predict
+  first*: the student picks the graph they expect, watches, then sees why. A
+  projectile drawn to scale with vx and vy arrows and shadow dots; a cart in a bowl
+  with live energy bars (kinetic, potential, thermal, total) and friction; a mass on a
+  spring with x, v and a stacked on one time axis. Sliders, a time scrubber and slow
+  motion; nothing plays on its own.
 - **Practice that tutors.** Topic exercises draw five questions from a pool of nine
   (questions you haven't seen first, then ones you missed, spread across problem
   types). Hints come one at a time. A wrong first answer gets the reason it is wrong
@@ -63,6 +69,9 @@ node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild 
 | `BarWidget.qml` | the atom in the bar, with the review count |
 | `Panel.qml` | navigation, the course and progress files, home/unit/formula/map views |
 | `LessonView.qml`, `PracticeView.qml`, `QuestionCard.qml`, `MotionLab.qml` | the lesson reader, a practice set, one tutored question, the simulation |
+| `SimFrame.qml`, `ProjectileLab.qml`, `EnergyLab.qml`, `SpringLab.qml`, `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the three labs, the sketches on prediction choices |
+| `Sims.js`, `Plot.js` | the simulations' physics (tested in Node) and their drawing helpers |
+| `content/sims.json` | which lesson gets which simulation, with its prediction question; ours, not AceAP's |
 | `Tutor.js` | grading, the safe expression reader, the mastery engine, practice draws, next step |
 | `tools/render.mjs` | AceAP Markdown and LaTeX → the small HTML subset Qt draws, escaped first |
 | `data/` | the generated course (do not edit by hand; rebuild it) |
