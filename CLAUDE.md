@@ -3,7 +3,7 @@
 Shared context: `~/pacifica/CLAUDE.md` (read it first). This repo's one job: an AP Physics 1
 tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
 (github.com/levihgibbons/aceAP). Part of the school dev platform initiative (see
-`~/.claude/CLAUDE.md`). Fizzy: PacOS board, card #(not yet).
+`~/.claude/CLAUDE.md`). Fizzy: PacOS board, card #78.
 
 - QML in the repo root is the plugin; `Tutor.js` holds all logic and is tested in Node
   (`node --test test/`). `./install.sh` copies runtime files to
