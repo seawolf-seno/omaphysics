@@ -32,7 +32,7 @@ const il = (s) => (s ? inline(s) : "");
 // an AceAP lesson. Each placement must find exactly one block.
 const here = dirname(fileURLToPath(import.meta.url));
 const simSpec = JSON.parse(readFileSync(join(here, "..", "content", "sims.json"), "utf8"));
-const SIMS = new Set(["motion-lab", "projectile", "energy-bars", "mass-spring"]);
+const SIMS = new Set(["motion-lab", "projectile", "energy-bars", "mass-spring", "push", "collision", "rotors", "ramp-race", "buoyancy"]);
 const SHAPES = new Set(JSON.parse(readFileSync(join(here, "..", "Plot.js"), "utf8").match(/var SHAPES = (\[[^\]]*\])/)[1]));
 const placed = new Set();
 const plainText = (b) => JSON.stringify(b).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");

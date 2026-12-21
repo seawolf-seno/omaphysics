@@ -246,7 +246,7 @@ Column {
     id: simBlock
     Loader {
       readonly property var b: parent.block
-      readonly property var files: ({ "motion-lab": "MotionLab.qml", "projectile": "ProjectileLab.qml", "energy-bars": "EnergyLab.qml", "mass-spring": "SpringLab.qml" })
+      readonly property var files: ({ "motion-lab": "MotionLab.qml", "projectile": "ProjectileLab.qml", "energy-bars": "EnergyLab.qml", "mass-spring": "SpringLab.qml", "push": "PushLab.qml", "collision": "CollisionLab.qml", "rotors": "RotorLab.qml", "ramp-race": "RampLab.qml", "buoyancy": "BuoyancyLab.qml" })
       width: view.width
       Component.onCompleted: {
         var file = files[b.sim]

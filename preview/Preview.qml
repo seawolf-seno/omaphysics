@@ -46,7 +46,28 @@ ShellRoot {
     { name: "14c-energy-midway", run: function(p) { var s = shell.showSim(p, 260); s.mu = 0; s.t = 0.7 } },
     { name: "15-spring", run: function(p) { p.home(); p.openLesson(7, "physics-1.l.u7.describing-oscillations") } },
     { name: "15b-spring-quarter", run: function(p) { var s = shell.showSim(p, 0); s.choice = 2; s.t = s.s.period * 0.32 } },
-    { name: "15c-spring-revealed", run: function(p) { var s = shell.showSim(p, 300); s.t = s.duration } }
+    { name: "15c-spring-revealed", run: function(p) { var s = shell.showSim(p, 300); s.t = s.duration } },
+    { name: "16-push-open", run: function(p) { p.home(); p.openLesson(2, "physics-1.l.u2.first-law") } },
+    { name: "16-push", run: function(p) { var s = shell.showSim(p, 0); s.choice = 0; s.t = 2 } },
+    { name: "16b-push-revealed", run: function(p) { var s = shell.showSim(p, 260); s.push = 12; s.t = s.duration } },
+    { name: "16c-static-open", run: function(p) { p.home(); p.openLesson(2, "physics-1.l.u2.friction") } },
+    { name: "16c-static", run: function(p) { var s = shell.showSim(p, 0); s.choice = 1; s.t = 2 } },
+    { name: "17-collision-open", run: function(p) { p.home(); p.openLesson(4, "physics-1.l.u4.conservation-1d") } },
+    { name: "17-collision", run: function(p) { var s = shell.showSim(p, 0); s.choice = 0; s.t = 0.55 } },
+    { name: "17b-collision-revealed", run: function(p) { var s = shell.showSim(p, 320); s.t = s.duration } },
+    { name: "17c-sticky-open", run: function(p) { p.home(); p.openLesson(4, "physics-1.l.u4.collision-energy") } },
+    { name: "17c-sticky", run: function(p) { var s = shell.showSim(p, 320); s.choice = 1; s.t = s.duration } },
+    { name: "18-rotors-open", run: function(p) { p.home(); p.openLesson(5, "physics-1.l.u5.inertia-point-masses") } },
+    { name: "18-rotors", run: function(p) { var s = shell.showSim(p, 0); s.choice = 2; s.t = 2.2 } },
+    { name: "18b-rotors-revealed", run: function(p) { var s = shell.showSim(p, 300); s.t = s.duration } },
+    { name: "19-ramp-open", run: function(p) { p.home(); p.openLesson(6, "physics-1.l.u6.rolling-energy") } },
+    { name: "19-ramp", run: function(p) { var s = shell.showSim(p, 0); s.choice = 1; s.t = s.duration * 0.6 } },
+    { name: "19b-ramp-revealed", run: function(p) { var s = shell.showSim(p, 240); s.t = s.duration } },
+    { name: "20-buoyancy-open", run: function(p) { p.home(); p.openLesson(8, "physics-1.l.u8.buoyant-force") } },
+    { name: "20-buoyancy", run: function(p) { var s = shell.showSim(p, 0); s.choice = 1; s.t = 2.6 } },
+    { name: "20b-buoyancy-revealed", run: function(p) { var s = shell.showSim(p, 300); s.t = s.duration } },
+    { name: "20c-floating-open", run: function(p) { p.home(); p.openLesson(8, "physics-1.l.u8.apparent-weight-floating") } },
+    { name: "20c-floating", run: function(p) { var s = shell.showSim(p, 120); s.choice = 0; s.t = s.duration } }
   ]
 
   // The first simulation in the open lesson, scrolled to the top of the view.

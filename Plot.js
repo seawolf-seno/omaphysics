@@ -118,6 +118,36 @@ function bars(ctx, b, items, max, o) {
   ctx.textAlign = "left"
 }
 
+// Bars that can go below zero (momentum, force), from a zero line across
+// the middle of box b. items: [{ label, value, color }]; `max` is the size
+// that fills half the box.
+function signedBars(ctx, b, items, max, o) {
+  var c = o.c
+  var n = items.length
+  var gap = Math.max(6, b.w * 0.06)
+  var bw = (b.w - gap * (n + 1)) / n
+  var top = b.y + o.fontPx + 6
+  var bottom = b.y + b.h - 2 * o.fontPx - 10
+  var zero = (top + bottom) / 2, half = (bottom - top) / 2
+  ctx.font = o.font
+  ctx.strokeStyle = c.grid
+  ctx.lineWidth = 1
+  ctx.beginPath(); ctx.moveTo(b.x, zero + 0.5); ctx.lineTo(b.x + b.w, zero + 0.5); ctx.stroke()
+  ctx.textAlign = "center"
+  items.forEach(function(it, i) {
+    var x = b.x + gap + i * (bw + gap)
+    var h = max > 0 ? Math.max(-1, Math.min(1, it.value / max)) * half : 0
+    ctx.fillStyle = it.color
+    if (h >= 0) ctx.fillRect(x, zero - h, bw, h); else ctx.fillRect(x, zero, bw, -h)
+    ctx.fillStyle = c.fg
+    var txt = o.valueText ? o.valueText(it.value) : fmt(it.value)
+    if (h >= 0) ctx.fillText(txt, x + bw / 2, zero - h - 4); else ctx.fillText(txt, x + bw / 2, zero - h + o.fontPx + 2)
+    ctx.fillStyle = c.dim
+    ctx.fillText(it.label, x + bw / 2, b.y + b.h - 4)
+  })
+  ctx.textAlign = "left"
+}
+
 // The shape library for prediction choices: each maps 0 ≤ u ≤ 1 to a value
 // in −1…1, drawn by MiniGraph.qml.
 function shape(name, u) {
@@ -130,6 +160,8 @@ function shape(name, u) {
   case "hump": return -0.8 + 1.6 * Math.sin(Math.PI * u)
   case "valley": return 0.8 - 1.6 * Math.sin(Math.PI * u)
   case "decay": return -0.8 + 1.6 * Math.exp(-2.2 * u)
+  case "ramp-flat": return u < 0.4 ? -0.7 + 3.25 * u : 0.6
+  case "drop-flat": return u < 0.35 ? 0.6 : (u < 0.5 ? 0.6 - (u - 0.35) / 0.15 * 0.7 : -0.1)
   case "cos": return 0.8 * Math.cos(2 * Math.PI * u)
   case "sin": return 0.8 * Math.sin(2 * Math.PI * u)
   case "neg-sin": return -0.8 * Math.sin(2 * Math.PI * u)
@@ -138,4 +170,4 @@ function shape(name, u) {
   return 0
 }
 
-var SHAPES = ["flat-pos", "flat-zero", "line-down", "line-down-pos", "line-up", "hump", "valley", "decay", "cos", "sin", "neg-sin", "neg-cos"]
+var SHAPES = ["flat-pos", "flat-zero", "line-down", "line-down-pos", "line-up", "hump", "valley", "decay", "ramp-flat", "drop-flat", "cos", "sin", "neg-sin", "neg-cos"]

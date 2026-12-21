@@ -24,5 +24,6 @@ for _ in {1..300}; do
 done
 sleep 0.3
 pgrep -f -- "quickshell -p $work/config" | xargs -r kill 2>/dev/null
+cp "$work/log" "$out/log.txt" 2>/dev/null
 ls "$out"/*.png 2>/dev/null
 grep -E "WARN|ERROR|PREVIEW_ERROR|TypeError|ReferenceError" "$work/log" | grep -v "Theme\|qt.svg" | sed -E 's/^ *(WARN|ERROR)[^:]*: //' | sort -u | head -40

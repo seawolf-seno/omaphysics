@@ -5,15 +5,28 @@
       "lesson": "physics-1.l.projectiles-horizontal",
       "after": "Picture two identical balls at the edge of a table",
       "sim": "projectile",
-      "params": { "v0": 8, "angle": 0, "h0": 10 },
+      "params": {
+        "v0": 8,
+        "angle": 0,
+        "h0": 10
+      },
       "title": "Projectile lab: off the edge",
       "lead": "A ball leaves a 10 m ledge moving sideways. The coloured dots are its shadows: one slides along the ground, one drops down the side.",
       "predict": {
         "question": "Once the ball leaves the ledge, what does its horizontal velocity $v_x$ do?",
         "choices": [
-          { "label": "Stays the same", "shape": "flat-pos" },
-          { "label": "Slowly decreases", "shape": "line-down-pos" },
-          { "label": "Grows as it falls", "shape": "line-up" }
+          {
+            "label": "Stays the same",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Slowly decreases",
+            "shape": "line-down-pos"
+          },
+          {
+            "label": "Grows as it falls",
+            "shape": "line-up"
+          }
         ],
         "answer": 0,
         "reveal": "$v_x$ stays the same for the whole flight: nothing pushes the ball sideways, so its horizontal motion is constant velocity, and the ground shadow keeps pace. Only $v_y$ changes, by 9.8 m/s every second, and the side shadow falls exactly like a dropped ball."
@@ -28,15 +41,28 @@
       "lesson": "physics-1.l.projectiles-angled",
       "after": "At the highest point",
       "sim": "projectile",
-      "params": { "v0": 20, "angle": 50, "h0": 0 },
+      "params": {
+        "v0": 20,
+        "angle": 50,
+        "h0": 0
+      },
       "title": "Projectile lab: launched at an angle",
       "lead": "A ball launched at 20 m/s and 50° over level ground. The arrows split its velocity into $v_x$ and $v_y$.",
       "predict": {
         "question": "Which graph shows the vertical velocity $v_y$ during the flight?",
         "choices": [
-          { "label": "A straight line down, through zero", "shape": "line-down" },
-          { "label": "Up to a peak, then back down", "shape": "hump" },
-          { "label": "Stays the same", "shape": "flat-pos" }
+          {
+            "label": "A straight line down, through zero",
+            "shape": "line-down"
+          },
+          {
+            "label": "Up to a peak, then back down",
+            "shape": "hump"
+          },
+          {
+            "label": "Stays the same",
+            "shape": "flat-pos"
+          }
         ],
         "answer": 0,
         "reveal": "$v_y$ drops by 9.8 m/s every second, a straight line with slope $-g$. It passes through zero at the top and keeps going negative on the way down. At the top the ball is still moving: $v_x$ never changed, so the velocity there is purely horizontal."
@@ -51,15 +77,28 @@
       "lesson": "physics-1.l.u3.mechanical-energy",
       "after": "Notice that m cancelled",
       "sim": "energy-bars",
-      "params": { "h": 4, "m": 2, "mu": 0 },
+      "params": {
+        "h": 4,
+        "m": 2,
+        "mu": 0
+      },
       "title": "Energy lab: a cart in a frictionless bowl",
       "lead": "A 2 kg cart is let go from rest 4 m up a frictionless track. The bars show where its energy is at every moment.",
       "predict": {
         "question": "Which graph shows the cart's kinetic energy $K$ as it rolls down, across the bottom and up the other side?",
         "choices": [
-          { "label": "Rises, peaks at the bottom, falls", "shape": "hump" },
-          { "label": "Keeps rising", "shape": "line-up" },
-          { "label": "Stays the same", "shape": "flat-pos" }
+          {
+            "label": "Rises, peaks at the bottom, falls",
+            "shape": "hump"
+          },
+          {
+            "label": "Keeps rising",
+            "shape": "line-up"
+          },
+          {
+            "label": "Stays the same",
+            "shape": "flat-pos"
+          }
         ],
         "answer": 0,
         "reveal": "$K$ grows exactly as fast as $U_g$ shrinks, peaks at the bottom where $U_g = 0$, then turns back into potential energy on the far side. The total bar never changes, so the cart climbs back to the same 4 m it started from."
@@ -74,15 +113,28 @@
       "lesson": "physics-1.l.u3.friction-internal-energy",
       "after": "Friction does not destroy energy",
       "sim": "energy-bars",
-      "params": { "h": 4, "m": 2, "mu": 0.1 },
+      "params": {
+        "h": 4,
+        "m": 2,
+        "mu": 0.1
+      },
       "title": "Energy lab: the same bowl, with friction",
       "lead": "The same cart and track, now with friction. Watch the thermal bar.",
       "predict": {
         "question": "As the cart rocks back and forth, what happens to its mechanical energy $K + U_g$ (the dashed line)?",
         "choices": [
-          { "label": "Stays the same", "shape": "flat-pos" },
-          { "label": "Shrinks, a little each trip", "shape": "decay" },
-          { "label": "Rises and falls with the swing", "shape": "hump" }
+          {
+            "label": "Stays the same",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Shrinks, a little each trip",
+            "shape": "decay"
+          },
+          {
+            "label": "Rises and falls with the swing",
+            "shape": "hump"
+          }
         ],
         "answer": 1,
         "reveal": "$K + U_g$ shrinks on every trip, so the cart never gets back to 4 m. The thermal bar grows by exactly what is missing: the total, counting thermal energy, never changes. Friction converts energy; it does not destroy it."
@@ -96,15 +148,28 @@
       "lesson": "physics-1.l.u7.describing-oscillations",
       "after": "Splitting a cycle into quarters",
       "sim": "mass-spring",
-      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "params": {
+        "A": 0.2,
+        "m": 1,
+        "k": 40
+      },
       "title": "Spring lab: one cycle at a time",
       "lead": "A 1 kg block on a spring is pulled to $x = +A$ and let go. The three graphs share one time axis.",
       "predict": {
         "question": "Which graph shows the block's velocity $v$ after it is let go?",
         "choices": [
-          { "label": "Starts at its largest value", "shape": "cos" },
-          { "label": "Starts at zero, goes negative first", "shape": "neg-sin" },
-          { "label": "Starts at zero, goes positive first", "shape": "sin" }
+          {
+            "label": "Starts at its largest value",
+            "shape": "cos"
+          },
+          {
+            "label": "Starts at zero, goes negative first",
+            "shape": "neg-sin"
+          },
+          {
+            "label": "Starts at zero, goes positive first",
+            "shape": "sin"
+          }
         ],
         "answer": 1,
         "reveal": "The block starts at rest, so $v = 0$. The spring pulls it back toward $x = 0$, the negative direction, so $v$ goes negative and is largest as the block passes equilibrium. Line the graphs up: at the turning points $v$ is zero and $a$ is largest, always pointing back toward the middle."
@@ -119,15 +184,25 @@
       "lesson": "physics-1.l.u7.mass-spring",
       "after": "Scaling: the square root matters",
       "sim": "mass-spring",
-      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "params": {
+        "A": 0.2,
+        "m": 1,
+        "k": 40
+      },
       "title": "Spring lab: what sets the period?",
       "lead": "The readout shows the period $T$. Change the mass and the spring constant and watch it.",
       "predict": {
         "question": "If the mass is made four times larger, the period becomes…",
         "choices": [
-          { "label": "4 times longer" },
-          { "label": "2 times longer" },
-          { "label": "The same" }
+          {
+            "label": "4 times longer"
+          },
+          {
+            "label": "2 times longer"
+          },
+          {
+            "label": "The same"
+          }
         ],
         "answer": 1,
         "reveal": "Twice as long. $T = 2\\pi\\sqrt{m/k}$, so four times the mass multiplies the period by $\\sqrt{4} = 2$. Check it: note $T$ at 1 kg, then set the mass to 4 kg."
@@ -141,15 +216,25 @@
       "lesson": "physics-1.l.u7.energy-exchange",
       "after": "Energy bars through a half-cycle",
       "sim": "mass-spring",
-      "params": { "A": 0.2, "m": 1, "k": 40 },
+      "params": {
+        "A": 0.2,
+        "m": 1,
+        "k": 40
+      },
       "title": "Spring lab: energy sloshing back and forth",
       "lead": "Watch the bars as the block moves: kinetic energy and spring energy trade places.",
       "predict": {
         "question": "Where is the block's kinetic energy largest?",
         "choices": [
-          { "label": "At the turning points, $x = \\pm A$" },
-          { "label": "At equilibrium, $x = 0$" },
-          { "label": "The same everywhere" }
+          {
+            "label": "At the turning points, $x = \\pm A$"
+          },
+          {
+            "label": "At equilibrium, $x = 0$"
+          },
+          {
+            "label": "The same everywhere"
+          }
         ],
         "answer": 1,
         "reveal": "At equilibrium. The spring's energy $\\tfrac{1}{2}kx^2$ is zero there, so all the energy is kinetic. At the turning points the block stops and all of it is stored in the spring. The total bar never moves."
@@ -157,6 +242,313 @@
       "explore": [
         "Double the amplitude: the total energy becomes four times larger, because $U_s = \\tfrac{1}{2}kx^2$.",
         "Change the mass: the total energy stays the same, but the block moves more slowly."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u2.first-law",
+      "after": "A car cruising at a steady",
+      "sim": "push",
+      "params": {
+        "F": 19.6,
+        "muK": 0.2,
+        "v0": 3
+      },
+      "title": "Push lab: a steady push on a sliding box",
+      "lead": "A 10 kg box slides at 3 m/s. Someone pushes it with 19.6 N, exactly as hard as kinetic friction pulls back.",
+      "predict": {
+        "question": "What does the box's speed do while the push continues?",
+        "choices": [
+          {
+            "label": "Stays at 3 m/s",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Slowly drops: it needs more push to keep going",
+            "shape": "line-down-pos"
+          },
+          {
+            "label": "Rises: there is a push",
+            "shape": "line-up"
+          }
+        ],
+        "answer": 0,
+        "reveal": "The speed stays at 3 m/s. The push and friction cancel, so the net force is zero and the velocity does not change. Keeping something moving at a steady speed takes no net force; only changing its velocity does."
+      },
+      "explore": [
+        "Push a little harder than 19.6 N: now there is a net force, and the speed climbs in a straight line.",
+        "Push less: the box slows, stops, and then static friction holds it at rest.",
+        "Set friction to 0 and the push to 0: the box glides forever at 3 m/s."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u2.friction",
+      "after": "Push a heavy box with",
+      "sim": "push",
+      "params": {
+        "F": 30,
+        "muK": 0.3,
+        "v0": 0
+      },
+      "title": "Push lab: static friction",
+      "lead": "A 10 kg box at rest. Static friction here can reach 39.2 N. The push is 30 N.",
+      "predict": {
+        "question": "How big is the friction force on the box?",
+        "choices": [
+          {
+            "label": "0 N: nothing is sliding"
+          },
+          {
+            "label": "30 N"
+          },
+          {
+            "label": "39.2 N, its maximum"
+          }
+        ],
+        "answer": 1,
+        "reveal": "30 N. The box does not move, so the net force is zero, and static friction is exactly as big as the push. $f_s \\le \\mu_s F_N$ gives the most it can be, not what it is."
+      },
+      "explore": [
+        "Raise the push slowly and watch friction follow it, up to 39.2 N.",
+        "Push with 40 N: the box breaks free, and friction drops to the smaller kinetic value, 29.4 N."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u4.conservation-1d",
+      "after": "Choose the system (usually both colliding objects)",
+      "sim": "collision",
+      "params": {
+        "m1": 2,
+        "m2": 1,
+        "v1": 3,
+        "v2": 0,
+        "e": 1
+      },
+      "title": "Collision lab: momentum during the crash",
+      "lead": "A 2 kg cart at 3 m/s runs into a 1 kg cart at rest. Their spring bumpers squeeze and push them apart.",
+      "predict": {
+        "question": "While the bumpers are squeezed, what does the total momentum of the two carts do?",
+        "choices": [
+          {
+            "label": "Stays the same the whole time",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Dips while they push on each other, then recovers",
+            "shape": "valley"
+          },
+          {
+            "label": "Drops: some is used up",
+            "shape": "line-down-pos"
+          }
+        ],
+        "answer": 0,
+        "reveal": "It never changes, not even mid-crash. The force graph shows why: at every instant cart 1 pushes cart 2 exactly as hard as cart 2 pushes back (Newton's third law), so one cart gains exactly the momentum the other loses."
+      },
+      "explore": [
+        "Give cart 2 a negative velocity so they meet head-on: one momentum bar starts below zero. Add with signs.",
+        "Make the masses equal: cart 1 stops dead and cart 2 leaves with its speed."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u4.collision-energy",
+      "after": "Momentum is conserved because internal impulses cancel exactly",
+      "sim": "collision",
+      "params": {
+        "m1": 2,
+        "m2": 1,
+        "v1": 3,
+        "v2": 0,
+        "e": 0
+      },
+      "title": "Collision lab: kinetic energy when carts stick",
+      "lead": "The same carts, now with sticky bumpers: they lock together.",
+      "predict": {
+        "question": "What does the carts' total kinetic energy do?",
+        "choices": [
+          {
+            "label": "Stays the same",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Drops during the crash, then stays lower",
+            "shape": "drop-flat"
+          },
+          {
+            "label": "Drops to zero",
+            "shape": "flat-zero"
+          }
+        ],
+        "answer": 1,
+        "reveal": "It falls from 9 J to 6 J and stays there: a third goes into squashing and heating the bumpers. The total momentum bar never moves (6 kg·m/s before and after). Momentum is conserved in every collision; kinetic energy only in elastic ones."
+      },
+      "explore": [
+        "Set bounciness to 1: kinetic energy dips while the bumpers are squeezed (stored as spring energy), then all of it comes back.",
+        "Try 0.5: some comes back, some does not."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u5.inertia-point-masses",
+      "after": "Because of the r",
+      "sim": "rotors",
+      "params": {
+        "rA": 0.1,
+        "rB": 0.2,
+        "mA": 0.2,
+        "mB": 0.2
+      },
+      "title": "Rotor lab: where the mass sits",
+      "lead": "Two rotors, each with two 0.5 kg masses on a rod, spun up by identical hanging weights. Rotor B's masses are twice as far from the axle.",
+      "predict": {
+        "question": "How much faster does rotor A spin up than rotor B?",
+        "choices": [
+          {
+            "label": "The same: same masses, same weight"
+          },
+          {
+            "label": "Twice as fast"
+          },
+          {
+            "label": "About four times as fast"
+          }
+        ],
+        "answer": 2,
+        "reveal": "About four times (3.7 here, because the hub and the falling weight add a little inertia of their own). Each mass contributes $mr^2$, so twice the radius means four times the rotational inertia, and the same torque gives a quarter of the angular acceleration."
+      },
+      "explore": [
+        "Set both radii equal, then double one weight: twice the torque, about twice the spin-up.",
+        "Push rotor B's masses to 0.3 m: nine times rotor A's 0.1 m contribution."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u5.newtons-second-law-rotation",
+      "after": "Real wheels slow down because",
+      "sim": "rotors",
+      "params": {
+        "rA": 0.15,
+        "rB": 0.15,
+        "mA": 0.1,
+        "mB": 0.2
+      },
+      "title": "Rotor lab: torque and angular acceleration",
+      "lead": "Two identical rotors. Rotor B's hanging weight is twice as heavy, so the string pulls its axle with about twice the torque.",
+      "predict": {
+        "question": "While the string is pulling, what does rotor A's angular velocity ω look like against time?",
+        "choices": [
+          {
+            "label": "Rises in a straight line",
+            "shape": "line-up"
+          },
+          {
+            "label": "Jumps to a speed and holds it",
+            "shape": "flat-pos"
+          },
+          {
+            "label": "Rises, then levels off on its own",
+            "shape": "decay"
+          }
+        ],
+        "answer": 0,
+        "reveal": "A straight line: a constant torque on a constant rotational inertia gives a constant $\\alpha = \\tau_{net}/I$, the slope of the ω–t graph. Rotor B's line is about twice as steep. When the string runs out the torque is zero, and ω stays constant."
+      },
+      "explore": [
+        "Watch the moment each string runs out: the graph turns flat at once.",
+        "Give rotor B more weight and move its masses out until the two lines match: more torque, more inertia, same α."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u6.rolling-energy",
+      "after": "A heavier ball feels a bigger pull down the slope",
+      "sim": "ramp-race",
+      "params": {
+        "h": 1,
+        "angle": 20
+      },
+      "title": "Ramp race",
+      "lead": "Five objects released together from the same height: a block sliding without friction, and four shapes rolling without slipping. Mass and size are left out on purpose.",
+      "predict": {
+        "question": "Of the four rolling shapes, which reaches the bottom first?",
+        "choices": [
+          {
+            "label": "The hoop"
+          },
+          {
+            "label": "The solid sphere"
+          },
+          {
+            "label": "All four tie"
+          }
+        ],
+        "answer": 1,
+        "reveal": "The solid sphere, then the cylinder, the hollow sphere and the hoop, every time. All start with the same $gh$ of energy per kilogram. The more of it that goes into spinning (red), the less is left for moving (blue). The sliding block spins not at all, so it wins."
+      },
+      "explore": [
+        "Change the height or the angle: the order never changes, because $v = \\sqrt{2gh/(1+\\beta)}$ has no mass or radius in it.",
+        "At the bottom, compare the red parts: 2/7 of the sphere's energy is spin, half of the hoop's."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u8.buoyant-force",
+      "after": "In the box derivation the depth",
+      "sim": "buoyancy",
+      "params": {
+        "rhoObj": 2500,
+        "rhoFluid": 1000
+      },
+      "title": "Buoyancy lab: lowering a block",
+      "lead": "A 20 cm stone cube hangs from a spring scale and is lowered steadily into deep water.",
+      "predict": {
+        "question": "As the cube goes in and then deeper, what does the buoyant force do?",
+        "choices": [
+          {
+            "label": "Keeps growing the deeper it goes",
+            "shape": "line-up"
+          },
+          {
+            "label": "Grows while it goes under, then stays the same",
+            "shape": "ramp-flat"
+          },
+          {
+            "label": "Jumps to full size the moment it touches",
+            "shape": "flat-pos"
+          }
+        ],
+        "answer": 1,
+        "reveal": "It grows only while more of the cube is going under, and stops growing once it is all the way in. $F_B = \\rho_{fluid} V_{displaced}\\, g$: deeper water presses harder on the top and the bottom alike, so their difference stays the same. The scale reads the weight minus $F_B$."
+      },
+      "explore": [
+        "Make the liquid denser (salt water, 1,200 kg/m³): the same cube gets a bigger buoyant force.",
+        "Compare the column of displaced water with the buoyant force: they always match."
+      ]
+    },
+    {
+      "lesson": "physics-1.l.u8.apparent-weight-floating",
+      "after": "It is tempting to say a boat floats because",
+      "sim": "buoyancy",
+      "params": {
+        "rhoObj": 600,
+        "rhoFluid": 1000
+      },
+      "title": "Buoyancy lab: a block that floats",
+      "lead": "The same 20 cm cube, now made of wood at 600 kg/m³, lowered into water on the scale.",
+      "predict": {
+        "question": "Once the wooden cube is floating, what does the scale read?",
+        "choices": [
+          {
+            "label": "0 N: the string goes slack"
+          },
+          {
+            "label": "60% of the cube's weight"
+          },
+          {
+            "label": "The cube's full weight"
+          }
+        ],
+        "answer": 0,
+        "reveal": "Zero. The cube sinks until it has pushed aside its own weight of water, 60% of its volume here, and then $F_B = W$ exactly. The buoyant force is not bigger than the weight; if it were, the cube would accelerate upward."
+      },
+      "explore": [
+        "Raise the cube's density toward 1,000 kg/m³: it floats lower and lower.",
+        "Go past 1,000: it sinks, and the scale never reaches zero."
       ]
     }
   ]

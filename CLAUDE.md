@@ -33,4 +33,9 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   lessons), energy bars with friction (2), mass on a spring with stacked x/v/a graphs (3).
   Physics tested in Node (27 tests pass); every view checked in `preview/look.sh`; installed
   in the live shell. Not yet reviewed by a teacher or used by a student.
+- 2026-12-21: five more simulations, so every unit has one: push and free-body diagram
+  (unit 2, 2 lessons), colliding carts (4, 2), rotors (5, 2), ramp race (6, 1), buoyancy
+  (8, 2). 16 placements in all; 32 Node tests pass; every view checked in
+  `preview/look.sh`. Not yet reviewed by a teacher or used by a student.
+- Next: checking with Lean, planned in `docs/lean-plan.md`; nothing is proved yet.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.

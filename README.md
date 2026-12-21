@@ -14,12 +14,20 @@ grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
 - **Lessons** block by block: explanations, formulas, worked examples that open one
   step at a time, live "check yourself" questions, summaries, and the Motion Lab
   (a cart, an x–t graph and a v–t graph you can run and scrub).
-- **Simulations with live graphs**, in seven lessons, each starting with *predict
-  first*: the student picks the graph they expect, watches, then sees why. A
-  projectile drawn to scale with vx and vy arrows and shadow dots; a cart in a bowl
-  with live energy bars (kinetic, potential, thermal, total) and friction; a mass on a
-  spring with x, v and a stacked on one time axis. Sliders, a time scrubber and slow
-  motion; nothing plays on its own.
+- **Simulations with live graphs**, at least one in every unit, sixteen lessons in all,
+  each starting with *predict first*: the student picks the graph or answer they expect,
+  watches, then sees why. They target the ideas students find hardest:
+  - Unit 1: a projectile drawn to scale, with vx and vy arrows and shadow dots
+  - Unit 2: a pushed box with a live free-body diagram (steady speed needs no net force;
+    static friction matches the push)
+  - Unit 3: a cart in a bowl with energy bars (kinetic, potential, thermal, total)
+  - Unit 4: two carts colliding, with momentum bars and mirror-image force curves
+  - Unit 5: two rotors spun up by hanging weights (rotational inertia grows as r²)
+  - Unit 6: a ramp race of a block, sphere, cylinder, hollow sphere and hoop
+  - Unit 7: a mass on a spring with x, v and a stacked on one time axis
+  - Unit 8: a block lowered into water on a spring scale, beside the water it displaces
+
+  Sliders, a time scrubber and slow motion; nothing plays on its own.
 - **Practice that tutors.** Topic exercises draw five questions from a pool of nine
   (questions you haven't seen first, then ones you missed, spread across problem
   types). Hints come one at a time. A wrong first answer gets the reason it is wrong
@@ -69,8 +77,9 @@ node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild 
 | `BarWidget.qml` | the atom in the bar, with the review count |
 | `Panel.qml` | navigation, the course and progress files, home/unit/formula/map views |
 | `LessonView.qml`, `PracticeView.qml`, `QuestionCard.qml`, `MotionLab.qml` | the lesson reader, a practice set, one tutored question, the simulation |
-| `SimFrame.qml`, `ProjectileLab.qml`, `EnergyLab.qml`, `SpringLab.qml`, `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the three labs, the sketches on prediction choices |
+| `SimFrame.qml`, `*Lab.qml` (except `MotionLab.qml`), `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the eight labs, the sketches on prediction choices |
 | `Sims.js`, `Plot.js` | the simulations' physics (tested in Node) and their drawing helpers |
+| `docs/lean-plan.md` | the plan for checking the physics, our claims and the grader with Lean |
 | `content/sims.json` | which lesson gets which simulation, with its prediction question; ours, not AceAP's |
 | `Tutor.js` | grading, the safe expression reader, the mastery engine, practice draws, next step |
 | `tools/render.mjs` | AceAP Markdown and LaTeX → the small HTML subset Qt draws, escaped first |
