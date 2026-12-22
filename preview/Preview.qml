@@ -35,6 +35,8 @@ ShellRoot {
     { name: "08c-back-to-practice", run: function(p) { p.back() } },
     { name: "09-formulas", run: function(p) { p.home(); p.go({ view: "formulas" }) } },
     { name: "10-progress", run: function(p) { p.home(); p.go({ view: "progress" }) } },
+    // Shows the saved message without writing a file.
+    { name: "10b-progress-exported", run: function(p) { p.exportedTo = "~/Documents/omaphysics/practice-avery-2027-01-13.jsonl" } },
     { name: "11-motion-lab", run: function(p) { p.home(); p.openLesson(1, "physics-1.l.acceleration") } },
     { name: "12-motion-lab-scrolled", run: function(p) { p.setScroll(2600) } },
     { name: "13-projectile", run: function(p) { p.home(); p.openLesson(1, "physics-1.l.projectiles-angled") } },

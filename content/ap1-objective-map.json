@@ -1,0 +1,199 @@
+{
+  "_note": "DRAFT for Seno's review. Which practice skills count as evidence for each spring 2027 AP Physics 1 objective (OmaMastery drafts/spring-2027/ap-physics-1/plan.toml). Every skill is in exactly one objective. ap1-14 has none: a physics argument is only checked in person. Suggested levels never go above Proficient: Extending is shown in person.",
+  "course": "physics-1",
+  "levels": {
+    "developing": "Beginning",
+    "approaching": "Developing",
+    "proficient": "Proficient",
+    "mastered": "Proficient"
+  },
+  "min_share_practised": 0.5,
+  "objectives": [
+    {
+      "id": "ap1-01",
+      "title": "Describe motion in one dimension with graphs and equations",
+      "skills": [
+        "physics-1.position-displacement",
+        "physics-1.distance-vs-displacement",
+        "physics-1.average-velocity-speed",
+        "physics-1.velocity-sign-direction",
+        "physics-1.acceleration-concept",
+        "physics-1.speeding-slowing",
+        "physics-1.xt-graphs",
+        "physics-1.vt-graphs",
+        "physics-1.kinematic-equations",
+        "physics-1.relative-velocity-1d",
+        "physics-1.u1.motion-diagrams",
+        "physics-1.u1.graph-connections",
+        "physics-1.u1.free-fall-concepts",
+        "physics-1.u1.free-fall-calculations"
+      ]
+    },
+    {
+      "id": "ap1-02",
+      "title": "Analyze projectile motion",
+      "skills": [
+        "physics-1.scalars-vectors",
+        "physics-1.vector-components",
+        "physics-1.relative-velocity-2d",
+        "physics-1.projectile-horizontal",
+        "physics-1.projectile-angled"
+      ]
+    },
+    {
+      "id": "ap1-13",
+      "title": "Build and test a mathematical model from data",
+      "skills": [
+        "physics-1.u1.motion-data",
+        "physics-1.u1.linearization"
+      ]
+    },
+    {
+      "id": "ap1-03",
+      "title": "Draw free-body diagrams",
+      "skills": [
+        "physics-1.u2.systems-com",
+        "physics-1.u2.free-body-diagrams",
+        "physics-1.u2.third-law"
+      ]
+    },
+    {
+      "id": "ap1-04",
+      "title": "Solve problems with Newton's laws, including systems",
+      "skills": [
+        "physics-1.u2.equilibrium",
+        "physics-1.u2.second-law",
+        "physics-1.u2.connected-objects",
+        "physics-1.u2.inclines",
+        "physics-1.u2.apparent-weight",
+        "physics-1.u2.friction",
+        "physics-1.u2.springs"
+      ]
+    },
+    {
+      "id": "ap1-05",
+      "title": "Explain circular motion and gravitation",
+      "skills": [
+        "physics-1.u2.gravitation",
+        "physics-1.u2.circular-motion",
+        "physics-1.u2.circular-forces",
+        "physics-1.u6.circular-orbits"
+      ]
+    },
+    {
+      "id": "ap1-07",
+      "title": "Calculate work and power",
+      "skills": [
+        "physics-1.u3.work-constant-force",
+        "physics-1.u3.work-by-forces",
+        "physics-1.u3.work-graphs",
+        "physics-1.u3.work-energy-theorem",
+        "physics-1.u3.average-power",
+        "physics-1.u3.power-force-velocity"
+      ]
+    },
+    {
+      "id": "ap1-06",
+      "title": "Use energy bar charts and conservation of energy",
+      "skills": [
+        "physics-1.u3.kinetic-energy",
+        "physics-1.u3.gravitational-pe",
+        "physics-1.u3.spring-pe",
+        "physics-1.u3.energy-systems",
+        "physics-1.u3.energy-conservation",
+        "physics-1.u3.nonconservative-work"
+      ]
+    },
+    {
+      "id": "ap1-14",
+      "title": "Write a clear physics argument",
+      "skills": []
+    },
+    {
+      "id": "ap1-08",
+      "title": "Use impulse and conservation of momentum",
+      "skills": [
+        "physics-1.u4.momentum-definition",
+        "physics-1.u4.change-in-momentum",
+        "physics-1.u4.impulse-average-force",
+        "physics-1.u4.force-time-graphs",
+        "physics-1.u4.collision-time-safety",
+        "physics-1.u4.systems-external-forces",
+        "physics-1.u4.conservation-1d",
+        "physics-1.u4.perfectly-inelastic",
+        "physics-1.u4.collision-kinetic-energy",
+        "physics-1.u4.explosions-recoil",
+        "physics-1.u4.momentum-2d",
+        "physics-1.u4.center-of-mass-velocity"
+      ]
+    },
+    {
+      "id": "ap1-09",
+      "title": "Use torque and rotational dynamics",
+      "skills": [
+        "physics-1.u5.angular-quantities",
+        "physics-1.u5.rotational-kinematics",
+        "physics-1.u5.linear-angular",
+        "physics-1.u5.rotating-accelerations",
+        "physics-1.u5.torque-magnitude",
+        "physics-1.u5.net-torque",
+        "physics-1.u5.inertia-point-masses",
+        "physics-1.u5.inertia-distribution",
+        "physics-1.u5.torque-balance",
+        "physics-1.u5.static-equilibrium",
+        "physics-1.u5.rotational-second-law",
+        "physics-1.u5.pulley-systems"
+      ]
+    },
+    {
+      "id": "ap1-10",
+      "title": "Use rotational energy and angular momentum",
+      "skills": [
+        "physics-1.u6.rotational-ke",
+        "physics-1.u6.total-ke",
+        "physics-1.u6.torque-work",
+        "physics-1.u6.rotational-power",
+        "physics-1.u6.angular-momentum",
+        "physics-1.u6.angular-impulse",
+        "physics-1.u6.angular-momentum-conservation",
+        "physics-1.u6.rotational-collisions",
+        "physics-1.u6.rolling-motion",
+        "physics-1.u6.rolling-energy",
+        "physics-1.u6.orbit-energy-momentum"
+      ]
+    },
+    {
+      "id": "ap1-11",
+      "title": "Analyze springs and pendulums",
+      "skills": [
+        "physics-1.u7.restoring-force",
+        "physics-1.u7.oscillation-description",
+        "physics-1.u7.period-frequency",
+        "physics-1.u7.spring-period",
+        "physics-1.u7.pendulum-period",
+        "physics-1.u7.motion-in-cycle",
+        "physics-1.u7.shm-graphs",
+        "physics-1.u7.shm-equation",
+        "physics-1.u7.energy-exchange",
+        "physics-1.u7.energy-calculations"
+      ]
+    },
+    {
+      "id": "ap1-12",
+      "title": "Use pressure, buoyancy and fluid flow",
+      "skills": [
+        "physics-1.u8.density",
+        "physics-1.u8.float-sink",
+        "physics-1.u8.pressure-force-area",
+        "physics-1.u8.pressure-depth",
+        "physics-1.u8.gauge-absolute",
+        "physics-1.u8.pascal",
+        "physics-1.u8.buoyant-force",
+        "physics-1.u8.apparent-weight",
+        "physics-1.u8.floating-fraction",
+        "physics-1.u8.continuity",
+        "physics-1.u8.bernoulli"
+      ]
+    }
+  ]
+}

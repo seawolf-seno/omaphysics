@@ -228,6 +228,42 @@ Panel {
     onTriggered: root.now = Date.now()
   }
 
+  // "Save my practice record for my teacher": the answers as
+  // pacos.practice-evidence/1 lines (Tutor.exportText), written to
+  // ~/Documents/omaphysics/ for the student to hand in. See docs/mastery-sync.md.
+  readonly property string exportDir: Quickshell.env("HOME") + "/Documents/omaphysics"
+  property string exportedTo: ""
+  property bool exportFailed: false
+
+  function exportRecord() {
+    var user = Quickshell.env("USER") || "student"
+    var d = new Date()
+    var day = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2)
+    root.exportFailed = false
+    exportFile.pending = Tutor.exportText(root.progress, user, root.course ? root.course.id : "physics-1")
+    exportFile.target = root.exportDir + "/practice-" + user.replace(/[^A-Za-z0-9._-]/g, "") + "-" + day + ".jsonl"
+    makeExportDir.running = true
+  }
+
+  Process {
+    id: makeExportDir
+    command: ["mkdir", "-p", "--", root.exportDir]
+    onExited: function(code) {
+      if (code !== 0) { root.exportFailed = true; return }
+      exportFile.path = exportFile.target
+      exportFile.setText(exportFile.pending)
+      root.exportedTo = exportFile.target.replace(Quickshell.env("HOME"), "~")
+    }
+  }
+
+  FileView {
+    id: exportFile
+    property string pending: ""
+    property string target: ""
+    atomicWrites: true
+    printErrors: false
+  }
+
   FileView {
     id: courseFile
     path: root.localPath("data/course.json")
@@ -286,6 +322,7 @@ Panel {
         out.push({ kind: "formula", formula: f })
       })
     } else if (v === "progress") {
+      if (root.progress.evidence.length) out.push({ kind: "export" })
       root.course.units.forEach(function(u) {
         out.push({ kind: "heading", text: tr.t("home.unitLine").arg(u.n) + " · " + u.title, detail: "" })
         Object.keys(root.course.skills).forEach(function(id) {
@@ -333,6 +370,7 @@ Panel {
     case "set": root.openSet(root.place.unit, row.set.id); break
     case "formula": root.openLesson(row.formula.unit, row.formula.lesson); break
     case "skill": root.openUnit(row.unit); break
+    case "export": root.exportRecord(); break
     }
   }
 
@@ -679,12 +717,13 @@ Panel {
       current: parent.isCurrent
       onActivated: root.activate(r)
       onHoveredRow: root.cursor = parent.index
-      glyph: r.kind === "unit" ? Commons.I18n.formatNumber(r.unit.n) : r.kind === "lesson" ? "\u{F05DA}" : r.kind === "set" ? (r.set.kind === "exercise" ? "\u{F04FE}" : "\u{F053A}") : r.kind === "formulas" ? "\u{F04A0}" : "\u{F0D20}"
+      glyph: r.kind === "unit" ? Commons.I18n.formatNumber(r.unit.n) : r.kind === "lesson" ? "\u{F05DA}" : r.kind === "set" ? (r.set.kind === "exercise" ? "\u{F04FE}" : "\u{F053A}") : r.kind === "formulas" ? "\u{F04A0}" : r.kind === "export" ? "\u{F021D}" : "\u{F0D20}"
       done: r.kind === "lesson" && !!root.progress.lessons[r.lesson.id]
       title: r.kind === "unit" ? r.unit.title
         : r.kind === "lesson" ? r.lesson.title
         : r.kind === "set" ? r.set.title
         : r.kind === "formulas" ? tr.t("home.formulas")
+        : r.kind === "export" ? tr.t("progress.export")
         : tr.t("home.progress")
       detail: {
         if (r.kind === "unit") {
@@ -694,6 +733,7 @@ Panel {
         }
         if (r.kind === "lesson") return r.lesson.summary
         if (r.kind === "set") return tr.tn("unit.questions", r.set.count).arg(Commons.I18n.formatNumber(r.set.count))
+        if (r.kind === "export") return root.exportFailed ? tr.t("progress.exportFailed") : root.exportedTo !== "" ? tr.t("progress.exported").arg(root.exportedTo) : tr.t("progress.exportDetail")
         return ""
       }
       progress: {

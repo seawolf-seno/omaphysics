@@ -155,3 +155,21 @@ test("saved progress is read defensively", () => {
   assert.equal(p.evidence[0].mode, "custom");
   assert.deepEqual(p.evidence[0].skills, ["s"]);
 });
+
+test("practice record: one line per answer, no question text, student label cleaned", () => {
+  const p = T.emptyProgress();
+  p.evidence.push(
+    { q: "physics-1.q.a", skills: ["physics-1.xt-graphs"], score: 1, difficulty: 2, pattern: "read-slope", mode: "guided_practice", try: 1, hints: 0, solution: false, at: Date.UTC(2027, 0, 5, 15), sitting: 3 },
+    { q: "physics-1.q.b", skills: ["physics-1.vt-graphs", "physics-1.xt-graphs"], score: 0.5, difficulty: 3, pattern: "area", mode: "skill_quiz", try: 2, hints: 1, solution: true, at: Date.UTC(2027, 0, 6, 15), sitting: 4 },
+  );
+  const text = T.exportText(p, "river.t<b>", "physics-1");
+  const lines = text.trim().split("\n").map((l) => JSON.parse(l));
+  assert.equal(lines.length, 2);
+  assert.equal(lines[0].schema, "pacos.practice-evidence/1");
+  assert.equal(lines[0].student, "river.tb");
+  assert.equal(lines[0].at, "2027-01-05T15:00:00.000Z");
+  assert.equal(lines[1].sitting, "omaphysics-4");
+  assert.equal(lines[1].tutor, false);
+  assert.notEqual(lines[0].id, lines[1].id);
+  assert.deepEqual(Object.keys(lines[1]).sort(), ["at", "course", "difficulty", "hints", "id", "mode", "pattern", "question", "schema", "score", "sitting", "skills", "solution", "source", "student", "try", "tutor"]);
+});

@@ -691,3 +691,42 @@ function evidenceFor(q, result, mode, tryNumber, hints, solution, now, sitting) 
   return { q: q.id, skills: q.skills.slice(0, 8), score: result.score, difficulty: q.difficulty, pattern: q.pattern,
     mode: mode, try: tryNumber, hints: hints, solution: !!solution, at: now, sitting: sitting }
 }
+
+// ---- Practice record for the teacher (pacos.practice-evidence/1)
+//
+// One JSON object per line, the same shape AceAP's export will use, so a
+// teacher can merge answers from both and see suggested levels
+// (tools/mastery-sync.mjs, docs/mastery-sync.md). Holds no question text and
+// no answers typed, only which question, how it went and how much help was
+// used. The student label is whatever the student's account is called.
+
+var EVIDENCE_SCHEMA = "pacos.practice-evidence/1"
+
+function exportRecords(progress, student, courseId) {
+  var who = String(student || "").replace(/[^A-Za-z0-9._@-]/g, "").slice(0, 80)
+  return progress.evidence.map(function(e) {
+    return {
+      schema: EVIDENCE_SCHEMA,
+      source: "omaphysics",
+      id: e.at + "-" + e.q + "-" + e["try"],
+      student: who,
+      course: courseId,
+      question: e.q,
+      skills: e.skills.slice(),
+      pattern: e.pattern,
+      score: e.score,
+      difficulty: e.difficulty,
+      mode: e.mode,
+      "try": e["try"],
+      hints: e.hints,
+      solution: e.solution,
+      tutor: false,
+      at: new Date(e.at).toISOString(),
+      sitting: "omaphysics-" + e.sitting
+    }
+  })
+}
+
+function exportText(progress, student, courseId) {
+  return exportRecords(progress, student, courseId).map(function(r) { return JSON.stringify(r) }).join("\n") + "\n"
+}

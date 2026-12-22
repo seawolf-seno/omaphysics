@@ -42,6 +42,10 @@ grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
   them; hints and solutions count for much less; repeating one question can't fake it.
   Skills that were Proficient come back for review after 3, 7, 16, 35 and 75 days, and
   the bar shows how many are due.
+- **A practice record for the teacher.** "Save my practice record for my teacher" writes
+  which questions were answered and how much help was used (nothing typed) to
+  `~/Documents/omaphysics/`. The teacher merges it with AceAP practice and gets suggested
+  levels per objective to review; see [docs/mastery-sync.md](docs/mastery-sync.md).
 
 No AI. AceAP's "ask the tutor" prompts appear as questions to talk over with a
 classmate or teacher.
@@ -68,6 +72,7 @@ which lessons were read; levels are recomputed from them).
 
 ```bash
 node --test test/                       # grader, expression reader, mastery engine, renderer (every answer key in the course is checked)
+node tools/mastery-sync.mjs --report report.md practice-*.jsonl   # merge practice records into suggested objective levels
 preview/look.sh /tmp/shots              # screenshots of every view in the current theme (fictional progress, scratch state folder)
 node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild data/ from an AceAP checkout
 ```
@@ -79,6 +84,7 @@ node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild 
 | `LessonView.qml`, `PracticeView.qml`, `QuestionCard.qml`, `MotionLab.qml` | the lesson reader, a practice set, one tutored question, the simulation |
 | `SimFrame.qml`, `*Lab.qml` (except `MotionLab.qml`), `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the eight labs, the sketches on prediction choices |
 | `Sims.js`, `Plot.js` | the simulations' physics (tested in Node) and their drawing helpers |
+| `tools/mastery-sync.mjs`, `content/ap1-objective-map.json`, `docs/mastery-sync.md` | merging practice records from Omaphysics and AceAP into suggested levels; the draft skill-to-objective map |
 | `docs/lean-plan.md` | the plan for checking the physics, our claims and the grader with Lean |
 | `content/sims.json` | which lesson gets which simulation, with its prediction question; ours, not AceAP's |
 | `Tutor.js` | grading, the safe expression reader, the mastery engine, practice draws, next step |

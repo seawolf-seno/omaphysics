@@ -21,6 +21,8 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   inserted by the build after the one block whose text matches `after`. Colors for
   quantities come from `SimFrame` (blue, amber, red), never the theme accent, which can
   equal the text color.
+- Practice records leave the device only as the student's own exported file; suggested
+  levels are for the teacher to review (`docs/mastery-sync.md`), never written as levels.
 
 ## Status
 - 0.1.0 (2026-12-20): runs in the live Omarchy shell on seno's machine. All 88 lessons,
@@ -37,5 +39,13 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   (unit 2, 2 lessons), colliding carts (4, 2), rotors (5, 2), ramp race (6, 1), buoyancy
   (8, 2). 16 placements in all; 32 Node tests pass; every view checked in
   `preview/look.sh`. Not yet reviewed by a teacher or used by a student.
+- 2026-12-21: mastery sync. "Save my practice record for my teacher" in the mastery map
+  writes answers as `pacos.practice-evidence/1` lines; `tools/mastery-sync.mjs` merges them
+  with AceAP's (same format) and suggests an OmaMastery level per AP1 objective for the
+  teacher to review, never writing `mastery.csv`. 41 Node tests pass, on made-up records
+  only. The skill-to-objective map is a draft for seno's review; AceAP's export and Salty
+  import are not built (`docs/mastery-sync.md`).
+- 2026-12-21: PR to AceAP for predict-first plus projectile, energy and spring labs:
+  https://github.com/levihgibbons/aceAP/pull/1 (open, awaiting review).
 - Next: checking with Lean, planned in `docs/lean-plan.md`; nothing is proved yet.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.
