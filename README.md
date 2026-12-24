@@ -5,6 +5,8 @@ next step (a review that is due, the next lesson, or practice for a topic you ha
 read), the eight units, a formula sheet and a mastery map. Everything runs offline
 inside the Omarchy shell; nothing is sent anywhere.
 
+![The home view beside the energy lab](preview.png)
+
 Built on **[AceAP](https://github.com/levihgibbons/aceAP)** by levihgibbons: all 88
 lessons, 1,573 questions and 163 practice sets are AceAP's AP Physics 1 course, and the
 grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
@@ -62,11 +64,41 @@ classmate or teacher.
 ## Install
 
 ```bash
-./install.sh            # copies the runtime files to ~/.config/omarchy/plugins/seawolf.omaphysics and puts it on the bar
+omarchy plugin add https://github.com/seawolf-seno/omaphysics.git --enable
 ```
 
-Progress is saved to `~/.local/state/omaphysics/progress.json` (only the answers and
-which lessons were read; levels are recomputed from them).
+This clones the plugin into `~/.config/omarchy/plugins/seawolf.omaphysics` and puts the
+atom on the bar. `omarchy plugin update seawolf.omaphysics` fetches a newer version.
+
+From a checkout, `./install.sh` copies just the runtime files to the same folder and puts
+the atom on the bar (`--no-bar` leaves the bar alone).
+
+**Dependencies:** none beyond Omarchy and its shell. `install.sh` also needs `rsync`; the
+tests and tools under Develop need Node.
+
+**What it writes:** progress goes to `~/.local/state/omaphysics/progress.json` (only the
+answers and which lessons were read; levels are recomputed from them), and a practice
+record goes to `~/Documents/omaphysics/` only when the student asks for one. It changes no
+other configuration and uses no network.
+
+## Remove
+
+```bash
+omarchy plugin remove seawolf.omaphysics
+```
+
+Progress and saved practice records stay. To delete those too:
+
+```bash
+rm -r ~/.local/state/omaphysics     # answers and lessons read
+rm -r ~/Documents/omaphysics        # practice records saved for a teacher
+```
+
+## License
+
+The plugin's code is MIT ([LICENSE](LICENSE)). The course content in `data/` comes from
+AceAP and is used with its author's approval; it is not covered by the MIT license, and its
+terms are the author's to set. See [NOTICE.md](NOTICE.md).
 
 ## Develop
 

@@ -47,5 +47,9 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   import are not built (`docs/mastery-sync.md`).
 - 2026-12-21: PR to AceAP for predict-first plus projectile, energy and spring labs:
   https://github.com/levihgibbons/aceAP/pull/1 (open, awaiting review).
+- 2026-12-24: prepared for the Omarchy plugin marketplace (omacom/omarchy-plugin-marketplace,
+  submitted as an issue titled "[Plugin]: Omaphysics"): root `preview.png` (required there),
+  README install, removal, dependencies and license. Listing is approved per commit; after
+  listing, publish newer commits with their "Plugin verification" form. The ID is permanent.
 - Next: checking with Lean, planned in `docs/lean-plan.md`; nothing is proved yet.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.
