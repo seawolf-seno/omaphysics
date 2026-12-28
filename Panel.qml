@@ -37,8 +37,8 @@ Panel {
   property int loadingUnit: 0
 
   // ---- Saved progress and what it means
-  property var progress: Tutor.emptyProgress()
-  property bool progressLoaded: false
+  property alias progress: store.progress
+  property alias progressNotice: store.notice
   property double now: Date.now()
   readonly property var mastery: Tutor.masteryBySkill(progress.evidence, now)
   readonly property int dueCount: Object.keys(mastery).filter(function(s) { return mastery[s].review !== "" }).length
@@ -180,8 +180,7 @@ Panel {
   // ───────────────────────────── Saved progress ─────────────────────────────
 
   function setProgress(p) {
-    root.progress = p
-    saveTimer.restart()
+    store.update(p)
   }
 
   function recordEvidence(e) {
@@ -198,25 +197,9 @@ Panel {
     root.setProgress(Object.assign({}, root.progress, { evidence: root.progress.evidence.concat([e]).slice(-Tutor.MAX_EVIDENCE), sittings: root.sitting }))
   }
 
-  Process {
-    id: makeStateDir
-    command: ["mkdir", "-p", "--", root.statePath]
-    running: true
-    onExited: progressFile.path = root.statePath + "/progress.json"
-  }
-
-  FileView {
-    id: progressFile
-    atomicWrites: true
-    printErrors: false
-    onLoaded: { root.progress = Tutor.parseProgress(text()); root.progressLoaded = true }
-    onLoadFailed: { root.progress = Tutor.emptyProgress(); root.progressLoaded = true }
-  }
-
-  Timer {
-    id: saveTimer
-    interval: 600
-    onTriggered: if (root.progressLoaded && progressFile.path !== "") progressFile.setText(JSON.stringify(root.progress) + "\n")
+  ProgressStore {
+    id: store
+    directory: root.statePath
   }
 
   // One timer, armed for the moment the next skill falls due, so the count
@@ -535,6 +518,18 @@ Panel {
               width: parent.width
               text: root.courseFailed ? tr.t("home.loadFailed") : tr.t("home.loading")
               dim: true
+            }
+
+            // ---- Trouble with the saved progress, said on every view
+            Plain {
+              visible: root.progressNotice !== ""
+              width: parent.width
+              text: {
+                if (root.progressNotice === "") return ""
+                var file = root.progressNotice === "damaged" || root.progressNotice === "version" ? store.backupPath : store.filePath
+                return tr.t("saved." + root.progressNotice).arg(file.replace(Quickshell.env("HOME"), "~"))
+              }
+              font.bold: true
             }
 
             // ---- Home hero

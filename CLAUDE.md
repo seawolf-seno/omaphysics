@@ -51,5 +51,10 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   submitted as an issue titled "[Plugin]: Omaphysics"): root `preview.png` (required there),
   README install, removal, dependencies and license. Listing is approved per commit; after
   listing, publish newer commits with their "Plugin verification" form. The ID is permanent.
+- 2026-12-28: marketplace review (issue #19635, `needs-fixes` on 89f6405) fixed. Saving moved
+  to `ProgressStore.qml`: a damaged or other-version file is copied beside itself before the
+  first save, an unreadable one is never saved over, and the panel says so. `install.sh`
+  validates in a staging folder, swaps, and refuses folders it didn't make. 57 tests pass,
+  including real files through Quickshell (`test/store.test.mjs`). Awaiting re-review.
 - Next: checking with Lean, planned in `docs/lean-plan.md`; nothing is proved yet.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.

@@ -13,7 +13,9 @@ ShellRoot {
   property int step: 0
   property var scenes: [
     { name: "01-home", run: function(p) {} },
-    { name: "02-unit", run: function(p) { p.openUnit(1) } },
+    { name: "01b-home-damaged", run: function(p) { p.progressNotice = "damaged" } },
+    { name: "01c-home-blocked", run: function(p) { p.progressNotice = "blocked" } },
+    { name: "02-unit", run: function(p) { p.progressNotice = ""; p.openUnit(1) } },
     { name: "03-lesson", run: function(p) { p.openLesson(1, p.course.units[0].topics[2].lessons[0].id) } },
     { name: "04-lesson-later", run: function(p) { p.setScroll(1400) } },
     { name: "05-practice", run: function(p) { p.home(); p.openSet(1, p.course.units[0].topics[0].sets[0].id) } },

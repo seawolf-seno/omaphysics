@@ -156,6 +156,24 @@ test("saved progress is read defensively", () => {
   assert.deepEqual(p.evidence[0].skills, ["s"]);
 });
 
+test("reading progress says when the file held more than could be used", () => {
+  const status = (v) => T.readProgress(typeof v === "string" ? v : JSON.stringify(v)).status;
+  const good = { version: 1, evidence: [{ q: "a", skills: ["s"], score: 1 }], lessons: { "l.a": 5 }, sittings: 1 };
+  assert.equal(status(good), "ok");
+  assert.equal(status(T.emptyProgress()), "ok");
+  for (const v of ["", "not json", JSON.stringify(good).slice(0, -20), "null", "[]", {}]) assert.equal(status(v), "damaged", JSON.stringify(v));
+  assert.equal(status({ ...good, version: 2 }), "version");
+  assert.equal(status({ ...good, evidence: {} }), "damaged");
+  assert.equal(status({ ...good, lessons: null }), "damaged");
+  assert.equal(status({ ...good, lessons: { "l.a": "x" } }), "damaged");
+  const partly = T.readProgress(JSON.stringify({ ...good, evidence: [good.evidence[0], { q: 7 }] }));
+  assert.equal(partly.status, "damaged");
+  assert.equal(partly.progress.evidence.length, 1);
+  // What we save ourselves always reads back whole, even past the cap.
+  const many = { ...good, evidence: Array(T.MAX_EVIDENCE + 5).fill(good.evidence[0]) };
+  assert.equal(status(many), "ok");
+});
+
 test("practice record: one line per answer, no question text, student label cleaned", () => {
   const p = T.emptyProgress();
   p.evidence.push(

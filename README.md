@@ -71,14 +71,17 @@ This clones the plugin into `~/.config/omarchy/plugins/seawolf.omaphysics` and p
 atom on the bar. `omarchy plugin update seawolf.omaphysics` fetches a newer version.
 
 From a checkout, `./install.sh` copies just the runtime files to the same folder and puts
-the atom on the bar (`--no-bar` leaves the bar alone).
+the atom on the bar (`--no-bar` leaves the bar alone). It validates the new copy before
+swapping it in, and refuses to replace a git install or a folder that isn't Omaphysics.
 
-**Dependencies:** none beyond Omarchy and its shell. `install.sh` also needs `rsync`; the
+**Dependencies:** none beyond Omarchy and its shell. `install.sh` also needs `rsync` and `jq`; the
 tests and tools under Develop need Node.
 
 **What it writes:** progress goes to `~/.local/state/omaphysics/progress.json` (only the
 answers and which lessons were read; levels are recomputed from them), and a practice
-record goes to `~/Documents/omaphysics/` only when the student asks for one. It changes no
+record goes to `~/Documents/omaphysics/` only when the student asks for one. If the progress
+file is damaged or from another version, the original is copied beside it before anything new
+is saved; if it can't be read or copied, nothing is saved over it and the panel says so. It changes no
 other configuration and uses no network.
 
 ## Remove
@@ -113,6 +116,7 @@ node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild 
 |---|---|
 | `BarWidget.qml` | the atom in the bar, with the review count |
 | `Panel.qml` | navigation, the course and progress files, home/unit/formula/map views |
+| `ProgressStore.qml` | loading and saving progress without losing it (tested on real files) |
 | `LessonView.qml`, `PracticeView.qml`, `QuestionCard.qml`, `MotionLab.qml` | the lesson reader, a practice set, one tutored question, the simulation |
 | `SimFrame.qml`, `*Lab.qml` (except `MotionLab.qml`), `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the eight labs, the sketches on prediction choices |
 | `Sims.js`, `Plot.js` | the simulations' physics (tested in Node) and their drawing helpers |

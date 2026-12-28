@@ -656,15 +656,22 @@ function emptyProgress() {
 }
 
 // Saved progress is read back defensively: anything malformed is dropped
-// rather than trusted, and the list is capped.
-function parseProgress(text) {
+// rather than trusted, and the list is capped. The status says whether the
+// file held more than we could use, so ProgressStore.qml keeps the original:
+//   "ok"       everything was read
+//   "damaged"  not JSON, or some of it was dropped
+//   "version"  written by a different version; nothing was read
+function readProgress(text) {
   var data
-  try { data = JSON.parse(text) } catch (e) { return emptyProgress() }
-  if (!data || typeof data !== "object" || data.version !== PROGRESS_VERSION) return emptyProgress()
+  try { data = JSON.parse(text) } catch (e) { return { progress: emptyProgress(), status: "damaged" } }
+  if (!data || typeof data !== "object" || Array.isArray(data) || data.version === undefined) return { progress: emptyProgress(), status: "damaged" }
+  if (data.version !== PROGRESS_VERSION) return { progress: emptyProgress(), status: "version" }
   var out = emptyProgress()
   out.sittings = Math.max(0, Math.floor(Number(data.sittings) || 0))
   var lessons = data.lessons && typeof data.lessons === "object" ? data.lessons : {}
   for (var id in lessons) if (/^[a-z0-9.-]{1,120}$/.test(id) && isFinite(Number(lessons[id]))) out.lessons[id] = Number(lessons[id])
+  var whole = !!data.lessons && typeof data.lessons === "object" && !Array.isArray(data.lessons) && Array.isArray(data.evidence)
+    && Object.keys(out.lessons).length === Object.keys(lessons).length
   var list = Array.isArray(data.evidence) ? data.evidence.slice(-MAX_EVIDENCE) : []
   for (var i = 0; i < list.length; i++) {
     var e = list[i]
@@ -684,8 +691,11 @@ function parseProgress(text) {
       sitting: Math.max(0, Math.floor(Number(e.sitting) || 0))
     })
   }
-  return out
+  if (out.evidence.length !== list.length) whole = false
+  return { progress: out, status: whole ? "ok" : "damaged" }
 }
+
+function parseProgress(text) { return readProgress(text).progress }
 
 function evidenceFor(q, result, mode, tryNumber, hints, solution, now, sitting) {
   return { q: q.id, skills: q.skills.slice(0, 8), score: result.score, difficulty: q.difficulty, pattern: q.pattern,
