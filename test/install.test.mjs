@@ -30,7 +30,7 @@ function home(t) {
       writeFileSync(join(dest, "Gone.qml"), "old");
     },
     run: (extra = {}, ...args) => spawnSync("bash", [script, ...args], {
-      encoding: "utf8", timeout: 8000, env: { ...env, ...extra },
+      encoding: "utf8", timeout: 8000, killSignal: "SIGKILL", env: { ...env, ...extra },
     }),
     calls: () => (existsSync(join(root, "calls")) ? readFileSync(join(root, "calls"), "utf8") : ""),
   };
@@ -88,7 +88,7 @@ test("install: a second run is refused while one is going, and the first still f
   h.tool("omarchy", `[[ $1 == plugin ]] || exit 0; touch "${h.root}/waiting"; until [[ -e "${h.root}/go" || ! -e "${h.root}" ]]; do sleep 0.02; done`);
   const first = spawn("bash", [script, "--no-bar"], { env: h.env });
   const ended = new Promise((done) => first.on("close", done));
-  t.after(() => first.kill());
+  t.after(() => first.kill("SIGKILL"));
   await until(() => existsSync(join(h.root, "waiting")));
   const second = h.run({}, "--no-bar");
   assert.equal(second.status, 1);
