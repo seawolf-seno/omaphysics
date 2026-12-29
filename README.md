@@ -72,7 +72,8 @@ atom on the bar. `omarchy plugin update seawolf.omaphysics` fetches a newer vers
 
 From a checkout, `./install.sh` copies just the runtime files to the same folder and puts
 the atom on the bar (`--no-bar` leaves the bar alone). It validates the new copy before
-swapping it in, and refuses to replace a git install or a folder that isn't Omaphysics.
+swapping it in, runs one install at a time, and refuses to replace a git install or a
+folder that isn't Omaphysics.
 
 **Dependencies:** none beyond Omarchy and its shell. `install.sh` also needs `rsync` and `jq`; the
 tests and tools under Develop need Node.

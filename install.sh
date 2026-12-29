@@ -4,7 +4,8 @@
 #
 # The new copy is built and validated in a folder beside the installed one,
 # then swapped in, so a failure at any step leaves the installed plugin as it
-# was. A folder that isn't a copy made by this script is never touched.
+# was. A folder that isn't a copy made by this script is never touched. Only one
+# install runs at a time, and the old copy is deleted only once the new one is in.
 set -euo pipefail
 id="seawolf.omaphysics"
 src="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
@@ -12,6 +13,13 @@ plugins="${XDG_CONFIG_HOME:-$HOME/.config}/omarchy/plugins"
 dest="$plugins/$id"
 
 refuse() { echo "install.sh: $*" >&2; exit 1; }
+
+# Held on the plugin folder itself until the new copy is in (or, on failure,
+# until this script ends), so checks, swap and rollback never overlap another
+# install.
+mkdir -p "$plugins"
+exec {lock}<"$plugins"
+flock -n "$lock" || refuse "another install is running; try again when it finishes"
 
 if [[ -L $dest ]]; then
   refuse "$dest is a symlink; remove it first: omarchy plugin remove $id"
@@ -22,11 +30,17 @@ elif [[ -e $dest ]]; then
     refuse "$dest is not a copy of Omaphysics; move it away first"
 fi
 
-mkdir -p "$plugins"
+swapped=""
 work="$(mktemp -d "$plugins/.$id.install.XXXXXX")"
 cleanup() {
-  # Interrupted between the two moves: put the old copy back.
-  if [[ -d $work/old && ! -e $dest ]]; then mv -T -- "$work/old" "$dest" || { echo "install.sh: the previous copy is in $work/old" >&2; return; }; fi
+  # The new copy didn't go in: put the old one back. If something else is in
+  # its place by now, leave both and say where the old one is.
+  if [[ -z $swapped && -d $work/old ]]; then
+    if [[ -e $dest || -L $dest ]] || ! mv -T -- "$work/old" "$dest"; then
+      echo "install.sh: the previous copy is kept in $work/old" >&2
+      return
+    fi
+  fi
   rm -rf -- "$work"
 }
 trap cleanup EXIT
@@ -41,6 +55,11 @@ omarchy plugin validate "$work/new"
 
 if [[ -e $dest ]]; then mv -T -- "$dest" "$work/old"; fi
 mv -T -- "$work/new" "$dest"
+swapped=1
+
+# Done with the plugin folder. Let go of the lock now, so nothing started
+# below can inherit it and keep holding it.
+exec {lock}<&-
 
 omarchy-shell shell rescanPlugins >/dev/null 2>&1 || true
 omarchy-shell shell reloadPlugins >/dev/null 2>&1 || true

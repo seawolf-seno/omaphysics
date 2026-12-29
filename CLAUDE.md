@@ -56,5 +56,8 @@ tutor as an Omarchy shell plugin (`seawolf.omaphysics`), built on AceAP
   first save, an unreadable one is never saved over, and the panel says so. `install.sh`
   validates in a staging folder, swaps, and refuses folders it didn't make. 57 tests pass,
   including real files through Quickshell (`test/store.test.mjs`). Awaiting re-review.
+- 2026-12-28: second marketplace review (776d13e): progress fix confirmed; overlapping
+  `install.sh` runs could lose the saved old copy. Now one run at a time (`flock` on the
+  plugins folder), and the old copy is deleted only after this run's own swap. 61 tests pass.
 - Next: checking with Lean, planned in `docs/lean-plan.md`; nothing is proved yet.
 - Not yet: in pacos (see `docs/pacos.md`), translations beyond English.

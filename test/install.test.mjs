@@ -1,7 +1,7 @@
 // install.sh against a scratch home, with stand-ins for the omarchy commands.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { spawnSync } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -21,19 +21,21 @@ function home(t) {
   tool("omarchy", `echo "$*" >> "${root}/calls"; [[ $1 == plugin ]] && exit \${VALIDATE_EXIT:-0}; exit 0`);
   tool("omarchy-shell", "exit 0");
   const dest = join(plugins, ID);
+  const env = { ...process.env, HOME: root, XDG_CONFIG_HOME: join(root, "config"), PATH: `${bin}:${process.env.PATH}` };
   return {
-    root, plugins, dest, tool,
+    root, plugins, dest, tool, env,
     old() {
       mkdirSync(dest);
       writeFileSync(join(dest, "manifest.json"), JSON.stringify({ id: ID, version: "0.0.1" }));
       writeFileSync(join(dest, "Gone.qml"), "old");
     },
-    run: (env = {}, ...args) => spawnSync("bash", [script, ...args], {
-      encoding: "utf8", env: { ...process.env, HOME: root, XDG_CONFIG_HOME: join(root, "config"), PATH: `${bin}:${process.env.PATH}`, ...env },
+    run: (extra = {}, ...args) => spawnSync("bash", [script, ...args], {
+      encoding: "utf8", timeout: 8000, env: { ...env, ...extra },
     }),
     calls: () => (existsSync(join(root, "calls")) ? readFileSync(join(root, "calls"), "utf8") : ""),
   };
 }
+const until = async (check) => { for (let i = 0; i < 200 && !check(); i++) await new Promise((r) => setTimeout(r, 25)); assert.ok(check()); };
 const version = (dest) => JSON.parse(readFileSync(join(dest, "manifest.json"))).version;
 
 test("install: a first install copies only the runtime files", (t) => {
@@ -75,6 +77,58 @@ test("install: a failed swap puts the old copy back", (t) => {
   h.old();
   h.tool("mv", `[[ "$*" == */new\\ * ]] && exit 1; exec /usr/bin/mv "$@"`);
   assert.notEqual(h.run().status, 0);
+  assert.equal(version(h.dest), "0.0.1");
+  assert.deepEqual(readdirSync(h.plugins), [ID]);
+});
+
+test("install: a second run is refused while one is going, and the first still finishes", async (t) => {
+  const h = home(t);
+  h.old();
+  // The first run waits inside validation until it is told to go on.
+  h.tool("omarchy", `[[ $1 == plugin ]] || exit 0; touch "${h.root}/waiting"; until [[ -e "${h.root}/go" || ! -e "${h.root}" ]]; do sleep 0.02; done`);
+  const first = spawn("bash", [script, "--no-bar"], { env: h.env });
+  const ended = new Promise((done) => first.on("close", done));
+  t.after(() => first.kill());
+  await until(() => existsSync(join(h.root, "waiting")));
+  const second = h.run({}, "--no-bar");
+  assert.equal(second.status, 1);
+  assert.match(second.stderr, /another install is running/);
+  assert.equal(version(h.dest), "0.0.1");
+  writeFileSync(join(h.root, "go"), "");
+  assert.equal(await ended, 0);
+  assert.notEqual(version(h.dest), "0.0.1");
+  assert.deepEqual(readdirSync(h.plugins), [ID]);
+  // The lock ends with the run.
+  assert.equal(h.run({}, "--no-bar").status, 0);
+});
+
+test("install: many runs at once leave one whole copy and nothing else", async (t) => {
+  const h = home(t);
+  h.old();
+  const codes = await Promise.all(Array.from({ length: 6 }, () => new Promise((done) => spawn("bash", [script, "--no-bar"], { env: h.env }).on("close", done))));
+  assert.ok(codes.includes(0) && codes.every((c) => c === 0 || c === 1), String(codes));
+  assert.notEqual(version(h.dest), "0.0.1");
+  assert.ok(existsSync(join(h.dest, "data/course.json")));
+  assert.deepEqual(readdirSync(h.plugins), [ID]);
+});
+
+test("install: the old copy is kept if the swap fails and something else took its place", (t) => {
+  const h = home(t);
+  h.old();
+  h.tool("mv", `if [[ "$*" == */new\\ * ]]; then mkdir "${h.dest}"; touch "${h.dest}/theirs"; exit 1; fi; exec /usr/bin/mv "$@"`);
+  const r = h.run();
+  assert.notEqual(r.status, 0);
+  assert.deepEqual(readdirSync(h.dest), ["theirs"]);
+  const kept = r.stderr.match(/previous copy is kept in (.+)/)[1];
+  assert.equal(version(kept), "0.0.1");
+  assert.ok(existsSync(join(kept, "Gone.qml")));
+});
+
+test("install: stopped between the two moves, the old copy goes back", (t) => {
+  const h = home(t);
+  h.old();
+  h.tool("mv", `if [[ "$*" == */new\\ * ]]; then kill -TERM $PPID; exit 0; fi; exec /usr/bin/mv "$@"`);
+  assert.equal(h.run().status, 130);
   assert.equal(version(h.dest), "0.0.1");
   assert.deepEqual(readdirSync(h.plugins), [ID]);
 });
