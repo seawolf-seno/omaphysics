@@ -13,6 +13,7 @@ Column {
 
   property var practiceSet: null
   property var unitData: null
+  property var checks: ({})
   property var strings: null
   property var mastery: ({})
   property var skills: ({})
@@ -120,6 +121,7 @@ Column {
     width: parent.width
     question: view.current
     misconceptions: view.unitData ? view.unitData.misconceptions : ({})
+    checks: view.checks
     strings: view.strings
     seed: view.seed
     mode: Tutor.modeForSet(view.practiceSet ? view.practiceSet.kind : "exercise")
@@ -204,6 +206,7 @@ Column {
           Rich { width: parent.width; html: parent.parent.q.prompt }
           Rich { width: parent.width; html: "<b>" + Tutor.escapeHtml(view.t("q.answerWas")).arg(Tutor.correctAnswerHtml(parent.parent.q)) + "</b>" }
           Rich { width: parent.width; html: parent.parent.q.solution; dim: true }
+          Plain { width: parent.width; visible: text !== ""; text: Tutor.checkNote(view.checks[parent.parent.q.id], view.t); font.pixelSize: Style.font.bodySmall; wrapMode: Text.WordWrap; dim: true }
         }
       }
     }

@@ -18,6 +18,7 @@ Column {
 
   property var question: null
   property var misconceptions: ({})
+  property var checks: ({})
   property var strings: null
   property string seed: "seed"
   property string mode: "guided_practice"
@@ -493,6 +494,16 @@ Column {
     }
     Plain { visible: card.solutionShown; text: card.t("q.solutionTitle"); font.bold: true; font.pixelSize: Style.font.bodySmall; dim: true }
     Rich { visible: card.solutionShown; width: parent.width; html: card.question ? card.question.solution : "" }
+  }
+
+  // ---- How the answer was checked: only once there's nothing left to work out
+  Plain {
+    text: card.question ? Tutor.checkNote(card.checks[card.question.id], card.t) : ""
+    visible: text !== "" && card.immediate && (card.finished || card.solutionShown)
+    width: parent.width
+    wrapMode: Text.WordWrap
+    font.pixelSize: Style.font.bodySmall
+    dim: true
   }
 
   Plain {

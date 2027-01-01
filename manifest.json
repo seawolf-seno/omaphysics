@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "seawolf.omaphysics",
   "name": "Omaphysics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "seawolf",
   "homepage": "https://github.com/seawolf-seno/omaphysics",
   "description": "An AP Physics 1 tutor in the bar: lessons, practice with hints and worked solutions, a formula sheet and a mastery map, offline. Built on AceAP.",

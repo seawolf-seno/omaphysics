@@ -31,6 +31,13 @@ ShellRoot {
       var v = p.ui.practiceLoader.item
       for (var k = 0; k < 12 && !v.showingResults; k++) { v.key("2"); v.fill("1"); v.activate(); v.activate(); v.activate() }
     } },
+    // A question whose answer has been proved: right first time, then the note under it.
+    { name: "06d-answer-checked-open", run: function(p) { p.home(); p.openSet(2, "physics-1.ex.u2.universal-gravitation") } },
+    { name: "06d-answer-checked", run: function(p) {
+      var v = p.ui.practiceLoader.item
+      v.start(["physics-1.q.u2.grav-5"])
+      v.fill("1.09"); v.activate()
+    } },
     { name: "07-practice-hint", run: function(p) { p.home(); p.openSet(2, p.course.units[1].topics[1].sets[0].id) } },
     { name: "08-practice-hint-shown", run: function(p) { var v = p.ui.practiceLoader.item; v.key("?"); v.key("?") } },
     { name: "08b-formulas-over-practice", run: function(p) { p.go({ view: "formulas" }) } },

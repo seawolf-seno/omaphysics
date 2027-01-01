@@ -310,6 +310,16 @@ function grade(q, response) {
   return { status: "invalid", message: "This kind of question isn't supported yet." }
 }
 
+// How an answer was checked (data/checks.json), in words. Says only what was done: a proof
+// shows the answer follows from the equations; teachers judge whether they fit the question.
+function checkNote(check, t) {
+  if (!check) return ""
+  if (check.state === "proved") return "\u2713  " + t("check.proved")
+  if (check.state === "confirmed") return "\u2713  " + t("check.confirmed").arg(check.teachers)
+  if (check.state === "reviewed") return "\u2713  " + t("check.reviewed").arg(check.teachers)
+  return ""
+}
+
 // The answer, ready to show (RichText built at content-build time, or plain).
 function correctAnswerHtml(q) {
   switch (q.type) {

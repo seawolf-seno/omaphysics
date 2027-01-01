@@ -33,6 +33,7 @@ Panel {
   property var course: null
   property bool courseFailed: false
   property var unitCache: ({})
+  property var checks: ({})
   property var pendingUnitAction: null
   property int loadingUnit: 0
 
@@ -253,6 +254,13 @@ Panel {
     printErrors: false
     onLoaded: { try { root.course = JSON.parse(text()) } catch (e) { root.courseFailed = true } }
     onLoadFailed: root.courseFailed = true
+  }
+
+  // Which answers have been checked with Lean or by teachers. Without the file, nothing is claimed.
+  FileView {
+    path: root.localPath("data/checks.json")
+    printErrors: false
+    onLoaded: { try { root.checks = JSON.parse(text()).checks || ({}) } catch (e) { root.checks = ({}) } }
   }
 
   FileView {
@@ -609,6 +617,7 @@ Panel {
                 width: body.width
                 strings: tr
                 unitData: root.unitCache[root.lessonEntry.unit]
+                checks: root.checks
                 lesson: root.unitCache[root.lessonEntry.unit].lessons[root.lessonEntry.lesson]
                 hasPractice: {
                   var t = root.topicById(root.lessonEntry.unit, lesson.topic)
@@ -631,6 +640,7 @@ Panel {
                 strings: tr
                 entry: root.practiceEntry
                 unitData: root.unitCache[root.practiceEntry.unit]
+                checks: root.checks
                 practiceSet: root.unitCache[root.practiceEntry.unit].sets[root.practiceEntry.set]
                 mastery: root.mastery
                 skills: root.course ? root.course.skills : ({})

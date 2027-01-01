@@ -37,6 +37,10 @@ grader and mastery engine are ports of AceAP's. See [NOTICE.md](NOTICE.md).
   then the answer and the worked solution. Number answers accept `25/2`, `2*sqrt(3)`,
   `3.0e8`; expression answers are checked for equivalence, so `v^2/(2g)` and
   `0.5*v*v/g` both count.
+- **How an answer was checked**, shown once it is answered. So far Lean, a proof checker, has
+  proved 39 of the 1,573 answers from their physics equations; physics teachers still need to
+  confirm that the equations fit the questions, in
+  [omaphysics-proofs](https://github.com/seawolf-seno/omaphysics-proofs).
 - **Quizzes and unit tests** with no help and results at the end, listing what was
   missed with each worked solution.
 - **A mastery map** with AceAP's levels (Developing, Approaching, Proficient,
@@ -122,6 +126,7 @@ node --import ./tools/register.mjs tools/build-content.mjs ../aceAP   # rebuild 
 | `SimFrame.qml`, `*Lab.qml` (except `MotionLab.qml`), `MiniGraph.qml` | Omaphysics' own simulations: the shared frame (predict first, controls, sliders), the eight labs, the sketches on prediction choices |
 | `Sims.js`, `Plot.js` | the simulations' physics (tested in Node) and their drawing helpers |
 | `tools/mastery-sync.mjs`, `content/ap1-objective-map.json`, `docs/mastery-sync.md` | merging practice records from Omaphysics and AceAP into suggested levels; the draft skill-to-objective map |
+| `data/checks.json`, `tools/import-checks.mjs` | which answers have been checked, from omaphysics-proofs |
 | `docs/lean-plan.md` | the plan for checking the physics, our claims and the grader with Lean |
 | `content/sims.json` | which lesson gets which simulation, with its prediction question; ours, not AceAP's |
 | `Tutor.js` | grading, the safe expression reader, the mastery engine, practice draws, next step |

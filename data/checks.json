@@ -1,0 +1,200 @@
+{
+ "schema": "omaphysics.checks/1",
+ "checks": {
+  "physics-1.q.sv-2": {
+   "q": "f21041dea099dbda",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u1.motion-diagrams-8": {
+   "q": "b94aa1be6b3eaaa2",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u1.constant-acceleration-calc-9": {
+   "q": "246fe984a5d465d8",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u1.multi-stage-3": {
+   "q": "749a9a466136cef9",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u1.horizontal-launch-9": {
+   "q": "0446ed4491aa00d5",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u2.eq-2": {
+   "q": "2da59d18eebd7eb3",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u2.conn-2": {
+   "q": "137b6ba6f504cadb",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u2.inc-9": {
+   "q": "37581814e1b84787",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u2.grav-5": {
+   "q": "1e170a753f3c668a",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u2.spr-13": {
+   "q": "a88f80683ae102a4",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u3.ws-8": {
+   "q": "5fb86ef1ef2f9311",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u3.gpe-8": {
+   "q": "4184ddcbe1b7873a",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u3.spe-6": {
+   "q": "deb4146106647447",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u3.spe-10": {
+   "q": "2fa639ad890aac4f",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u3.nc-19": {
+   "q": "21d5568c4ca06055",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u4.imp-6": {
+   "q": "c597e3cfdfd9f652",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u4.cons-8": {
+   "q": "da2cc94d94d2018a",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u4.stick-4": {
+   "q": "75513512a0dd8683",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u4.stick-7": {
+   "q": "e7e52c4511b7b8c8",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u4.twod-16": {
+   "q": "298555e1b0e3f4e3",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u5.rk-quiz-1": {
+   "q": "c969957da045eb91",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u5.nt-8": {
+   "q": "096a51010345e862",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u5.ip-4": {
+   "q": "94377b489c9fa08b",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u5.rs-8": {
+   "q": "21eb734dd4064ac5",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u6.tke-17": {
+   "q": "1ea6a84e3690ad0d",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u6.ai-10": {
+   "q": "4613c5ae3f648c27",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u6.ai-13": {
+   "q": "4d3264146739d523",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u6.cam-12": {
+   "q": "8f2311f66e6e66a4",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u6.re-19": {
+   "q": "0d47ce0c2ea0290e",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u7.osc-11": {
+   "q": "96f0f6461ddef79a",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u7.pp-9": {
+   "q": "d95491c33223773f",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u7.cyc-6": {
+   "q": "1b00b42068082473",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u7.eq-6": {
+   "q": "458972662e333582",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u7.ec-4": {
+   "q": "8bbed9cc5b15b083",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u8.pd-1": {
+   "q": "0b358b04c2a4f8d3",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u8.pas-9": {
+   "q": "fc26e2cab8eb260a",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u8.bf-5": {
+   "q": "de5d529c82faf48e",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u8.bf-13": {
+   "q": "663200908cb433d2",
+   "state": "proved",
+   "teachers": 0
+  },
+  "physics-1.q.u8.ber-2": {
+   "q": "ed350962c25f3652",
+   "state": "proved",
+   "teachers": 0
+  }
+ }
+}

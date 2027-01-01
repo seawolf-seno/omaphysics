@@ -13,6 +13,7 @@ Column {
 
   property var lesson: null
   property var unitData: null
+  property var checks: ({})
   property var strings: null
   property bool hasPractice: false
   property string seed: "lesson"
@@ -228,6 +229,7 @@ Column {
           width: parent.width
           question: parent.parent.q
           misconceptions: view.unitData ? view.unitData.misconceptions : ({})
+          checks: view.checks
           strings: view.strings
           seed: view.seed
           mode: "lesson_check"
